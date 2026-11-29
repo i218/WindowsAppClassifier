@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "scoop-main": {
+      "repository": "https://github.com/ScoopInstaller/Main",
+      "revision": "b5747306cf22489a3c1c20e9606ef40bcc11d54c",
+      "sha256": "771de4ca6b242f7c8ca98b08dbd46efd85aa9da58dd09c0a3e859e257e9a83e3"
+    },
+    "scoop-extras": {
+      "repository": "https://github.com/ScoopInstaller/Extras",
+      "revision": "ff46c3737d5f6124a965690178cfc6da6ca3ad48",
+      "sha256": "149da397ceb9358ca2d798bb5d35d6c57f1d1ec4155cddab28b38b73976d3203"
+    },
+    "winget": {
+      "repository": "https://github.com/microsoft/winget-pkgs",
+      "revision": "5575d167c7c2ab82e5ed99e15978fa93396880c8",
+      "sha256": "b465b8be1e64a5576b56459a74f312b34b7a4efe827d42530f9b5e1b0509f973"
+    }
+  },
+  "counts": {
+    "ambiguousIdentities": 475,
+    "executableRules": 497,
+    "privateMetadataExcluded": 3,
+    "rules": 2506,
+    "scoop-extras:candidates": 171,
+    "scoop-extras:manifests": 2479,
+    "scoop-extras:used": 149,
+    "scoop-main:candidates": 36,
+    "scoop-main:manifests": 1730,
+    "scoop-main:used": 30,
+    "versionMetadataRules": 2009,
+    "winget:candidates": 3714,
+    "winget:localized": 16587,
+    "winget:packages": 16587,
+    "winget:used": 2335
+  }
+}

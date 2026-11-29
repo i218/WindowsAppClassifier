@@ -1,0 +1,100 @@
+using System.Text;
+
+namespace WindowsAppClassifier.Tests;
+
+public sealed class ClassificationTests
+{
+    [Theory]
+    [InlineData("CS2.EXE", AppCategories.Game)]
+    [InlineData("krita.exe", AppCategories.Drawing)]
+    [InlineData("Code.exe", AppCategories.Coding)]
+    [InlineData("chrome.exe", AppCategories.Browser)]
+    [InlineData("steam.exe", AppCategories.Unknown)]
+    [InlineData("javaw.exe", AppCategories.Unknown)]
+    public void BuiltInCatalogUsesExactExecutableNames(string name, string category)
+    {
+        var rules = new AppRules(includeImportedCatalog: false);
+        Assert.Equal(category, rules.Classify(new ProcessImage(name, null, default)).Category);
+    }
+
+    [Fact]
+    public void JsonRulesMatchAllFieldsAndOverrideBuiltIns()
+    {
+        using var json = new MemoryStream(Encoding.UTF8.GetBytes("""
+            [
+              {
+                "category": "Tool.Custom",
+                "displayName": "Renamed editor",
+                "executable": "code.exe",
+                "productName": "Editor",
+                "companyName": "My Studio",
+                "originalFilename": "Editor.exe"
+              }
+            ]
+            """));
+        var rules = AppRules.FromJson(json);
+        Assert.Equal(("Renamed editor", "Tool.Custom"), rules.Classify(
+            new ProcessImage("CODE.EXE", null, new ImageMetadata("editor", "My Studio", "Editor.exe"))));
+        Assert.Equal(AppCategories.Coding, rules.Classify(
+            new ProcessImage("Code.exe", null, new ImageMetadata("Editor", "Another Studio", "Editor.exe"))).Category);
+        Assert.Equal(AppCategories.Coding, rules.Classify(new ProcessImage("Code.exe", null, default)).Category);
+        Assert.Equal(AppCategories.Unknown, new AppRules(includeBuiltInRules: false)
+            .Classify(new ProcessImage("Code.exe", null, default)).Category);
+    }
+
+    [Theory]
+    [InlineData(400040u, "ShareX", "ShareX.exe", AppCategories.Capture)]
+    [InlineData(431960u, "Wallpaper Engine", "wallpaper64.exe", AppCategories.Customization)]
+    public void BuiltInSteamRulesMatchByAppId(uint appId, string name, string executable, string category)
+    {
+        var rules = new AppRules(includeImportedCatalog: false);
+        var image = new ProcessImage(executable, null, default);
+        var steam = new SteamAppInfo(appId, name, "Application", [], []);
+
+        Assert.Equal((name, category), rules.Classify(image, steam));
+        Assert.Equal((name, category), rules.Classify(image with { Executable = "helper.exe" }, steam));
+        Assert.Equal(AppCategories.Unknown, rules.Classify(image).Category);
+        Assert.Equal(AppCategories.Unknown, rules.Classify(image, steam with { AppId = 1 }).Category);
+    }
+
+    [Fact]
+    public void InvalidRulesAreRejected()
+    {
+        Assert.Throws<ArgumentException>(() => new AppRules([new AppRule(AppCategories.Game)]));
+        using var json = new MemoryStream("""[{"category":"Game","executble":"x.exe"}]"""u8.ToArray());
+        Assert.Throws<System.Text.Json.JsonException>(() => AppRules.FromJson(json));
+    }
+
+    [Fact]
+    public void ImportedRulesRunAfterExactSteamAndManualRules()
+    {
+        var manual = new AppRules(includeImportedCatalog: false,
+            customRules: [new AppRule(AppCategories.Drawing, Executable: "custom.exe")]);
+        using var json = new MemoryStream("""
+            [
+              {"category":"Tool.Coding","executable":"ShareX.exe"},
+              {"category":"Tool.Coding","executable":"custom.exe"},
+              {"category":"Communication","executable":"chat.exe"},
+              {"category":"Productivity","productName":"Office Example","companyName":"Example Co"}
+            ]
+            """u8.ToArray());
+        var rules = manual.WithCatalog(json);
+        var shareX = new SteamAppInfo(400040, "ShareX", "Application", [], []);
+
+        Assert.Equal(AppCategories.Capture, rules.Classify(new("ShareX.exe", null, default), shareX).Category);
+        Assert.Equal(AppCategories.Drawing, rules.Classify(new("custom.exe", null, default)).Category);
+        Assert.Equal(AppCategories.Communication, rules.Classify(new("CHAT.EXE", null, default)).Category);
+        Assert.Equal(AppCategories.Productivity,
+            rules.Classify(new("unlisted.exe", null, new("Office Example", "Example Co", null))).Category);
+        Assert.Equal(AppCategories.Unknown,
+            rules.Classify(new("unlisted.exe", null, new("Office Example", "Other Co", null))).Category);
+    }
+
+    [Fact]
+    public void BundledCatalogLoadsThroughTheDefaultEntryPoint()
+    {
+        var telegram = new ProcessImage("telegram.exe", null, new("Telegram Desktop", "Telegram FZ-LLC", null));
+        Assert.Equal(AppCategories.Communication, new AppRules().Classify(telegram).Category);
+        Assert.Equal(AppCategories.Unknown, new AppRules(includeImportedCatalog: false).Classify(telegram).Category);
+    }
+}

@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+TestResults/
+*.user
+*.suo
+*.pem
+*.pfx
+*.encrypted.jsonl
+__pycache__/
+/patches/review/

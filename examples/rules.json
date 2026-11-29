@@ -1,0 +1,13 @@
+[
+  {
+    "category": "Tool.Drawing",
+    "displayName": "My Drawing App",
+    "executable": "MyDrawingApp.exe",
+    "companyName": "My Studio"
+  },
+  {
+    "category": "Tool.CAD",
+    "executable": "MyCad.exe",
+    "originalFilename": "MyCadLauncher.exe"
+  }
+]

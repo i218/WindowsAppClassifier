@@ -1,0 +1,149 @@
+using System.Globalization;
+using System.Net;
+using System.Security.Cryptography;
+using System.Text;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using Microsoft.AspNetCore.Server.Kestrel.Core;
+
+namespace WindowsAppClassifier.Api;
+
+internal sealed record ApiSettings(int Port, string Token)
+{
+    internal static ApiSettings Load()
+    {
+        if (!int.TryParse(Environment.GetEnvironmentVariable("WAC_API_PORT"), NumberStyles.None,
+                CultureInfo.InvariantCulture, out var port) || port is < 1 or > 65535)
+        {
+            throw new ArgumentException("Set an explicit local API port.");
+        }
+
+        var token = Environment.GetEnvironmentVariable("WAC_API_TOKEN");
+        if (token is null || token.Length != 64 || !token.All(char.IsAsciiHexDigit))
+        {
+            throw new ArgumentException("Set a 32-byte hex API token.");
+        }
+
+        return new ApiSettings(port, token);
+    }
+
+    public override string ToString() => $"Local API port {Port}";
+}
+
+internal static class LocalApi
+{
+    private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
+    {
+        Converters = { new JsonStringEnumConverter<AppChangeKind>() }
+    };
+
+    internal static WebApplication Create(ApiSettings settings, AppMonitor monitor)
+    {
+        var expectedToken = Encoding.ASCII.GetBytes(settings.Token);
+        var builder = WebApplication.CreateEmptyBuilder(new WebApplicationOptions
+        {
+            Args = [],
+            EnvironmentName = Environments.Production
+        });
+        builder.Logging.ClearProviders();
+        builder.Services.AddRouting();
+        builder.WebHost.UseKestrelCore();
+        builder.WebHost.PreferHostingUrls(false);
+        builder.WebHost.ConfigureKestrel(options =>
+        {
+            options.Configure(new ConfigurationBuilder().Build(), reloadOnChange: false);
+            options.AddServerHeader = false;
+            options.Limits.MaxConcurrentConnections = 32;
+            options.Limits.MaxRequestBodySize = 0;
+            options.Limits.MaxRequestHeadersTotalSize = 8 * 1024;
+            options.Listen(IPAddress.Loopback, settings.Port, listen => listen.Protocols = HttpProtocols.Http1);
+        });
+
+        var app = builder.Build();
+        app.Use(async (context, next) =>
+        {
+            context.Response.Headers.CacheControl = "no-store";
+            context.Response.Headers.XContentTypeOptions = "nosniff";
+
+            if (!IPAddress.Loopback.Equals(context.Connection.RemoteIpAddress)
+                || context.Request.Host.Host != "127.0.0.1"
+                || context.Request.Host.Port != context.Connection.LocalPort
+                || context.Request.Headers.ContainsKey("Origin"))
+            {
+                context.Response.StatusCode = StatusCodes.Status403Forbidden;
+                return;
+            }
+
+            if (!Authorized(context.Request, expectedToken))
+            {
+                context.Response.StatusCode = StatusCodes.Status401Unauthorized;
+                context.Response.Headers.WWWAuthenticate = "Bearer";
+                return;
+            }
+
+            await next(context);
+        });
+
+        app.MapGet("/v1/snapshot", () => monitor.Current is { } snapshot
+            ? (IResult)Results.Json(snapshot, JsonOptions)
+            : Results.StatusCode(StatusCodes.Status503ServiceUnavailable));
+
+        app.MapGet("/v1/events", async (HttpContext context) =>
+        {
+            using var streamLifetime = CancellationTokenSource.CreateLinkedTokenSource(
+                context.RequestAborted, app.Lifetime.ApplicationStopping);
+
+            context.Response.ContentType = "text/event-stream";
+            try
+            {
+                await context.Response.StartAsync(streamLifetime.Token);
+                await foreach (var update in monitor.WatchAsync(streamLifetime.Token))
+                {
+                    using var writeTimeout = CancellationTokenSource.CreateLinkedTokenSource(streamLifetime.Token);
+                    writeTimeout.CancelAfter(TimeSpan.FromSeconds(5));
+                    var name = update.IsInitial ? "snapshot" : "change";
+                    var payload = JsonSerializer.Serialize(update, JsonOptions);
+                    await context.Response.WriteAsync($"event: {name}\ndata: {payload}\n\n", writeTimeout.Token);
+                    await context.Response.Body.FlushAsync(writeTimeout.Token);
+                }
+            }
+            catch (OperationCanceledException) when (streamLifetime.IsCancellationRequested)
+            {
+            }
+            catch (OperationCanceledException)
+            {
+                context.Abort();
+            }
+            catch (IOException)
+            {
+                context.Abort();
+            }
+        });
+        return app;
+    }
+
+    private static bool Authorized(HttpRequest request, ReadOnlySpan<byte> expected)
+    {
+        var authorization = request.Headers.Authorization;
+        const string prefix = "Bearer ";
+        if (authorization.Count != 1 || authorization[0] is not { } header
+            || header.Length != prefix.Length + expected.Length
+            || !header.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        Span<byte> supplied = stackalloc byte[64];
+        var token = header.AsSpan(prefix.Length);
+        for (var i = 0; i < token.Length; i++)
+        {
+            if (!char.IsAsciiHexDigit(token[i]))
+            {
+                return false;
+            }
+            supplied[i] = (byte)token[i];
+        }
+
+        return CryptographicOperations.FixedTimeEquals(supplied, expected);
+    }
+}
