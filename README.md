@@ -192,4 +192,4 @@ $snapshot = Invoke-RestMethod -Uri $uri -Headers $headers -NoProxy
 
 Источники платформенных API: [права доступа Windows](https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights), [QueryFullProcessImageName](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-queryfullprocessimagenamea), [конечные точки Kestrel](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/endpoints?view=aspnetcore-10.0), [RSA OAEP-SHA256](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.rsaencryptionpadding.oaepsha256?view=net-10.0).
 
-Исходники реализованы независимо. GPL-код и сторонние каталоги классификации не включены. Имена приложений приведены для идентификации. У проекта нет опубликованного репозитория или пакета NuGet.
+Код SDK реализован независимо. Локальный каталог использует метаданные Scoop и WinGet. Лицензии этих данных приведены в `catalog/THIRD-PARTY-NOTICES.txt`. Имена приложений используются для идентификации.
