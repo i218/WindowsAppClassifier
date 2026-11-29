@@ -4,5 +4,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WacCatalogMode Condition="'$(WacCatalogMode)' == ''">Offline</WacCatalogMode>
+    <DefineConstants Condition="'$(WacCatalogMode)' == 'Online'">$(DefineConstants);WAC_ONLINE_CATALOG</DefineConstants>
   </PropertyGroup>
 </Project>

@@ -7,7 +7,10 @@ using Microsoft.Win32.SafeHandles;
 namespace WindowsAppClassifier;
 
 internal readonly record struct ImageMetadata(string? ProductName, string? CompanyName, string? OriginalFilename);
-internal sealed record ProcessImage(string Executable, string? Path, ImageMetadata Metadata);
+internal sealed record ProcessImage(string Executable, string? Path, ImageMetadata Metadata)
+{
+    internal string? PackageFamilyName { get; init; }
+}
 
 internal sealed class WindowsProcessSource
 {
@@ -32,7 +35,8 @@ internal sealed class WindowsProcessSource
                         continue;
                     }
 
-                    var path = ReadImagePath(process.Id, pathBuffer);
+                    using var handle = OpenProcess(ProcessQueryLimitedInformation, 0, process.Id);
+                    var path = handle.IsInvalid ? null : ReadImagePath(handle, pathBuffer);
                     if (path is null)
                     {
                         var name = process.ProcessName;
@@ -45,12 +49,20 @@ internal sealed class WindowsProcessSource
                         continue;
                     }
 
+                    var family = ReadPackageFamilyName(handle, pathBuffer);
                     if (!byPath.TryGetValue(path, out var image))
                     {
-                        image = new ProcessImage(Path.GetFileName(path), path, ReadMetadata(path));
-                        byPath.Add(path, image);
+                        byPath.Add(path, new ProcessImage(Path.GetFileName(path), path, ReadMetadata(path))
+                        {
+                            PackageFamilyName = family
+                        });
                     }
-                    images.Add(image);
+                    else if (image.PackageFamilyName is not null
+                             && !string.Equals(image.PackageFamilyName, family, StringComparison.OrdinalIgnoreCase))
+                    {
+                        // A path can occur in different package contexts. Keep the existing path grouping.
+                        byPath[path] = image with { PackageFamilyName = null };
+                    }
                 }
                 catch (Exception e) when (e is Win32Exception or InvalidOperationException or UnauthorizedAccessException)
                 {
@@ -67,6 +79,7 @@ internal sealed class WindowsProcessSource
             ArrayPool<char>.Shared.Return(pathBuffer, clearArray: true);
         }
 
+        images.AddRange(byPath.Values);
         return images;
     }
 
@@ -76,19 +89,24 @@ internal sealed class WindowsProcessSource
         return current.SessionId;
     }
 
-    private static unsafe string? ReadImagePath(int processId, char[] buffer)
+    private static unsafe string? ReadImagePath(SafeProcessHandle handle, char[] buffer)
     {
-        using var handle = OpenProcess(ProcessQueryLimitedInformation, 0, processId);
-        if (handle.IsInvalid)
-        {
-            return null;
-        }
-
         var size = buffer.Length;
         fixed (char* path = buffer)
         {
             return QueryFullProcessImageName(handle, 0, path, ref size) != 0
                 ? new string(path, 0, size)
+                : null;
+        }
+    }
+
+    private static unsafe string? ReadPackageFamilyName(SafeProcessHandle handle, char[] buffer)
+    {
+        var size = buffer.Length;
+        fixed (char* name = buffer)
+        {
+            return GetPackageFamilyName(handle, ref size, name) == 0 && size > 1 && size <= buffer.Length
+                ? new string(name, 0, size - 1)
                 : null;
         }
     }
@@ -113,4 +131,7 @@ internal sealed class WindowsProcessSource
 
     [DllImport("kernel32.dll", EntryPoint = "QueryFullProcessImageNameW", ExactSpelling = true)]
     private static extern unsafe int QueryFullProcessImageName(SafeProcessHandle process, int flags, char* path, ref int size);
+
+    [DllImport("kernel32.dll", ExactSpelling = true)]
+    private static extern unsafe int GetPackageFamilyName(SafeProcessHandle process, ref int length, char* packageFamilyName);
 }

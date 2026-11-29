@@ -18,6 +18,16 @@ public sealed class ClassificationTests
     }
 
     [Theory]
+    [InlineData("Cyberpunk2077.exe", "Cyberpunk 2077", AppCategories.Game)]
+    [InlineData("Hades.exe", "Hades", AppCategories.Game)]
+    [InlineData("League of Legends.exe", "League of Legends", AppCategories.Game)]
+    [InlineData("LoR.exe", "Legends of Runeterra", AppCategories.Game)]
+    [InlineData("VALORANT-Win64-Shipping.exe", "VALORANT", AppCategories.Game)]
+    [InlineData("Warframe.x64.exe", "Warframe", AppCategories.Game)]
+    [InlineData("LeagueClient.exe", "League of Legends Client", AppCategories.Launcher)]
+    [InlineData("RiotClientServices.exe", "Riot Client", AppCategories.Launcher)]
+    [InlineData("obs64.exe", "OBS Studio", AppCategories.Capture)]
+    [InlineData("blender.exe", "Blender", AppCategories.Modeling3D)]
     [InlineData("apimonitor-x86.exe", "API Monitor", AppCategories.Coding)]
     [InlineData("apimonitor-x64.exe", "API Monitor", AppCategories.Coding)]
     [InlineData("CFF Explorer.exe", "CFF Explorer", AppCategories.Coding)]
@@ -51,7 +61,10 @@ public sealed class ClassificationTests
     [InlineData("setup.exe")]
     [InlineData("launcher.exe")]
     [InlineData("SteamSetup.exe")]
-    public void GenericRunnersAndInstallersDoNotMatchBuiltInRules(string executable)
+    [InlineData("VALORANT.exe")]
+    [InlineData("LeagueClientUxRenderer.exe")]
+    [InlineData("Lion.exe")]
+    public void AmbiguousExecutablesAndHelpersDoNotMatchBuiltInRules(string executable)
     {
         var rules = new AppRules(includeImportedCatalog: false);
         Assert.Equal(AppCategories.Unknown, rules.Classify(new(executable, null, default)).Category);
@@ -136,5 +149,33 @@ public sealed class ClassificationTests
         var telegram = new ProcessImage("telegram.exe", null, new("Telegram Desktop", "Telegram FZ-LLC", null));
         Assert.Equal(AppCategories.Communication, new AppRules().Classify(telegram).Category);
         Assert.Equal(AppCategories.Unknown, new AppRules(includeImportedCatalog: false).Classify(telegram).Category);
+    }
+
+    [Theory]
+#if !WAC_ONLINE_CATALOG
+    [InlineData("PROJECTZOMBOID64.EXE", "Project Zomboid", AppCategories.Game)]
+    [InlineData("aseprite.exe", "Aseprite", AppCategories.Drawing)]
+    public void BundledManualCatalogMatchesExactExe(string executable, string name, string category)
+    {
+        var image = new ProcessImage(executable, null, default);
+        Assert.Equal((name, category), new AppRules().Classify(image));
+        Assert.Equal(AppCategories.Unknown, new AppRules(includeImportedCatalog: false).Classify(image).Category);
+    }
+#else
+    [InlineData("ProjectZomboid64.exe")]
+    [InlineData("aseprite.exe")]
+    public void OnlineEditionStartsWithoutManualCatalog(string executable)
+    {
+        Assert.Equal(AppCategories.Unknown, new AppRules().Classify(new(executable, null, default)).Category);
+    }
+#endif
+
+    [Theory]
+    [InlineData("dotnet.exe")]
+    [InlineData("UnityCrashHandler64.exe")]
+    [InlineData("deadbydaylight.exe")]
+    public void BundledManualCatalogSkipsSharedAndLauncherExecutables(string executable)
+    {
+        Assert.Equal(AppCategories.Unknown, new AppRules().Classify(new(executable, null, default)).Category);
     }
 }

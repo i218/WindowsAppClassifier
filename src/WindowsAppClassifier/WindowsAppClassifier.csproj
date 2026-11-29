@@ -4,7 +4,8 @@
     <PackageTags>windows;running-process;application-classification;app-detection;categorization;game-detection</PackageTags>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <PackageId>WindowsAppClassifier</PackageId>
+    <PackageId Condition="'$(WacCatalogMode)' == 'Offline'">WindowsAppClassifier</PackageId>
+    <PackageId Condition="'$(WacCatalogMode)' == 'Online'">WindowsAppClassifier.Online</PackageId>
     <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
@@ -13,7 +14,14 @@
     <None Include="../../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../../catalog/THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
     <EmbeddedResource Include="../../catalog/rules.json" LogicalName="WindowsAppClassifier.Catalog.rules.json" />
+    <EmbeddedResource Include="../../catalog/manual-rules.json" LogicalName="WindowsAppClassifier.Catalog.manual-rules.json"
+                      Condition="'$(WacCatalogMode)' == 'Offline'" />
+    <Compile Remove="AppRules.GitHub.cs" Condition="'$(WacCatalogMode)' != 'Online'" />
     <InternalsVisibleTo Include="WindowsAppClassifier.Tests" />
     <InternalsVisibleTo Include="WindowsAppClassifier.Api" />
   </ItemGroup>
+  <Target Name="ValidateWacCatalogMode" BeforeTargets="PrepareForBuild"
+          Condition="'$(WacCatalogMode)' != 'Offline' and '$(WacCatalogMode)' != 'Online'">
+    <Error Text="WacCatalogMode must be Offline or Online." />
+  </Target>
 </Project>

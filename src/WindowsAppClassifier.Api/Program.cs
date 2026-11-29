@@ -24,9 +24,17 @@ try
         using var json = File.OpenRead(LocalFiles.Validate(catalogPath, directory: false));
         rules = (rules ?? new AppRules(includeImportedCatalog: false)).WithCatalog(json);
     }
+#if WAC_ONLINE_CATALOG
+    else if (Environment.GetEnvironmentVariable("WAC_GITHUB_CATALOG_ENABLED") == "1")
+    {
+        rules ??= new AppRules();
+        rules = await rules.TryWithGitHubCatalogAsync() ?? rules;
+    }
+#endif
 
     var diagnostics = ApiSettings.LoadDiagnostics(Environment.GetEnvironmentVariable);
-    var monitor = new AppMonitor(rules, diagnostics: diagnostics);
+    var includeNvidiaProfiles = Environment.GetEnvironmentVariable("WAC_NVIDIA_PROFILES_ENABLED") == "1";
+    var monitor = new AppMonitor(includeNvidiaProfiles, rules, diagnostics: diagnostics);
     await using var app = LocalApi.Create(settings, monitor);
     using var shutdown = CancellationTokenSource.CreateLinkedTokenSource(app.Lifetime.ApplicationStopping);
 

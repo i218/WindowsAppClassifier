@@ -12,8 +12,12 @@ public static class AppCategories
     public const string GameEmulation = "Tool.GameEmulation";
     /// <summary>A gaming utility.</summary>
     public const string GamingUtility = "Tool.Gaming";
+    /// <summary>An application or game launcher.</summary>
+    public const string Launcher = "Tool.Launcher";
     /// <summary>A drawing or illustration tool.</summary>
     public const string Drawing = "Tool.Drawing";
+    /// <summary>A 3D modeling or animation tool.</summary>
+    public const string Modeling3D = "Tool.3D";
     /// <summary>A software development tool.</summary>
     public const string Coding = "Tool.Coding";
     /// <summary>A capture or recording tool.</summary>
@@ -57,10 +61,14 @@ public sealed record AppRule(
     public uint? SteamGenreId { get; init; }
     /// <summary>Gets the optional Steam tag ID to match.</summary>
     public uint? SteamTagId { get; init; }
+    /// <summary>Gets the optional exact package family name reported by Windows for the process.</summary>
+    public string? PackageFamilyName { get; init; }
+    /// <summary>Gets the optional exact name of a predefined NVIDIA driver profile.</summary>
+    public string? NvidiaProfileName { get; init; }
 }
 
 /// <summary>Holds custom and built-in application rules and an optional local catalog.</summary>
-public sealed class AppRules
+public sealed partial class AppRules
 {
     private static readonly JsonSerializerOptions RuleJsonOptions = new(JsonSerializerDefaults.Web)
     {
@@ -69,11 +77,16 @@ public sealed class AppRules
 
     private readonly ImmutableArray<AppRule> _rules;
     private readonly ImportedCatalog? _catalog;
+    private static readonly Lazy<ImmutableArray<AppRule>> BundledPackageRules = new(() =>
+        ReadBundledCatalogRules("WindowsAppClassifier.Catalog.rules.json"));
+
     private static readonly Lazy<ImportedCatalog> BundledCatalog = new(() =>
     {
-        using var json = typeof(AppRules).Assembly.GetManifestResourceStream("WindowsAppClassifier.Catalog.rules.json")
-            ?? throw new InvalidOperationException("Missing bundled application catalog.");
-        return ReadCatalog(json);
+        var rules = BundledPackageRules.Value;
+#if !WAC_ONLINE_CATALOG
+        rules = rules.AddRange(ReadBundledCatalogRules("WindowsAppClassifier.Catalog.manual-rules.json"));
+#endif
+        return new ImportedCatalog(rules);
     });
 
     /// <summary>Creates a rule set with custom rules checked before built-in rules.</summary>
@@ -103,7 +116,7 @@ public sealed class AppRules
 
     /// <summary>Returns a copy with the local catalog replaced by a JSON rule array.</summary>
     /// <param name="json">A readable JSON stream. The caller owns the stream.</param>
-    public AppRules WithCatalog(Stream json) => new(_rules, ReadCatalog(json));
+    public AppRules WithCatalog(Stream json) => new(_rules, new ImportedCatalog(ReadCatalogRules(json)));
 
     private static ImmutableArray<AppRule> Validate(IEnumerable<AppRule>? customRules)
     {
@@ -114,10 +127,12 @@ public sealed class AppRules
                 || rule.Category.Split('.').Any(segment => segment.Length == 0
                     || segment.Any(c => !char.IsAsciiLetterOrDigit(c)))
                 || (rule.SteamAppId is null && rule.SteamGenreId is null && rule.SteamTagId is null
-                    && new[] { rule.Executable, rule.ProductName, rule.CompanyName, rule.OriginalFilename, rule.SteamType }
+                    && new[] { rule.Executable, rule.ProductName, rule.CompanyName, rule.OriginalFilename,
+                        rule.SteamType, rule.PackageFamilyName, rule.NvidiaProfileName }
                         .All(string.IsNullOrWhiteSpace))
                 || rule.SteamAppId is 0 || rule.SteamGenreId is 0 || rule.SteamTagId is 0
-                || new[] { rule.DisplayName, rule.Executable, rule.ProductName, rule.CompanyName, rule.OriginalFilename, rule.SteamType }
+                || new[] { rule.DisplayName, rule.Executable, rule.ProductName, rule.CompanyName, rule.OriginalFilename,
+                    rule.SteamType, rule.PackageFamilyName, rule.NvidiaProfileName }
                     .Any(value => value is not null && (string.IsNullOrWhiteSpace(value) || value.Any(char.IsControl)))
                 || rule.Executable?.IndexOfAny(['/', '\\', ':', '*', '?']) >= 0)
             {
@@ -141,21 +156,29 @@ public sealed class AppRules
             ?? throw new JsonException("Expected an array of rules.");
     }
 
-    private static ImportedCatalog ReadCatalog(Stream json)
+    private static ImmutableArray<AppRule> ReadBundledCatalogRules(string resourceName)
+    {
+        using var json = typeof(AppRules).Assembly.GetManifestResourceStream(resourceName)
+            ?? throw new InvalidOperationException($"Missing bundled application catalog '{resourceName}'.");
+        return ReadCatalogRules(json);
+    }
+
+    private static ImmutableArray<AppRule> ReadCatalogRules(Stream json)
     {
         var rules = Validate(ReadJson(json));
         if (rules.Any(rule => (rule.Executable is null && (rule.ProductName is null || rule.CompanyName is null))
                               || rule.SteamAppId is not null || rule.SteamGenreId is not null
-                              || rule.SteamTagId is not null || rule.SteamType is not null))
+                              || rule.SteamTagId is not null || rule.SteamType is not null
+                              || rule.PackageFamilyName is not null || rule.NvidiaProfileName is not null))
         {
             throw new ArgumentException("An imported rule must identify a Windows executable or a product and company.",
                 nameof(json));
         }
-        return new ImportedCatalog(rules);
+        return rules;
     }
 
     internal (string DisplayName, string Category) Classify(
-        ProcessImage image, SteamAppInfo? steam = null, EpicAppInfo? epic = null)
+        ProcessImage image, SteamAppInfo? steam = null, EpicAppInfo? epic = null, NvidiaProfileInfo? nvidia = null)
     {
         if (steam is not null && string.Equals(steam.Type, "Game", StringComparison.OrdinalIgnoreCase))
         {
@@ -166,6 +189,7 @@ public sealed class AppRules
         {
             if (MatchesImage(rule, image)
                 && Matches(rule.SteamType, steam?.Type)
+                && Matches(rule.NvidiaProfileName, nvidia?.Name)
                 && (rule.SteamAppId is null || rule.SteamAppId == steam?.AppId)
                 && (rule.SteamGenreId is null || steam?.GenreIds.Contains(rule.SteamGenreId.Value) == true)
                 && (rule.SteamTagId is null || steam?.TagIds.Contains(rule.SteamTagId.Value) == true))
@@ -188,10 +212,13 @@ public sealed class AppRules
         Matches(rule.Executable, image.Executable)
         && Matches(rule.ProductName, image.Metadata.ProductName)
         && Matches(rule.CompanyName, image.Metadata.CompanyName)
-        && Matches(rule.OriginalFilename, image.Metadata.OriginalFilename);
+        && Matches(rule.OriginalFilename, image.Metadata.OriginalFilename)
+        && Matches(rule.PackageFamilyName, image.PackageFamilyName);
 
     private static bool Matches(string? expected, string? actual) =>
         expected is null || string.Equals(expected.Trim(), actual?.Trim(), StringComparison.OrdinalIgnoreCase);
+
+    private const string XboxPackageFamily = "Microsoft.GamingApp_8wekyb3d8bbwe";
 
     private sealed class ImportedCatalog(ImmutableArray<AppRule> rules)
     {
@@ -234,6 +261,8 @@ public sealed class AppRules
         new(AppCategories.Browser, "Microsoft Edge", "msedge.exe"),
         new(AppCategories.Browser, "Google Chrome", "chrome.exe"),
         new(AppCategories.Browser, "Mozilla Firefox", "firefox.exe"),
+        new(AppCategories.Communication, "Discord", ProductName: "Discord",
+            CompanyName: "Discord Inc.", OriginalFilename: "Discord.exe"),
         new(AppCategories.Communication, "Discord", "Discord.exe"),
         new(AppCategories.Communication, "Microsoft Teams", "ms-teams.exe"),
         new(AppCategories.Media, "VLC", "vlc.exe"),
@@ -242,8 +271,25 @@ public sealed class AppRules
         new(AppCategories.Productivity, "Microsoft Excel", "EXCEL.EXE"),
         new(AppCategories.System, "Windows Explorer", "explorer.exe"),
         new(AppCategories.System, "Task Manager", "Taskmgr.exe"),
+        new(AppCategories.Launcher, "Xbox", "XboxPcApp.exe") { PackageFamilyName = XboxPackageFamily },
+        new(AppCategories.Launcher, "Xbox", "XboxPcAppCE.exe") { PackageFamilyName = XboxPackageFamily },
+        new(AppCategories.Launcher, "Xbox", "XboxPcAppFT.exe") { PackageFamilyName = XboxPackageFamily },
+        new(AppCategories.GamingUtility, "Xbox Game Bar", "GameBar.exe")
+        {
+            PackageFamilyName = "Microsoft.XboxGamingOverlay_8wekyb3d8bbwe"
+        },
 
         // Manually reviewed application identities. Keep installer and generic launcher names out.
+        new(AppCategories.Game, "Cyberpunk 2077", "Cyberpunk2077.exe"),
+        new(AppCategories.Game, "Hades", "Hades.exe"),
+        new(AppCategories.Game, "League of Legends", "League of Legends.exe"),
+        new(AppCategories.Game, "Legends of Runeterra", "LoR.exe"),
+        new(AppCategories.Game, "VALORANT", "VALORANT-Win64-Shipping.exe"),
+        new(AppCategories.Game, "Warframe", "Warframe.x64.exe"),
+        new(AppCategories.Launcher, "League of Legends Client", "LeagueClient.exe"),
+        new(AppCategories.Launcher, "Riot Client", "RiotClientServices.exe"),
+        new(AppCategories.Capture, "OBS Studio", "obs64.exe"),
+        new(AppCategories.Modeling3D, "Blender", "blender.exe"),
         new(AppCategories.Coding, "API Monitor", "apimonitor-x86.exe"),
         new(AppCategories.Coding, "API Monitor", "apimonitor-x64.exe"),
         new(AppCategories.Coding, "CFF Explorer", "CFF Explorer.exe"),

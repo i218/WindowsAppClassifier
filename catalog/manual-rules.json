@@ -1,0 +1,8172 @@
+[
+  {
+    "category": "Game",
+    "displayName": "100% Orange Juice",
+    "executable": "100orange.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "2 Fights in 2 Tight Spaces",
+    "executable": "2fightsin2tightspaces.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "20XX",
+    "executable": "20xx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "60 Seconds!",
+    "executable": "60seconds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "7 Days to Die",
+    "executable": "7daystodie.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "A Hat in Time",
+    "executable": "hatintimegame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "A Kiss for the Petals - Remembering How We Met",
+    "executable": "rememberinghowwemet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "A Story About My Uncle",
+    "executable": "asamu-win32-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "A Study in Steampunk: Choice by Gaslight",
+    "executable": "studyinsteampunk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Absolver",
+    "executable": "absolver-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Abzu",
+    "executable": "abzugame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Action Henk",
+    "executable": "actionhenk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "AdVenture Capitalist",
+    "executable": "adventure-capitalist.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "AdVenture Communist",
+    "executable": "adventure-communist.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "AdventureQuest 3D",
+    "executable": "aq3d.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aeon Rivals",
+    "executable": "aeon rivals.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "AER: Memories of Old",
+    "executable": "aer.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Conan",
+    "executable": "ageofconan.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Conan",
+    "executable": "ageofconandx10.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Empires II: Definitive Edition",
+    "executable": "aoe2de_s.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Empires II: HD Edition",
+    "executable": "age2_x1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Empires II: HD Edition",
+    "executable": "aok hd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Empires II: HD Edition",
+    "executable": "empires2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Empires III: Complete Collection",
+    "executable": "age3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Empires III: Complete Collection",
+    "executable": "age3y.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Mythology: Extended Edition",
+    "executable": "aomx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Age of Wonders III",
+    "executable": "aow3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Agents of Mayhem",
+    "executable": "aom_release_final.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "AI War: Fleet Command",
+    "executable": "aiwar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aim Hero",
+    "executable": "aim hero.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aimlabs",
+    "executable": "aimlab_tb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aimtastic",
+    "executable": "aimtastic.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "AirMech",
+    "executable": "airmech.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Alan Wake",
+    "executable": "alanwake.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Alan Wake's American Nightmare",
+    "executable": "alan_wakes_american_nightmare.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Albion Online",
+    "executable": "albion-online.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Alien Breed 2: Assault",
+    "executable": "alienbreed2assault.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Alien Swarm: Reactive Drop",
+    "executable": "reactivedrop.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aliens vs. Predator",
+    "executable": "avp3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aliens vs. Predator",
+    "executable": "avp_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Allegiance",
+    "executable": "allegiance.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Alliance of Valiant Arms",
+    "executable": "ava.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Allods Online",
+    "executable": "aogame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "America's Army: Proving Grounds",
+    "executable": "aagame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "American Truck Simulator",
+    "executable": "amtrucks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Amorous",
+    "executable": "amorous.game.windows.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Anarchy Online",
+    "executable": "anarchyonline.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aniimo",
+    "executable": "aniimo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Anno 2070",
+    "executable": "anno5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Anno 2205",
+    "executable": "anno2205.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ANTHEM",
+    "executable": "anthem.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Antihero",
+    "executable": "antihero.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aokana: Four Rhythms Across the Blue",
+    "executable": "蒼の彼方のフォーリズム.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Aooni2",
+    "executable": "aooni2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "APB Reloaded",
+    "executable": "apb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Apex Legends",
+    "executable": "r5apex_dx12.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ARC Raiders",
+    "executable": "pioneergame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Arcania: Gothic 4",
+    "executable": "arcania.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ArcheAge",
+    "executable": "archeage.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Argentum Online",
+    "executable": "argentum.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Arizona Sunshine",
+    "executable": "arizonasunshine.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Arkheron",
+    "executable": "arkheron.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ARKNIGHTS: ENDFIELD",
+    "executable": "endfield.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Arma 3",
+    "executable": "arma3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Armello",
+    "executable": "armello.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Armikrog",
+    "executable": "armikrog.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Armored Warfare",
+    "executable": "armoredwarfare.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Arpiel Online",
+    "executable": "arpiel.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ascension: Deckbuilding Game",
+    "executable": "ascension.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ascension: Deckbuilding Game",
+    "executable": "ascensiongame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ascent: The Space Game",
+    "executable": "thespacegame.exe"
+  },
+  {
+    "category": "Tool.Drawing",
+    "displayName": "Aseprite",
+    "executable": "aseprite.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ashen",
+    "executable": "ashen-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Asheron's Call",
+    "executable": "acclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ashes of the Singularity: Escalation",
+    "executable": "ashesescalation_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed Brotherhood",
+    "executable": "acbmp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed Brotherhood",
+    "executable": "acbsp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed II",
+    "executable": "assassinscreediigame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed III",
+    "executable": "ac3mp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed III",
+    "executable": "ac3sp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed III: Liberation",
+    "executable": "ac3lhd_32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed IV Black Flag",
+    "executable": "ac4bfmp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed IV Black Flag",
+    "executable": "ac4bfsp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed Odyssey",
+    "executable": "acodyssey.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed Origins",
+    "executable": "acorigins.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed Revelations",
+    "executable": "acrsp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed Valhalla",
+    "executable": "acvalhalla.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed: Director's Cut Edition",
+    "executable": "assassinscreed_dx10.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assassin's Creed: Freedom Cry",
+    "executable": "acfc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Assetto Corsa",
+    "executable": "assettocorsa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Astebreed",
+    "executable": "astebreed.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ASTRONEER",
+    "executable": "astro-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Audiosurf",
+    "executable": "audiosurf.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Audiosurf 2",
+    "executable": "audiosurf2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Avalon Lords: Dawn Rises",
+    "executable": "avalonlords.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Awesomenauts",
+    "executable": "awesomenauts.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Axiom Verge",
+    "executable": "axiomverge.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Baba Is You",
+    "executable": "baba is you.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bad North",
+    "executable": "badnorth.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ballistic Overkill",
+    "executable": "ballisticoverkill.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bare Metal",
+    "executable": "baremetal.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bastion",
+    "executable": "bastion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Batman: Arkham Asylum - Game of the Year Edition",
+    "executable": "shippingpc-bmgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Batman: Arkham City - Game of the Year Edition",
+    "executable": "batmanac.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Batman: Arkham Knight",
+    "executable": "batmanak.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Batman: Arkham Origins",
+    "executable": "batmanorigins.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Batman: Arkham VR",
+    "executable": "arkhamvr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battle Chef Brigade",
+    "executable": "battlechefbrigade.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battle for Wesnoth",
+    "executable": "wesnoth.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battle Royale Trainer",
+    "executable": "battleroyaletrainer-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battle Squares",
+    "executable": "battlesquares.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battle Worlds: Kronos",
+    "executable": "battleworldskronos.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BattleBlock Theater",
+    "executable": "battleblocktheater.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 1",
+    "executable": "bf1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 2",
+    "executable": "bf2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 2142",
+    "executable": "bf2142.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 3",
+    "executable": "bf3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 4",
+    "executable": "bf4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 4",
+    "executable": "bf4cte.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield 6",
+    "executable": "bf6event.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield Hardline: Ultimate Edition",
+    "executable": "bfh.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlefield: Bad Company 2",
+    "executable": "bfbc2game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlerite",
+    "executable": "battlerite.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Battlerite Royale",
+    "executable": "battleriteroyale.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BATTLETECH",
+    "executable": "battletech.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bayonetta",
+    "executable": "bayonetta.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BeamNG.drive",
+    "executable": "beamng.drive.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BeamNG.drive",
+    "executable": "beamng.drive.x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Beat Hazard",
+    "executable": "beathazard.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Beat Saber",
+    "executable": "beat saber.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Beholder",
+    "executable": "beholder.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bejeweled 3",
+    "executable": "bejeweled3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bejeweled Blitz",
+    "executable": "bejblitz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bendy and the Ink Machine",
+    "executable": "batim.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Besiege",
+    "executable": "besiege.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Beyond Good & Evil",
+    "executable": "bge.exe"
+  },
+  {
+    "category": "Media",
+    "displayName": "Bigscreen Beta",
+    "executable": "bigscreen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BioShock 2",
+    "executable": "bioshock2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BioShock 2 Remastered",
+    "executable": "bioshock2hd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BioShock Infinite",
+    "executable": "bioshockinfinite.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BioShock Remastered",
+    "executable": "bioshockhd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bird Game 3",
+    "executable": "birdgame3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bit Heroes",
+    "executable": "bit heroes.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Black Desert",
+    "executable": "blackdesert32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Black Desert",
+    "executable": "blackdesert64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Black Survival",
+    "executable": "blacksurvival.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blackguards",
+    "executable": "blackguards.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blackguards 2",
+    "executable": "blackguards 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blacklight: Retribution",
+    "executable": "foxgame-win32-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BlackShot",
+    "executable": "blackshot.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blackwake",
+    "executable": "blackwake.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BlazBlue: Continuum Shift Extend",
+    "executable": "bbcse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BlazBlue: Cross Tag Battle",
+    "executable": "bbtag.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blobby Volley 2",
+    "executable": "blobby.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Block N Load",
+    "executable": "blocknload.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Block Sport",
+    "executable": "blocksport.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Block Sport",
+    "executable": "heroblocks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blockland",
+    "executable": "blockland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blockpost",
+    "executable": "blockpost.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blood & Bacon",
+    "executable": "bloodandbacon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blood Bowl 2",
+    "executable": "bloodbowl2_dx_32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloodline Champions",
+    "executable": "bloodlinechampions.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloodstained: Ritual of the Night",
+    "executable": "bloodstainedrotn-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloody Trapland",
+    "executable": "bloody trapland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloons Adventure Time TD",
+    "executable": "btdadventuretime.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloons TD 5",
+    "executable": "btd5-win.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloons TD 6",
+    "executable": "bloonstd6.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bloons TD Battles",
+    "executable": "battles-win.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Blue Protocol: Star Resonance",
+    "executable": "bpsr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Boid",
+    "executable": "boid.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bomber Crew",
+    "executable": "bombercrew.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BombTag",
+    "executable": "bombtag.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Borderlands 2",
+    "executable": "borderlands2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Borderlands 3",
+    "executable": "borderlands3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Borderlands: The Pre-Sequel",
+    "executable": "borderlandspresequel.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Boring Man: Online Tactical Stickman Combat",
+    "executable": "boringmangame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Braid",
+    "executable": "braid.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Brawlhalla",
+    "executable": "brawlhalla.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Brick Rigs",
+    "executable": "brickrigs-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bridge Constructor",
+    "executable": "bridgeconstructor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bridge Constructor Portal",
+    "executable": "bridge_constructor_portal.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bridge Constructor: Medieval",
+    "executable": "bridge_constructor_medieval.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bridge Constructor: Playground",
+    "executable": "bridgeconstructorplayground.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bridge Constructor: Stunts",
+    "executable": "bridge_constructor_stunts.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Broforce",
+    "executable": "broforce_beta.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "BROKE PROTOCOL",
+    "executable": "brokeprotocol.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Broken Age",
+    "executable": "brokenage.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Brothers in Arms: Road to Hill 30",
+    "executable": "bia.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Brütal Legend",
+    "executable": "brutallegend.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Bulletstorm",
+    "executable": "shippingpc-stormgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Burnout Paradise: The Ultimate Box",
+    "executable": "burnoutparadise.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Business Tour - Online Multiplayer Board Game",
+    "executable": "businesstour.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cabal 2",
+    "executable": "cabal2main.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "CABAL Online",
+    "executable": "cabalmain.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Cthulhu",
+    "executable": "callofcthulhu.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty 2",
+    "executable": "cod2mp_s.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty 2",
+    "executable": "cod2sp_s.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty 4: Modern Warfare",
+    "executable": "iw3mp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty 4: Modern Warfare",
+    "executable": "iw3sp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops",
+    "executable": "blackops.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops",
+    "executable": "blackopsmp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops 4",
+    "executable": "blackops4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops 7",
+    "executable": "cod25-cod.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops 7",
+    "executable": "sp25-cod.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops Cold War",
+    "executable": "blackopscoldwar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops II",
+    "executable": "t6mp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops II",
+    "executable": "t6zm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Black Ops III",
+    "executable": "blackops3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Infinite Warfare",
+    "executable": "iw7_ship.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Modern Warfare 2",
+    "executable": "iw4mp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Modern Warfare 2",
+    "executable": "iw4sp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Modern Warfare 3",
+    "executable": "iw5mp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Modern Warfare 3",
+    "executable": "iw5sp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Modern Warfare 4",
+    "executable": "cod26-cod.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: Modern Warfare 4",
+    "executable": "sp26-cod.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: World at War",
+    "executable": "codwaw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Duty: World at War",
+    "executable": "codwawmp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Juarez",
+    "executable": "coj.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Juarez",
+    "executable": "coj_dx10.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of Juarez: Bound In Blood",
+    "executable": "cojbibgame_x86.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call of War",
+    "executable": "call of war.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Call to Arms",
+    "executable": "call_to_arms.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Car Mechanic Simulator 2015",
+    "executable": "cms2015.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Car Mechanic Simulator 2018",
+    "executable": "cms2018.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Card Hunter",
+    "executable": "cardhunter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cargo Commander",
+    "executable": "cargocommander.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "CastleMiner Z",
+    "executable": "castleminerz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cataclysm: Dark Days Ahead",
+    "executable": "cataclysm-tiles.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Celeste",
+    "executable": "celeste.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Chaos Reborn",
+    "executable": "chaosrebornwin64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Child of Light",
+    "executable": "childoflight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Chivalry: Medieval Warfare",
+    "executable": "cmw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Chronicon",
+    "executable": "chronicon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cities in Motion",
+    "executable": "cities in motion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cities: Skylines",
+    "executable": "cities.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clash Royale",
+    "executable": "com.supercell.clashroyale.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clicker Heroes",
+    "executable": "clicker heroes.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clive Barker's Hellraiser: Revival",
+    "executable": "hellraiser-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clive Barker's Hellraiser: Revival",
+    "executable": "hellraiser.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clone Drone in the Danger Zone",
+    "executable": "clone drone in the danger zone.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clonk Rage",
+    "executable": "clonk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cloudbuilt",
+    "executable": "cloudbuilt.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clouds & Sheep 2",
+    "executable": "cloudsandsheep2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Clustertruck",
+    "executable": "clustertruck.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "colin mcrae: DiRT 2",
+    "executable": "dirt2_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Coloring Pixels",
+    "executable": "coloringpixels.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Combat Arms",
+    "executable": "combatarms.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Combat Mission: Black Sea",
+    "executable": "cm black sea.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Combat Mission: Shock Force",
+    "executable": "cm shock force.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Comedy Night",
+    "executable": "comedy night.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Command & Conquer 3: Kane's Wrath",
+    "executable": "cnc3ep1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Command & Conquer: Red Alert 3",
+    "executable": "ra3ep1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Company of Heroes",
+    "executable": "reliccoh.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Company of Heroes 2",
+    "executable": "reliccoh2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Conan Exiles",
+    "executable": "conansandbox.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Construction Simulator 2015",
+    "executable": "consim2015.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Contagion",
+    "executable": "contagion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Control",
+    "executable": "control_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Control",
+    "executable": "control_dx12.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cook, Serve, Delicious!",
+    "executable": "csdgogbuild.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cook, Serve, Delicious!",
+    "executable": "csdsteambuild.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cook, Serve, Delicious! 2!!",
+    "executable": "csd2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cortex Command",
+    "executable": "cortex command.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "CosmicBreak2",
+    "executable": "cosmicbreak2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "CosmicLeague_US",
+    "executable": "cosmicleague.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Counter-Strike: Global Offensive",
+    "executable": "csgo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crab Champions",
+    "executable": "crabchampions-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crash Bandicoot N. Sane Trilogy",
+    "executable": "crashbandicootnsanetrilogy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crawl",
+    "executable": "crawl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crazy Machines 3",
+    "executable": "cm3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Creativerse",
+    "executable": "creativerse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Creeper World 2",
+    "executable": "creeper world 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Creeper World 3: Arc Eternal",
+    "executable": "cw3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crimson Moon",
+    "executable": "crimsonmoonng.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crimsonland",
+    "executable": "crimsonland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crookz: The Big Heist",
+    "executable": "crookz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "CrossCode",
+    "executable": "crosscode-beta.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crossout Remastered",
+    "executable": "crossout-d3d9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crossout Remastered",
+    "executable": "crossout.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crowfall",
+    "executable": "crowfallclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crusader Kings II",
+    "executable": "ck2game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crush Crush",
+    "executable": "crushcrush.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cry of Fear",
+    "executable": "cof.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crypt of the NecroDancer",
+    "executable": "necrodancer.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cryptark",
+    "executable": "cryptark.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crysis",
+    "executable": "crysis64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crysis 2: Maximum Edition",
+    "executable": "crysis2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Crysis 3",
+    "executable": "crysis3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "CS2D",
+    "executable": "cs2d.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cuphead",
+    "executable": "cuphead.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cyphers",
+    "executable": "cyphers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Cyphers Game",
+    "executable": "graszyfrow.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dandara",
+    "executable": "dandara.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Danganronpa 2: Goodbye Despair",
+    "executable": "dr2_us.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Danganronpa: Trigger Happy Havoc",
+    "executable": "danganronpa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Danmaku Amanojaku: Impossible Spell Card",
+    "executable": "th143.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Danmaku Amanojaku: Impossible Spell Card",
+    "executable": "th143e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dark and Light",
+    "executable": "dnl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DARK SOULS III",
+    "executable": "darksoulsiii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dark Souls: Remastered",
+    "executable": "darksoulsremastered.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darkest Dungeon",
+    "executable": "darkest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darkest Hour: A Hearts of Iron Game",
+    "executable": "darkest hour.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darkest Hour: A Hearts of Iron Game",
+    "executable": "darkest houren.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darkest Hour: A Hearts of Iron Game",
+    "executable": "darkest hourkr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darksiders II: Deathinitive Edition",
+    "executable": "darksiders2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darksiders III",
+    "executable": "darksiders3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darksiders: Warmastered Edition",
+    "executable": "darksiders1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darksiders: Warmastered Edition",
+    "executable": "darksiderspc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DarkStar One",
+    "executable": "darkstarone.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darkwood",
+    "executable": "darkwood.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Darwin Project",
+    "executable": "darwin-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dauntless",
+    "executable": "dauntless-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dawn of Discovery",
+    "executable": "anno4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dawn of Man",
+    "executable": "dawnofman.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Day of Infamy",
+    "executable": "dayofinfamy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DayZ",
+    "executable": "dayz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DayZ",
+    "executable": "dayz_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DC Universe Online",
+    "executable": "dcgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "de Blob",
+    "executable": "deblob.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "De Blob 2",
+    "executable": "deblob2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Age",
+    "executable": "deadage.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead by Daylight",
+    "executable": "deadbydaylight-egs-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead by Daylight",
+    "executable": "deadbydaylight-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Cells",
+    "executable": "deadcells.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Frontier 2",
+    "executable": "deadfrontier2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Island: Definitive Edition",
+    "executable": "deadislandgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Island: Riptide - Definitive Edition",
+    "executable": "deadislandgame_x86_rwdi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Island: Riptide - Definitive Edition",
+    "executable": "deadislandriptidegame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Maze",
+    "executable": "deadmaze.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Rising 2",
+    "executable": "deadrising2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Rising 3",
+    "executable": "deadrising3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Space",
+    "executable": "dead space.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dead Space 2",
+    "executable": "deadspace2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DeadCore",
+    "executable": "deadcore.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deadlight: Director's Cut",
+    "executable": "lotdgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deadly 30",
+    "executable": "deadly30.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deadzone Rogue 2",
+    "executable": "deadzone2steam.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deathgarden: BLOODHARVEST",
+    "executable": "theexit-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deceit",
+    "executable": "deceit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deep Rock Galactic",
+    "executable": "fsd-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DEEP SPACE WAIFU",
+    "executable": "deep space waifu.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Defense Grid 2",
+    "executable": "defensegrid2_release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Defiance",
+    "executable": "defiance.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Delta Force",
+    "executable": "deltaforceclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Delta Force: Task Force Dagger",
+    "executable": "dftfd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Democracy 3",
+    "executable": "democracy3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Depression Quest",
+    "executable": "depressionquest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Depth",
+    "executable": "depthgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Descenders",
+    "executable": "descenders.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Destiny 2",
+    "executable": "destiny2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deus Ex: Game of the Year Edition",
+    "executable": "deusex.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deus Ex: Human Revolution - Director's Cut",
+    "executable": "dxhr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deus Ex: Human Revolution - Director's Cut",
+    "executable": "dxhrdc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Deus Ex: Mankind Divided",
+    "executable": "dxmd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Devil May Cry 4: Special Edition",
+    "executable": "devilmaycry4_dx10.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Devil May Cry 4: Special Edition",
+    "executable": "devilmaycry4_dx9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Devil May Cry 4: Special Edition",
+    "executable": "devilmaycry4specialedition.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Devil May Cry 4: Special Edition",
+    "executable": "devimaycry4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Devilian",
+    "executable": "devilian.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diablo",
+    "executable": "diablo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diablo II",
+    "executable": "diablo ii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diablo III",
+    "executable": "diablo iii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diablo III",
+    "executable": "diablo iii64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diadra Empty",
+    "executable": "diadraempty.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diadra Empty",
+    "executable": "diadraempty154lw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Diadra Empty",
+    "executable": "diadraempty154plus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dino D-Day",
+    "executable": "dinodday.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DiRT 4",
+    "executable": "dirt4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DiRT Rally",
+    "executable": "drt.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Disciples II: Gallean's Return",
+    "executable": "discipl2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dishonored",
+    "executable": "dishonored.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dishonored 2",
+    "executable": "dishonored2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Disney Infinity 2.0: Gold Edition",
+    "executable": "disneyinfinity2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Disney Infinity 3.0: Gold Edition",
+    "executable": "disneyinfinity3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DmC: Devil May Cry",
+    "executable": "dmc-devilmaycry.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dofus",
+    "executable": "dofus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Doki Doki Literature Club!",
+    "executable": "ddlc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Domina",
+    "executable": "domina.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dominions 4: Thrones of Ascension",
+    "executable": "dominions4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DOOM",
+    "executable": "doomx64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Doom 3",
+    "executable": "doom3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Door Kickers",
+    "executable": "doorkickers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dota Underlords",
+    "executable": "underlords.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Double Dragon Neon",
+    "executable": "doubledragon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Double Spoiler: Touhou Bunkachou",
+    "executable": "th125.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Double Spoiler: Touhou Bunkachou",
+    "executable": "th125e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Downwell",
+    "executable": "downwell.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Age II",
+    "executable": "dragonage2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Age: Inquisition",
+    "executable": "dragonageinquisition.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Ball FighterZ",
+    "executable": "dbfighterz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Ball: Xenoverse",
+    "executable": "dbxv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Ball: Xenoverse 2",
+    "executable": "dbxv2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Fin Soup",
+    "executable": "dragonfinsoup.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Nest",
+    "executable": "dragonnest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon Quest XI: Echoes of an Elusive Age",
+    "executable": "dragon quest xi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon's Dogma Online",
+    "executable": "ddo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragon's Dogma: Dark Arisen",
+    "executable": "ddda.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dragonheir: Silent Gods",
+    "executable": "dragonheir.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DragonSword: Awakening",
+    "executable": "dsclient-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DragonSword: Awakening",
+    "executable": "dsclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dreadnought",
+    "executable": "dreadgame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dreamfall Chapters",
+    "executable": "dreamfall chapters.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "DropZone",
+    "executable": "dropzonesteamclient_x32_rel.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dub Dash",
+    "executable": "dubdash.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Duck Game",
+    "executable": "duckgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Duelyst",
+    "executable": "duelyst.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Duet Night Abyss",
+    "executable": "em-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Duke Nukem Forever",
+    "executable": "dukeforever.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungeon Fighter Online",
+    "executable": "dfo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungeon of the Endless",
+    "executable": "dungeonoftheendless.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungeonland",
+    "executable": "dungeonland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungeons & Dragons Online",
+    "executable": "dndclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungeons & Dragons Online",
+    "executable": "dndclient64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungeons 2",
+    "executable": "dungeons2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dungreed",
+    "executable": "dungreed.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dust: An Elysian Tail",
+    "executable": "dustaet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dustforce DX",
+    "executable": "dustforce.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dwarf Fortress",
+    "executable": "dwarf fortress.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Dying Light",
+    "executable": "dyinglightgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Earth Defense Force 4.1: The Shadow of New Despair",
+    "executable": "edf41.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ELEX",
+    "executable": "elex.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Elite: Dangerous",
+    "executable": "elitedangerous.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Elite: Dangerous",
+    "executable": "elitedangerous32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Elite: Dangerous",
+    "executable": "elitedangerous64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Elsword",
+    "executable": "elsword.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Emily Is Away",
+    "executable": "emily is away.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "EMPULSE",
+    "executable": "orionclient-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ENDLESS Legend",
+    "executable": "endlesslegend.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Endless Space 2",
+    "executable": "endlessspace2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Entropia Universe",
+    "executable": "entropia.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Escape Dead Island",
+    "executable": "escapedeadisland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Escape from Tarkov",
+    "executable": "escapefromtarkov.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Escape from Tarkov: Arena",
+    "executable": "escapefromtarkovarena.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Estranged: The Departure",
+    "executable": "insulam-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Euro Truck Simulator",
+    "executable": "eurotrucks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Euro Truck Simulator 2",
+    "executable": "eurotrucks2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Europa Universalis III",
+    "executable": "eu3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Europa Universalis III",
+    "executable": "eu3game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Europa Universalis IV",
+    "executable": "eu4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Everlasting Summer",
+    "executable": "everlasting summer.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "EverQuest",
+    "executable": "eqclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "EverQuest",
+    "executable": "eqgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "EverQuest II",
+    "executable": "everquest2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Evoland 2",
+    "executable": "evoland2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F.E.A.R.",
+    "executable": "fear.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F.E.A.R.",
+    "executable": "fearxp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F.E.A.R. 2: Project Origin",
+    "executable": "fear2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F.E.A.R. 3",
+    "executable": "f.e.a.r. 3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F1 2015",
+    "executable": "f1_2015.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F1 2016",
+    "executable": "f1_2016.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F1 2017",
+    "executable": "f1_2017.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "F1 2018",
+    "executable": "f1_2018.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fable Anniversary",
+    "executable": "fable anniversary.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fable: The Lost Chapters",
+    "executable": "fable.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Factorio",
+    "executable": "factorio.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fade to Silence",
+    "executable": "whitesilence-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Faeria",
+    "executable": "faeria.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fairy Fencer F",
+    "executable": "fairyfencer.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fall Guys",
+    "executable": "fallguys_client_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout 2",
+    "executable": "fallout2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout 2",
+    "executable": "fallout2hr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout 3: Game of the Year Edition",
+    "executable": "fallout3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout 4",
+    "executable": "fallout4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout 4 VR",
+    "executable": "fallout4vr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout 76",
+    "executable": "fallout76.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout Shelter",
+    "executable": "falloutshelter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout: A Post Nuclear Role Playing Game",
+    "executable": "falloutw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fallout: New Vegas",
+    "executable": "falloutnv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry",
+    "executable": "farcry.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry 2",
+    "executable": "farcry2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry 3",
+    "executable": "farcry3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry 3",
+    "executable": "farcry3_d3d11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry 3 Blood Dragon",
+    "executable": "fc3_blooddragon_d3d11_b.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry 5",
+    "executable": "farcry5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry New Dawn",
+    "executable": "farcrynewdawn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Far Cry: Primal",
+    "executable": "fcprimal.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Farm Together",
+    "executable": "farmtogether.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Farming Simulator 15",
+    "executable": "farmingsimulator2015game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Farming Simulator 17",
+    "executable": "farmingsimulator2017game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fez",
+    "executable": "fez.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FIFA 15",
+    "executable": "fifa15.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FIFA 16",
+    "executable": "fifa16.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FIFA 17",
+    "executable": "fifa17.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FIFA 18",
+    "executable": "fifa18.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Final Fantasy III",
+    "executable": "ff3_win32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Final Fantasy V",
+    "executable": "ffv_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Final Fantasy VI",
+    "executable": "ff6.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Final Fantasy VII",
+    "executable": "ff7_en.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY VIII",
+    "executable": "ff8_en.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY VIII",
+    "executable": "ff8_es.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY VIII",
+    "executable": "ff8_fr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY X/X-2 HD Remaster",
+    "executable": "ffx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY XIII",
+    "executable": "ffxiiiimg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY XIII-2",
+    "executable": "ffxiii2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY XIII-2",
+    "executable": "ffxiii2img.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY XIV ONLINE",
+    "executable": "ffxiv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FINAL FANTASY XIV ONLINE",
+    "executable": "ffxiv_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FireFall",
+    "executable": "firefallclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Firewatch",
+    "executable": "firewatch.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fishing Planet",
+    "executable": "fishingplanet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Five Nights at Freddy's",
+    "executable": "fivenightsatfreddys.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Five Nights at Freddy's 2",
+    "executable": "fivenightsatfreddys2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Flamebreak",
+    "executable": "flamebreak.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Flash Flash Revolution",
+    "executable": "ffr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FlatOut 2",
+    "executable": "flatout2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FlatOut: Ultimate Carnage",
+    "executable": "fouc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "For Honor",
+    "executable": "forhonor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "For the King",
+    "executable": "ftk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Forsaken Remastered",
+    "executable": "selkis_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fortified",
+    "executable": "fenris-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Forts",
+    "executable": "forts.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Forza Horizon 3",
+    "executable": "forza_x64_release_final.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Forza Horizon 4",
+    "executable": "forzahorizon4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Forza Horizon 5",
+    "executable": "forzahorizon5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Forza Motorsport 7",
+    "executable": "forzamotorsport7.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fractured Space",
+    "executable": "fractured space.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fractured Space",
+    "executable": "spacegame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FragPunk",
+    "executable": "fragpunk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Fran Bow",
+    "executable": "fran bow.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Freeman: Guerrilla Warfare",
+    "executable": "freeman guerrilla warfare.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Freestyle2: Street Basketball",
+    "executable": "freestyle2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Friday the 13th: The Game",
+    "executable": "summercamp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "From Dust",
+    "executable": "from_dust.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "From the Depths",
+    "executable": "from_the_depths.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Frostpunk",
+    "executable": "frostpunk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "FTL: Faster Than Light",
+    "executable": "ftlgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Full Spectrum Warrior: Ten Hammers",
+    "executable": "fsw2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Furcadia",
+    "executable": "furcadia.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Furi",
+    "executable": "furi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Future Wars",
+    "executable": "futurewars.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gahkthun of the Golden Lightning: Steam Edition",
+    "executable": "gahkthun.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Galactic Civilizations II: Ultimate Edition",
+    "executable": "gc2twilightofthearnor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Game Royale 2 - The Secret of Jannis Island",
+    "executable": "gameroyale2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gang Beasts",
+    "executable": "gang beasts.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Garfield Kart",
+    "executable": "garfield_master7.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Garfield Kart",
+    "executable": "garfieldkartnomulti.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gears 5",
+    "executable": "gears5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gears of War 4",
+    "executable": "geargame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Genital Jousting",
+    "executable": "genitaljousting.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Genshin Impact",
+    "executable": "genshinimpact.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Geometry Dash",
+    "executable": "geometrydash.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gigantic",
+    "executable": "rxgame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Goat Simulator",
+    "executable": "goatgame-win32-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "God Eater 2: Rage Burst",
+    "executable": "ge2rb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "GODDESS OF VICTORY: NIKKE",
+    "executable": "nikke.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gold Mining Simulator",
+    "executable": "goldrushthegame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Golf It!",
+    "executable": "golfit-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Golf With Your Friends",
+    "executable": "golf with your friends.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "GoNNER",
+    "executable": "gonner.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "GORN",
+    "executable": "gorn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "GourMelee",
+    "executable": "gourmelee.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Governor of Poker 3",
+    "executable": "gop3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Chase Classic",
+    "executable": "grandchase.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto III",
+    "executable": "gta3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto IV",
+    "executable": "gtaiv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto V Legacy",
+    "executable": "gta5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto: San Andreas",
+    "executable": "gta-sa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto: San Andreas",
+    "executable": "gta_sa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto: Vice City",
+    "executable": "gta--vc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grand Theft Auto: Vice City",
+    "executable": "gta-vc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grandia II HD Remaster",
+    "executable": "grandia2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grav",
+    "executable": "caggame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gravebound",
+    "executable": "gravebound.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Graveyard Keeper",
+    "executable": "graveyard keeper.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grey Goo",
+    "executable": "goog.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grid 2",
+    "executable": "grid2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grid 2",
+    "executable": "grid2_avx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "GRID: Autosport",
+    "executable": "gridautosport_avx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grim Dawn",
+    "executable": "grim dawn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grisaia Phantom Trigger Vol.2",
+    "executable": "gpt_vol2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Groove Coaster for Steam",
+    "executable": "gcst.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grotesque Tactics: Evil Heroes",
+    "executable": "grotesque tactics.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Grow Home",
+    "executable": "growhome.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guild of Dungeoneering",
+    "executable": "dungeoneering.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guild Wars 2",
+    "executable": "gw2-64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guild Wars 2",
+    "executable": "gw2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guilty Gear Xrd: Revelator",
+    "executable": "guiltygearxrd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guilty Gear XX Accent Core Plus R",
+    "executable": "ggxxacpr_win.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guitar Hero III: Legends of Rock",
+    "executable": "gh3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guitar Hero World Tour",
+    "executable": "ghwt.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gunpoint",
+    "executable": "gunpoint.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guns N' Boxes",
+    "executable": "gunsnboxes.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Guns Up!",
+    "executable": "guns up.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Gwent: The Witcher Card Game",
+    "executable": "gwent.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hacknet",
+    "executable": "hacknet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Half Dead",
+    "executable": "halfdead.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Half-Life 2",
+    "executable": "hl2hl2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Halo: Custom Edition",
+    "executable": "haloce.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Halo: The Master Chief Collection",
+    "executable": "mcc-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hammerwatch",
+    "executable": "hammerwatch.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hand of Fate",
+    "executable": "hand of fate.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hand Simulator",
+    "executable": "hand simulator.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hard West",
+    "executable": "hardwest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hate Plus",
+    "executable": "hate plus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hatoful Boyfriend",
+    "executable": "hatoful.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hawken",
+    "executable": "hawkengame-win32-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hawken",
+    "executable": "hawkengame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearthstone",
+    "executable": "hearthstone.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearts of Iron II: Complete",
+    "executable": "hoi2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearts of Iron III",
+    "executable": "hoi3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearts of Iron III",
+    "executable": "hoi3_tfh.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearts of Iron III",
+    "executable": "hoi3_tfh_kor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearts of Iron III",
+    "executable": "hoi3game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hearts of Iron IV",
+    "executable": "hoi4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heat Signature",
+    "executable": "heat_signature.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heavy Weapon Deluxe",
+    "executable": "heavyweapon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Helbreath USA",
+    "executable": "helbreath.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hellblade: Senua's Sacrifice",
+    "executable": "hellbladegame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hellbound: Survival Mode",
+    "executable": "hellbound-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "HELLDIVERS",
+    "executable": "helldivers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hellion",
+    "executable": "hellion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hero Siege",
+    "executable": "hero_siege.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes & Generals",
+    "executable": "heroesandgeneralsdesktop.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes & Generals",
+    "executable": "hng.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes of Hammerwatch",
+    "executable": "hwr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes of Might & Magic III: HD Edition",
+    "executable": "homm3 2.0.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes of Newerth",
+    "executable": "hon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes of the Storm",
+    "executable": "heroes of the storm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes of the Storm",
+    "executable": "heroesofthestorm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Heroes of the Storm",
+    "executable": "heroesofthestorm_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hidden Folks",
+    "executable": "hidden folks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hide and Shriek",
+    "executable": "hideandshriek-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "High Octane Drift",
+    "executable": "highoctanedrift.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Highguard",
+    "executable": "highguardclient-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hitman: Absolution",
+    "executable": "hma.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hitman: Blood Money",
+    "executable": "hitmanbloodmoney.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "HIVESWAP: Act 1",
+    "executable": "hiveswap-act1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hob",
+    "executable": "hob.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Holdfast: Nations At War",
+    "executable": "holdfast naw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hollow Knight",
+    "executable": "hollow_knight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Holodrive",
+    "executable": "holodrive.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Holy Avatar Vs Maidens of the Dead",
+    "executable": "holyavatarvs.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Homeworld: Deserts of Kharak",
+    "executable": "desertsofkharak32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Homeworld: Deserts of Kharak",
+    "executable": "desertsofkharak64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hoshizora no Memoria: Wish Upon a Shooting Star HD",
+    "executable": "hoshimemo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hot Dogs, Horseshoes & Hand Grenades",
+    "executable": "h3vr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hot Lava",
+    "executable": "hotlava.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hotline Miami",
+    "executable": "hotlinemiami.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hotline Miami 2: Wrong Number",
+    "executable": "hotlinemiami2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "House Flipper",
+    "executable": "houseflipper.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "House Party",
+    "executable": "houseparty.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "How to Survive",
+    "executable": "howtosurvive.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "HOW TO SURVIVE 2",
+    "executable": "howtosurvive2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hunger Dungeon",
+    "executable": "hungerdungeon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "HunieCam Studio",
+    "executable": "huniecamstudio.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "HuniePop",
+    "executable": "huniepop.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hurtworld",
+    "executable": "hurtworld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hurtworld",
+    "executable": "hurtworldclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hyper Light Drifter",
+    "executable": "hyperlightdrifter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hyper Universe",
+    "executable": "hyperuniverse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hyperdimension Neptunia Re;Birth1",
+    "executable": "neptuniarebirth1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hyperdimension Neptunia Re;Birth2: Sisters Generation",
+    "executable": "neptuniarebirth2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hyperdimension Neptunia Re;Birth3: V Generation",
+    "executable": "neptuniarebirth3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Hytale",
+    "executable": "hytaleclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "I Am Alive",
+    "executable": "iamalive_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "I am Bread",
+    "executable": "iambread.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "I Wanna Be The Boshy",
+    "executable": "i wanna be the boshy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ibb & obb",
+    "executable": "ibbobb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Idle Champions of the Forgotten Realms",
+    "executable": "idledragons.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "IL-2 Sturmovik: Battle of Stalingrad",
+    "executable": "il-2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "In Between",
+    "executable": "in between.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "In Death",
+    "executable": "indeath-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Indiana Jones and the Fate of Atlantis",
+    "executable": "indiana jones and the fate of atlantis.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Infestation: The New Z",
+    "executable": "thenewz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Injustice 2",
+    "executable": "injustice2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Injustice: Gods Among Us - Ultimate Edition",
+    "executable": "injustice.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Insurgency",
+    "executable": "insurgency.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Insurgency: Sandstorm",
+    "executable": "insurgencyclient-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Into the Breach",
+    "executable": "breach.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Intruder",
+    "executable": "intruder.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Invisible, Inc.",
+    "executable": "invisibleinc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Invokers: Titan Legacy",
+    "executable": "invokers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "iRacing",
+    "executable": "iracingsim.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "iRacing",
+    "executable": "iracingsim64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Iron Snout",
+    "executable": "ironsnout.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Islands of Nyne: Battle Royale",
+    "executable": "ionbranch.exe"
+  },
+  {
+    "category": "Tool.Simulation",
+    "displayName": "IvAc",
+    "executable": "ivac.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Jade Empire: Special Edition",
+    "executable": "jadeempire.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Jalopy",
+    "executable": "jalopy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Job Simulator: The 2050 Archives",
+    "executable": "jobsimulator.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Jotun: Valhalla Edition",
+    "executable": "jotun.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Journey of a Roach",
+    "executable": "joar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Jurassic Park: The Game",
+    "executable": "jurassicpark100.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Jurassic World Evolution",
+    "executable": "jwe.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Just Cause",
+    "executable": "justcause.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Just Cause 2",
+    "executable": "justcause2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Just Cause 3",
+    "executable": "justcause3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Just Dance 2017",
+    "executable": "jd2017.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Just Fishing",
+    "executable": "justfishing.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Justice League VR: The Complete Experience",
+    "executable": "justice_league_vr_the_complete_experience-1.0.0-htcvive-release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Justice League VR: The Complete Experience",
+    "executable": "justice_league_vr_the_complete_experience-1.0.1-htcvive-release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kara no Shojo 2",
+    "executable": "kara no shojo 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kathy Rain",
+    "executable": "kathyrain.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Keep Talking and Nobody Explodes",
+    "executable": "ktane.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kerbal Space Program",
+    "executable": "ksp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kerbal Space Program",
+    "executable": "ksp_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Killer is Dead: Nightmare Edition",
+    "executable": "kidgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Killer Queen Black",
+    "executable": "killer queen black.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Killing Floor",
+    "executable": "killingfloor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Killing Floor 2",
+    "executable": "kfgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kindred Spirits on the Roof",
+    "executable": "kindredspirits.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "King Arthur's Gold",
+    "executable": "kag.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "King of Meat",
+    "executable": "kingofmeat-release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kingdoms and Castles",
+    "executable": "kingdomsandcastles.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Knights of Pen and Paper II",
+    "executable": "kopp2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Kritika: REBOOT",
+    "executable": "kritika_client.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Krosmaster Arena",
+    "executable": "krosmaster arena.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Krosmaster Arena",
+    "executable": "krosmaster.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "L.A. Noire",
+    "executable": "lanoire.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lara Croft and the Guardian of Light",
+    "executable": "lcgol.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Last Day of June",
+    "executable": "lastdayofjune.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Last Year: The Nightmare",
+    "executable": "lastyear-win64-shippinggame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LawBreakers",
+    "executable": "lawbreakers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Layers of Fear",
+    "executable": "layers of fear.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Learn to Fly 3",
+    "executable": "learn to fly 3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Left 4 Dead",
+    "executable": "left4dead.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Left 4 Dead 2",
+    "executable": "left4dead2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Legend of Dungeon",
+    "executable": "legendofdungeon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Legion TD 2",
+    "executable": "legion td 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Batman 2: DC Super Heroes",
+    "executable": "legobatman2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Batman: The Videogame",
+    "executable": "legobatman.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Harry Potter: Years 1-4",
+    "executable": "legoharrypotter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Harry Potter: Years 5-7",
+    "executable": "harry2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Jurassic World",
+    "executable": "legojurassicworld_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Marvel's Avengers",
+    "executable": "legomarvelavengers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Marvel's Avengers",
+    "executable": "legomarvelavengers_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Star Wars: The Complete Saga",
+    "executable": "legostarwarssaga.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Star Wars: The Force Awakens",
+    "executable": "legoswtfa_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO The Hobbit",
+    "executable": "legohobbit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LEGO Worlds",
+    "executable": "lego_worlds_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Let It Die",
+    "executable": "brggame-steam.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Let Them Come",
+    "executable": "letthemcome.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lethal League",
+    "executable": "lethalleague.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lethal League Blaze",
+    "executable": "llblaze.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Life Is Strange",
+    "executable": "lifeisstrange.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Life Is Strange: Before the Storm",
+    "executable": "life is strange - before the storm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LIGHTNING RETURNS: FINAL FANTASY XIII",
+    "executable": "lrff13.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LIMBO",
+    "executable": "limbo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Limit Ragnarok Online",
+    "executable": "lro.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lineage II",
+    "executable": "l2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lineage II",
+    "executable": "lineageii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Little Nightmares",
+    "executable": "littlenightmares.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Loadout",
+    "executable": "loadout.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lock's Quest",
+    "executable": "locksquest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Long Live Santa!",
+    "executable": "long live santa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Long Live the Queen",
+    "executable": "longlivethequeen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Looterkings",
+    "executable": "looterkings.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lords of the Fallen",
+    "executable": "lordsofthefallen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lost Castle",
+    "executable": "lost_castle.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lost Horizon 2",
+    "executable": "losthorizon2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lost Saga",
+    "executable": "lostsaga.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lovely Planet",
+    "executable": "lovelyplanet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lovers in a Dangerous Spacetime",
+    "executable": "loversinadangerousspacetime.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Lumini",
+    "executable": "lumini_win64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "LYNE",
+    "executable": "lyne.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mabinogi",
+    "executable": "mabinogi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MAD MACHINES",
+    "executable": "madmachines.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mad Max",
+    "executable": "madmax.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mafia II",
+    "executable": "mafia2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mafia III",
+    "executable": "mafia3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Magic Duels",
+    "executable": "magicduels.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Magic Realm: Online",
+    "executable": "mro-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Magic: The Gathering Arena",
+    "executable": "mtga.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Magicite",
+    "executable": "magicite.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Magicka",
+    "executable": "magicka.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Magicka 2",
+    "executable": "magicka2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Majesty Gold HD",
+    "executable": "majestyhd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MapleRoyals",
+    "executable": "mapleroyals.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MapleStory 2",
+    "executable": "maplestory2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "March of Giants",
+    "executable": "thelineclient-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "March of Giants",
+    "executable": "thelineclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Marvel Heroes",
+    "executable": "marvelheroes2015.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Marvel Heroes 2016",
+    "executable": "marvelheroes2016.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mass Effect",
+    "executable": "masseffect.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mass Effect 2",
+    "executable": "masseffect2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mass Effect 3",
+    "executable": "masseffect3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mass Effect: Andromeda - Deluxe Edition",
+    "executable": "masseffectandromeda.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Master Reboot",
+    "executable": "masterreboot.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Masters of Anima",
+    "executable": "masters of anima.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Max Payne 3",
+    "executable": "maxpayne3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MechWarrior Online",
+    "executable": "mechwarrioronline.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MechWarrior Online",
+    "executable": "mwoclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Medieval Engineers",
+    "executable": "medievalengineers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Medieval II: Total War",
+    "executable": "medieval2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Melty Blood Actress Again Current Code",
+    "executable": "mbaa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Men of Valor",
+    "executable": "menofvalor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Men of War: Assault Squad",
+    "executable": "mow_assault_squad.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Men of War: Assault Squad",
+    "executable": "mow_assault_squad_ed.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Men of War: Assault Squad",
+    "executable": "mow_assualt_squad.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Men of War: Assault Squad 2",
+    "executable": "mowas2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Men of War: Assault Squad 2",
+    "executable": "mowas_2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Meridian: New World",
+    "executable": "meridian - new world.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Meridian: Squad 22",
+    "executable": "squad22.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metal Gear Rising: Revengeance",
+    "executable": "metal gear rising revengeance.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metal Gear Solid",
+    "executable": "mgsi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metal Gear Solid 2: Substance",
+    "executable": "mgs2_sse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metal Gear Solid V: Ground Zeroes",
+    "executable": "mgsgroundzeroes.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metal Gear Solid V: The Phantom Pain",
+    "executable": "mgsvmgo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metal Gear Solid V: The Phantom Pain",
+    "executable": "mgsvtpp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Meteor 60 Seconds!",
+    "executable": "meteor60seconds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metro 2033 Redux",
+    "executable": "metro2033.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metro Conflict: The Origin",
+    "executable": "metroconflict.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Metro: Last Light Redux",
+    "executable": "metroll.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Micro Machines World Series",
+    "executable": "micromachines.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Microsoft Flight Simulator",
+    "executable": "flightsimulator.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Microsoft Flight Simulator X: Steam Edition",
+    "executable": "fsx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Midair",
+    "executable": "midair-win64-test.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Middle-earth: Shadow of Mordor",
+    "executable": "shadowofmordor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Middle-earth: Shadow of War",
+    "executable": "shadowofwar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Might & Magic Heroes VII",
+    "executable": "mmh7game-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mighty No. 9",
+    "executable": "mn9game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MINDNIGHT",
+    "executable": "mindnight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mini Metro",
+    "executable": "minimetro.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Minion Masters",
+    "executable": "minionmasters.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mirage: Arcane Warfare",
+    "executable": "tbl-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mirror's Edge",
+    "executable": "mirrorsedge.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mirror's Edge Catalyst",
+    "executable": "mirrorsedgecatalyst.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Miscreated",
+    "executable": "miscreated.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mist Survival",
+    "executable": "mistsurv-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mitos.is: The Game",
+    "executable": "mitosis.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mobius Final Fantasy",
+    "executable": "mobiusff.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Modern Combat Versus",
+    "executable": "moderncombatversus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Momodora: Reverie Under the Moonlight",
+    "executable": "momodorarutm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Monaco: What's Yours Is Mine",
+    "executable": "monaco.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Monkey Island 2 Special Edition: LeChuck's Revenge",
+    "executable": "monkey2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Monster Hunter: World",
+    "executable": "monsterhunterworld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Monster Prom",
+    "executable": "monsterprom.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Moon Hunters",
+    "executable": "moonhunters.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Moonbase Alpha",
+    "executable": "moonbasealphagame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Moonlighter",
+    "executable": "moonlighter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MORDHAU",
+    "executable": "mordhau-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mortal Kombat X",
+    "executable": "mk10.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mortal Kombat: Komplete Edition",
+    "executable": "mkke.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mothergunship",
+    "executable": "towerofguns2-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mount & Blade: With Fire and Sword",
+    "executable": "mb_wfas.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mount Your Friends",
+    "executable": "mountyourfriends.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mr. Triangle's Adventure",
+    "executable": "starfront.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MU Legend",
+    "executable": "mulegend.exe"
+  },
+  {
+    "category": "Tool.Gaming",
+    "displayName": "Mudlet",
+    "executable": "mudlet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MudRunner",
+    "executable": "mudrunner.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mugen Souls",
+    "executable": "mugensouls.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Munin",
+    "executable": "munin.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Murder Miners",
+    "executable": "murder miners.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Murderous Pursuits",
+    "executable": "murderouspursuits.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Mutant Year Zero: Road to Eden",
+    "executable": "zoneue4-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "MX vs. ATV: Unleashed",
+    "executable": "mxvsatv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "My Summer Car",
+    "executable": "mysummercar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "My Time at Portia",
+    "executable": "portia.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Napoleon: Total War",
+    "executable": "napoleon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+    "executable": "ns3fb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+    "executable": "nsuns3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Naruto Shippuden: Ultimate Ninja Storm 4",
+    "executable": "nsuns4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Naruto Shippuden: Ultimate Ninja Storm Revolution",
+    "executable": "nsunsr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Natural Selection 2",
+    "executable": "ns2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NBA 2K17",
+    "executable": "nba2k17.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NBA 2K18",
+    "executable": "nba2k18.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NBA 2K19",
+    "executable": "nba2k19.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Necropolis",
+    "executable": "necropolis.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Need for Speed",
+    "executable": "nfs16.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Need for Speed: Carbon",
+    "executable": "nfsc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Need for Speed: Hot Pursuit",
+    "executable": "nfs11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Need for Speed: Most Wanted",
+    "executable": "nfs13.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nekojishi",
+    "executable": "nekojishi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nekome: Nazi Hunter",
+    "executable": "nekomedemo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nekome: Nazi Hunter",
+    "executable": "nekomesteamdemo-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NEKOPARA Vol. 0",
+    "executable": "nekopara_vol0.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NEKOPARA Vol. 1",
+    "executable": "nekopara_vol1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Neo Aquarium: The King of Crustaceans",
+    "executable": "neoaquarium.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NEO Scavenger",
+    "executable": "neoscavenger.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Neocron Evolution",
+    "executable": "neocronclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Never Split the Party",
+    "executable": "never split the party.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Neverwinter",
+    "executable": "neverwinter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "New World: Aeternum",
+    "executable": "newworld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Next Car Game: Wreckfest",
+    "executable": "wreckfest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ni no Kuni II: Revenant Kingdom",
+    "executable": "nino2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nidhogg",
+    "executable": "nidhogg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NieR:Automata",
+    "executable": "nierautomata.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Night in the Woods",
+    "executable": "night in the woods.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nioh: Complete Edition",
+    "executable": "nioh.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nitronic Rush",
+    "executable": "nitronicrush.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Northgard",
+    "executable": "northgard.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nosgoth",
+    "executable": "nosgoth.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "NTE: Neverness to Everness",
+    "executable": "htgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Nuclear Throne",
+    "executable": "nuclearthrone.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Obduction",
+    "executable": "obduction-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Oddworld: New 'n' Tasty",
+    "executable": "nnt.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Of Guards and Thieves",
+    "executable": "ogat.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Offspring Fling!",
+    "executable": "offspring fling.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Offworld Trading Company",
+    "executable": "offworld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "OlliOlli2: Welcome to Olliwood",
+    "executable": "olliolli2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Omensight",
+    "executable": "omensight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "One Finger Death Punch",
+    "executable": "one finger death punch.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "One Piece: Pirate Warriors 3",
+    "executable": "oppw3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "OneShot",
+    "executable": "oneshot.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Onimusha: Way of the Sword",
+    "executable": "onimushawots.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Onimusha: Way of the Sword",
+    "executable": "onimushawots_demo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Onraid",
+    "executable": "onraid.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Onward",
+    "executable": "onward.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "OpenITG",
+    "executable": "openitg-pc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Organ Trail: Director's Cut",
+    "executable": "organtrail.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ori and the Blind Forest: Definitive Edition",
+    "executable": "ori.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ori and the Blind Forest: Definitive Edition",
+    "executable": "oride.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ORION: Prelude",
+    "executable": "dinohordegame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Orwell: Keeping an Eye on You",
+    "executable": "orwell.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Osiris: New Dawn",
+    "executable": "osirisnewdawn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "osu!",
+    "executable": "osu!.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Out of the Park Baseball 18",
+    "executable": "ootp18.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Outlast",
+    "executable": "olgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Outlast II",
+    "executable": "outlast2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Outriders",
+    "executable": "outriders-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Overcooked!",
+    "executable": "overcooked.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Overcooked! 2",
+    "executable": "overcooked2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Overgrowth",
+    "executable": "overgrowth.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "OVERKILL's The Walking Dead",
+    "executable": "otwd-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Overwatch",
+    "executable": "overwatch.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Owlboy",
+    "executable": "owlboy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Oxygen Not Included",
+    "executable": "oxygennotincluded.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Painkiller: Black Edition",
+    "executable": "painkiller.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Paint the Town Red",
+    "executable": "paintthetownred.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Paintball War",
+    "executable": "paintball war.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Paladins",
+    "executable": "paladins.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Papers, Please",
+    "executable": "papersplease.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Passpartout: The Starving Artist",
+    "executable": "passpartout.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pavlov VR",
+    "executable": "pavlov-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PAYDAY 2",
+    "executable": "payday2_win32_release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PAYDAY: The Heist",
+    "executable": "payday_win32_release.exe"
+  },
+  {
+    "category": "Tool.GameEmulation",
+    "displayName": "PCSX2",
+    "executable": "pcsx2-r5875.exe"
+  },
+  {
+    "category": "Tool.GameEmulation",
+    "displayName": "PCSX2",
+    "executable": "pcsx2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Peggle Extreme",
+    "executable": "peggleextreme.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Perpetuum",
+    "executable": "perpetuum.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Phantasy Star Online 2",
+    "executable": "pso2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Phantasy Star Online Blue Burst",
+    "executable": "psobb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Phantom Breaker: Battle Grounds",
+    "executable": "pbbg_win32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Phase Shift",
+    "executable": "phase_shift.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PickCrafter",
+    "executable": "pickcrafter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pillars of Eternity",
+    "executable": "pillarsofeternity.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pillars of Eternity II: Deadfire",
+    "executable": "pillarsofeternityii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pinball Arcade",
+    "executable": "pinaball arcade.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pinball Arcade",
+    "executable": "pinballarcade.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pirate101",
+    "executable": "pirate101.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pit People",
+    "executable": "pitpeople.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PixArk",
+    "executable": "pixark.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pixel Dungeon VR",
+    "executable": "pixel_dungeons.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pixel Heroes: Byte & Magic",
+    "executable": "pixel heroes - byte and magic.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pixel Worlds",
+    "executable": "pixelworlds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "pla_toon",
+    "executable": "pla_toon-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Plague Inc: Evolved",
+    "executable": "plagueincevolved.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Planet Coaster",
+    "executable": "planetcoaster.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Planet Nomads",
+    "executable": "planetnomads.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Planetbase",
+    "executable": "planetbase.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PlanetSide 2",
+    "executable": "planetside2_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PlanetSide 2",
+    "executable": "planetside2_x86.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Plants vs. Zombies",
+    "executable": "plantsvszombies.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Plants vs. Zombies: Garden Warfare 2 - Deluxe Edition",
+    "executable": "gw2.main_win64_retail.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PLAYNE",
+    "executable": "playne-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PokeMMO",
+    "executable": "pokemmo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Poker Night 2",
+    "executable": "pokernight2.exe"
+  },
+  {
+    "category": "Tool.Gaming",
+    "displayName": "PokerStars",
+    "executable": "pokerstars.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pokémon Trading Card Game Online",
+    "executable": "pokemon trading card game online.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Poly Bridge",
+    "executable": "polybridge.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pony Island",
+    "executable": "ponyisland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Portal",
+    "executable": "hl2p.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Portal 2",
+    "executable": "portal2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Portal Knights",
+    "executable": "portal_knights_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Postal 2",
+    "executable": "postal2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PRAGMATA",
+    "executable": "pragmata_sketchbook.exe"
+  },
+  {
+    "category": "Tool.Simulation",
+    "displayName": "Prepar3D",
+    "executable": "prepar3d.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Prime World",
+    "executable": "pw_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Prison Architect",
+    "executable": "prison architect.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project CARS",
+    "executable": "pcars.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project CARS",
+    "executable": "pcars64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project CARS 2",
+    "executable": "pcars2avx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project Hedra",
+    "executable": "hedra.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project Rhombus",
+    "executable": "project_rhombus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project Zomboid",
+    "executable": "projectzomboid32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Project Zomboid",
+    "executable": "projectzomboid64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Psychonauts",
+    "executable": "psychonauts.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PUBG LITE",
+    "executable": "pubglite-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PUBG LITE",
+    "executable": "pubglite.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PUBG: BATTLEGROUNDS",
+    "executable": "tslgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "PUBG: Test Server",
+    "executable": "execpubg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Punch Club",
+    "executable": "punch club.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pyre",
+    "executable": "pyre.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Pyrite Heart",
+    "executable": "pyrite heart.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Q.U.B.E: Director's Cut",
+    "executable": "qubegame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Quake Champions",
+    "executable": "quakechampions.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Quake II",
+    "executable": "quake2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Quake Live",
+    "executable": "quakelive.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Quake Live",
+    "executable": "quakelive_steam.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Quantum Break",
+    "executable": "quantumbreak.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Quiplash",
+    "executable": "quiplash.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Race the Sun",
+    "executable": "racethesun.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "race.a.bit",
+    "executable": "raceabit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RaceRoom Racing Experience",
+    "executable": "rrre64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rad Rodgers",
+    "executable": "rad-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Radical Heights",
+    "executable": "radicalheights.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Raft",
+    "executable": "raft.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RAGE",
+    "executable": "rage.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ragnarok Online",
+    "executable": "clragexe.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ragnarok Online",
+    "executable": "ragexe.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rainbow Six Siege",
+    "executable": "rainbowsix.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rainbow Six Siege",
+    "executable": "rainbowsixgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rampage Knights",
+    "executable": "rampage_knights.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ravenfield",
+    "executable": "ravenfield.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rayman 2: The Great Escape",
+    "executable": "rayman2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rayman Legends",
+    "executable": "rayman legends.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rayman Origins",
+    "executable": "rayman origins.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Re-Volt",
+    "executable": "rvgl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Real Pool 3D - Poolians",
+    "executable": "poolians.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Realm Grinder",
+    "executable": "realmgrinderdesktop.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Realm of the Mad God",
+    "executable": "realm of the mad god.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Reassembly",
+    "executable": "reassemblyrelease.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rebel Galaxy",
+    "executable": "rebelgalaxygog.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rebel Galaxy",
+    "executable": "rebelgalaxysteam.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "REBOUND ARENA",
+    "executable": "reboundarena.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rec Room",
+    "executable": "recroom.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rec Room",
+    "executable": "recroom_release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ReCore: Definitive Edition",
+    "executable": "recore.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Red Faction",
+    "executable": "redfaction.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Red Faction: Guerrilla Re-Mars-tered",
+    "executable": "rfg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Regular Human Basketball",
+    "executable": "regularhumanbasketball.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Reigns",
+    "executable": "reigns.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Relic Hunters Zero",
+    "executable": "relichunterszero.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rend",
+    "executable": "otherlandsclient-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil",
+    "executable": "bhd.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil 4: Ultimate HD Edition",
+    "executable": "bio4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil 5",
+    "executable": "re5dx9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil 6",
+    "executable": "bh6.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil 7: Biohazard",
+    "executable": "re7.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil Requiem",
+    "executable": "re9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil: Revelations",
+    "executable": "rerev.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Resident Evil: Revelations 2",
+    "executable": "rerev2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Retro City Rampage",
+    "executable": "retrocityrampage.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Return to Castle Wolfenstein",
+    "executable": "wolfmp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Return to Castle Wolfenstein",
+    "executable": "wolfsp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Reus",
+    "executable": "reus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Revelation Online",
+    "executable": "tianyu.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "rFactor",
+    "executable": "rfactor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "rFactor 2",
+    "executable": "rfactor2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rift",
+    "executable": "rift_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rift Wizard 3",
+    "executable": "riftwizard3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RimWorld",
+    "executable": "rimworld914win.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RimWorld",
+    "executable": "rimworldwin.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rise of Agon",
+    "executable": "darkfall.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rise of Agon",
+    "executable": "darkfall_roa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rise of the Tomb Raider",
+    "executable": "rottr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Risen",
+    "executable": "risen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Risen 3: Titan Lords",
+    "executable": "risen3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rising Storm 2: Vietnam",
+    "executable": "vngame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rising Storm/Red Orchestra 2 Multiplayer",
+    "executable": "rogame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Risk of Rain",
+    "executable": "risk of rain.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Risk of Rain 2",
+    "executable": "risk of rain 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rivals of Aether",
+    "executable": "rivalsofaether.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Roblox",
+    "executable": "robloxplayerbeta.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Robocraft",
+    "executable": "robocraft.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Robocraft",
+    "executable": "robocraftclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Robot Roller-Derby Disco Dodgeball",
+    "executable": "disco dodgeball.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rock of Ages 2: Bigger & Boulder",
+    "executable": "roa2-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rockfest",
+    "executable": "rockfest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rocksmith",
+    "executable": "rocksmith.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rocksmith 2014 Edition: Remastered",
+    "executable": "rocksmith2014.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rogue Legacy",
+    "executable": "roguelegacy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rogue System",
+    "executable": "roguesystemsim.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Roguelands",
+    "executable": "roguelands.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RollerCoaster Tycoon 2: Triple Thrill Pack",
+    "executable": "openrct2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RollerCoaster Tycoon 2: Triple Thrill Pack",
+    "executable": "rct2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RollerCoaster Tycoon 3: Platinum",
+    "executable": "rct3plus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RollerCoaster Tycoon: Deluxe",
+    "executable": "rct.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rome: Total War",
+    "executable": "rometw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rosenkreuzstilette",
+    "executable": "rks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rosenkreuzstilette",
+    "executable": "rks_e.exe"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "RPG Maker MV",
+    "executable": "rpgmv.exe"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "RPG Maker VX Ace",
+    "executable": "rpgvxace.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RUINER",
+    "executable": "ruiner-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rune Dice",
+    "executable": "rune dice.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RuneScape",
+    "executable": "osbuddy64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RuneScape",
+    "executable": "runescape.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RuneScape",
+    "executable": "swiftkit-rs.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RUNNING WITH RIFLES",
+    "executable": "rwr_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Rust",
+    "executable": "rustclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "RWBY: Grimm Eclipse",
+    "executable": "rwby-ge.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ryse: Son of Rome",
+    "executable": "ryse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sacred 2 Gold",
+    "executable": "sacred2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sacred 3",
+    "executable": "sacred3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Safety First!",
+    "executable": "safetyfirst.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Saints Row 2",
+    "executable": "sr2_pc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Saints Row IV",
+    "executable": "saintsrowiv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Saints Row: Gat Out of Hell",
+    "executable": "saintsrowgatoutofhell.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Saints Row: The Third",
+    "executable": "saintsrowthethird.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Saints Row: The Third",
+    "executable": "saintsrowthethird_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sakura Angels",
+    "executable": "sakura angels.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sakura Clicker",
+    "executable": "sakura clicker.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sakura Spirit",
+    "executable": "sakura spirit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sanctum 2",
+    "executable": "sanctumgame-win32-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SAS: Zombie Assault 4",
+    "executable": "sas4-win.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Satellite Reign",
+    "executable": "satellitereignwindows.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Satisfactory",
+    "executable": "factorygame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Satisfactory",
+    "executable": "factorygameegs-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Satisfactory",
+    "executable": "factorygamesteam-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SC2VN: The eSports Visual Novel",
+    "executable": "sc2vn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SCP: Secret Laboratory",
+    "executable": "scpsl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Scrap Mechanic",
+    "executable": "scrapmechanic.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Screencheat",
+    "executable": "screencheat.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SCUM",
+    "executable": "scum.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sea of Thieves",
+    "executable": "sotgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Secret Ponchos",
+    "executable": "secretponchosd3d11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Secrets of Grindea",
+    "executable": "secrets of grindea.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sekiro: Shadows Die Twice",
+    "executable": "sekiro.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Serious Sam 3: BFE",
+    "executable": "sam3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Serious Sam II",
+    "executable": "sam2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SEUM: Speedrunners from Hell",
+    "executable": "seum.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadow Complex Remastered",
+    "executable": "shadowcomplex-win32-egl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadow Complex Remastered",
+    "executable": "shadowcomplex-win32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadow of the Tomb Raider",
+    "executable": "sottr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadow Tactics: Blades of the Shogun",
+    "executable": "shadow tactics.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadow Warrior 2",
+    "executable": "shadowwarrior2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadowgrounds",
+    "executable": "shadowgrounds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadowrun: Dragonfall - Director's Cut",
+    "executable": "dragonfall.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadowrun: Hong Kong - Extended Edition",
+    "executable": "srhk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shadowverse",
+    "executable": "shadowverse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shakes and Fidget",
+    "executable": "shakes and fidget.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shantae and the Pirate's Curse",
+    "executable": "shantae and the pirate's curse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shantae and the Pirate's Curse",
+    "executable": "shantaecurse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shattered Skies",
+    "executable": "shatteredskies.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ShellShock Live",
+    "executable": "shellshocklive.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shooting Stars!",
+    "executable": "shootingstars.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shooty Skies",
+    "executable": "shootyskies.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shovel Knight",
+    "executable": "shovelknight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shower With Your Dad Simulator 2015: Do You Still Shower With Your Dad?",
+    "executable": "showerdad.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Shroud of the Avatar: Forsaken Virtues",
+    "executable": "shroud of the avatar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sid Meier's Civilization IV: Complete Edition",
+    "executable": "civilization4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sid Meier's Civilization V",
+    "executable": "civilizationv_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sid Meier's Civilization VI",
+    "executable": "civilizationvi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sid Meier's Civilization: Beyond Earth",
+    "executable": "civilizationbe_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sid Meier's Civilization: Beyond Earth",
+    "executable": "civilizationbe_mantle.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sid Meier's Railroads!",
+    "executable": "railroads.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Silent Hunter 5: Battle of the Atlantic",
+    "executable": "sh5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Silent Hunter III",
+    "executable": "sh3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SimCity 4: Deluxe Edition",
+    "executable": "simcity 4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SimCity™",
+    "executable": "simcity.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SimplePlanes",
+    "executable": "simpleplanes.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SinaRun",
+    "executable": "sinarun.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sine Mora EX",
+    "executable": "sinemoraex.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sins of a Solar Empire: Rebellion",
+    "executable": "sins of a solar empire rebellion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Skilltree Saga",
+    "executable": "skilltree.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Skullgirls",
+    "executable": "skullgirls.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SkyDrift",
+    "executable": "skydrift.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Skyforge",
+    "executable": "skyforge.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Slap City",
+    "executable": "slap city.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Slay the Spire",
+    "executable": "slaythespire.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sleeping Dogs: Definitive Edition",
+    "executable": "sdhdship.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Slime CCG",
+    "executable": "los-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Slime CCG",
+    "executable": "slime ccg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Slime Rancher",
+    "executable": "slimerancher.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Slime-san",
+    "executable": "slime-san.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SMITE",
+    "executable": "smite.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sniper Elite 4",
+    "executable": "sniperelite4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sniper Elite 4",
+    "executable": "sniperelite4_dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sniper Elite 4",
+    "executable": "sniperelite4_dx12.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sniper Elite III",
+    "executable": "sniperelite3_mantle.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sniper: Ghost Warrior 2",
+    "executable": "sniperghostwarrior2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sniper: Ghost Warrior 3",
+    "executable": "sgw3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "snow",
+    "executable": "playsnow.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Soccer Online: Ball 3D",
+    "executable": "ball 3d.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Songbringer",
+    "executable": "songbringer.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sonic Adventure 2",
+    "executable": "sonic2app.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sonic Adventure DX: Director's Cut",
+    "executable": "sonic adventure dx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sonic Generations",
+    "executable": "sonicgenerations.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sonic Lost World",
+    "executable": "slw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sonic Mania",
+    "executable": "sonicmania.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SOS",
+    "executable": "sos-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Soul Axiom",
+    "executable": "soulaxiom.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SoulCalibur VI",
+    "executable": "soulcaliburvi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SoulCraft",
+    "executable": "soulcraft.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SoulWorker",
+    "executable": "soulworker.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SoulWorker",
+    "executable": "soulworker100.exe"
+  },
+  {
+    "category": "Tool.3D",
+    "displayName": "Source Filmmaker",
+    "executable": "sfm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "South Park: The Fractured But Whole",
+    "executable": "southpark_tfbw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "South Park: The Stick of Truth",
+    "executable": "south park - the stick of truth.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Space Empires IV Deluxe",
+    "executable": "se4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Space Engineers",
+    "executable": "spaceengineers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Space Hulk: Deathwing - Enhanced Edition",
+    "executable": "spacehulkgame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Space Pirates and Zombies",
+    "executable": "spazgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SpaceChem",
+    "executable": "spacechem.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spec Ops: The Line",
+    "executable": "specopstheline.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SpeedRunners",
+    "executable": "speedrunners.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spellbreak",
+    "executable": "spellbreak.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spellcasters Chronicles",
+    "executable": "spellcasterschronicles.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SpellForce 2: Anniversary Edition",
+    "executable": "spellforce2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SpellForce 3",
+    "executable": "sf3clientfinal.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SpellForce: Platinum Edition",
+    "executable": "spellforce.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spellsworn",
+    "executable": "spellsworn-win64-test.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spelunky",
+    "executable": "spelunky.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sphinx and the Cursed Mummy",
+    "executable": "sphinxd_gl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spintires",
+    "executable": "spintires.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Spore",
+    "executable": "sporeapp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sprint Vector",
+    "executable": "sprintvector-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SpyParty",
+    "executable": "spyparty.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Squad 44",
+    "executable": "postscriptum.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Citizen",
+    "executable": "starcitizen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Trek Online",
+    "executable": "star trek online.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars Battlefront",
+    "executable": "starwarsbattlefront.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars Battlefront II",
+    "executable": "starwarsbattlefrontii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars Jedi: Fallen Order",
+    "executable": "starwarsjedifallenorder.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Battlefront",
+    "executable": "battlefront.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Battlefront II",
+    "executable": "battlefrontii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Empire at War - Gold Pack",
+    "executable": "starwarsg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Empire at War - Gold Pack",
+    "executable": "sweaw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Galactic Battlegrounds Saga",
+    "executable": "battlegrounds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Galactic Battlegrounds Saga",
+    "executable": "battlegrounds_cc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Galactic Battlegrounds Saga",
+    "executable": "battlegrounds_x1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Galactic Battlegrounds Saga",
+    "executable": "battlegrounds_x2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Galactic Battlegrounds Saga",
+    "executable": "swgbg.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Galactic Battlegrounds Saga",
+    "executable": "swgbwide_x1.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight - Dark Forces II",
+    "executable": "jedi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight - Dark Forces II",
+    "executable": "jediknight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight - Jedi Academy",
+    "executable": "jamp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight - Jedi Academy",
+    "executable": "jasp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight - Jedi Academy",
+    "executable": "jediacademy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight II - Jedi Outcast",
+    "executable": "jk2mp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight II - Jedi Outcast",
+    "executable": "jk2mvmp_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight II - Jedi Outcast",
+    "executable": "jk2mvmp_x86.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Jedi Knight II - Jedi Outcast",
+    "executable": "jk2sp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Knights of the Old Republic",
+    "executable": "swkotor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: Knights of the Old Republic II - The Sith Lords",
+    "executable": "swkotor2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Star Wars: The Old Republic",
+    "executable": "swtor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Starbound",
+    "executable": "starbound.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Starbound",
+    "executable": "starbound_opengl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "StarCraft",
+    "executable": "starcraft.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "StarCraft II: Battle Chest",
+    "executable": "sc2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "StarCraft II: Battle Chest",
+    "executable": "sc2_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "StarCraft II: Battle Chest",
+    "executable": "starcraft ii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stardew Valley",
+    "executable": "stardew valley.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Startup Company",
+    "executable": "startupcompany.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "State of Decay: Year-One Survival Edition",
+    "executable": "stateofdecay.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Staxel",
+    "executable": "staxel.client.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Steel Division: Normandy 44",
+    "executable": "steeldivision.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Steel Ocean",
+    "executable": "seagame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Steep",
+    "executable": "steep.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Steins;Gate",
+    "executable": "steinsgate.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stellar Impact",
+    "executable": "stellarimpact.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stellaris",
+    "executable": "stellaris.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Steredenn",
+    "executable": "steredenn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stick Fight: The Game",
+    "executable": "stickfight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stonehearth",
+    "executable": "stonehearth.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stoneshard",
+    "executable": "stoneshard.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Storm Lancers",
+    "executable": "stormheartsteam-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Storm Lancers",
+    "executable": "stormlancersdemo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Storm Lancers",
+    "executable": "stormlancersdemosteam-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Strafe",
+    "executable": "strafe.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stranded Deep",
+    "executable": "stranded_deep_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Street Fighter V",
+    "executable": "streetfighterv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Street Fighter V",
+    "executable": "streetfightervbeta-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Streets of Rogue",
+    "executable": "streetsofrogue.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Strife: Veteran Edition",
+    "executable": "strife-ve.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Strinova",
+    "executable": "strinova.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stronghold 4",
+    "executable": "stronghold4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Stronghold Crusader II",
+    "executable": "crusader2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Styx: Master of Shadows",
+    "executable": "styxgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Styx: Shards of Darkness",
+    "executable": "styx2-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Subnautica",
+    "executable": "subnautica.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Subnautica: Below Zero",
+    "executable": "subnauticazero.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Subsiege",
+    "executable": "submerge-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SUGURI",
+    "executable": "suguri.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sundered: Eldritch Edition",
+    "executable": "sundered.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sunless Skies",
+    "executable": "sunless skies.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Super Hexagon",
+    "executable": "superhexagon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Super House of Dead Ninjas",
+    "executable": "shodn.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Super Meat Boy",
+    "executable": "supermeatboy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Super Monday Night Combat",
+    "executable": "supermncgameclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Super Smash Flash 2",
+    "executable": "ssf2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Super Treasure Arena",
+    "executable": "super treasure arena.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Superbrothers: Sword & Sworcery EP",
+    "executable": "swordandsworcery_pc.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Superflight",
+    "executable": "superflight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SUPERHOT",
+    "executable": "superhot.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SUPERHOT VR",
+    "executable": "superhotvr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SUPERVIVE",
+    "executable": "loki-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SUPERVIVE",
+    "executable": "supervive-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SUPERVIVE",
+    "executable": "supervive.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Supreme Commander 2",
+    "executable": "supremecommander2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Supreme Commander: Forged Alliance",
+    "executable": "supremecommander.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Supreme Ruler Ultimate",
+    "executable": "supremerulerultimate.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SURV1V3",
+    "executable": "survive-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Survarium",
+    "executable": "survarium.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Surviving Mars",
+    "executable": "marssteam.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sven Co-op",
+    "executable": "svencoop.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SWAT 4",
+    "executable": "swat4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SWAT 4",
+    "executable": "swat4x.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sword Art Online: Fatal Bullet",
+    "executable": "saofb-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sword Art Online: Hollow Realization - Deluxe Edition",
+    "executable": "sao_hr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sword Coast Legends",
+    "executable": "swordcoast.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sword of Asumi",
+    "executable": "sword of asumi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Sword With Sauce",
+    "executable": "swordwithsauce-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Swords of Gurrah",
+    "executable": "gurrah-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Swords of Gurrah",
+    "executable": "gurrah.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "SYNTHETIK: Legion Rising",
+    "executable": "synthetik.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "System Shock 2",
+    "executable": "shock2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "System Shock 2",
+    "executable": "system shock2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "System Shock: Enhanced Edition",
+    "executable": "sshock.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "System Shock: Enhanced Edition",
+    "executable": "system shock.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "sZone Online",
+    "executable": "szoneonline.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tabletop Simulator",
+    "executable": "tabletop simulator.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tactical Monsters Rumble Arena",
+    "executable": "tactical monsters.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Take on Mars",
+    "executable": "tkom.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Berseria",
+    "executable": "tales of berseria.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Escape",
+    "executable": "talesofescape.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Monkey Island",
+    "executable": "monkeyisland101.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Monkey Island",
+    "executable": "monkeyisland102.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Monkey Island",
+    "executable": "monkeyisland103.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Monkey Island",
+    "executable": "monkeyisland104.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Monkey Island",
+    "executable": "monkeyisland105.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tales of Zestiria",
+    "executable": "tales of zestiria.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Talisman: Digital Edition",
+    "executable": "talisman.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tanki Online",
+    "executable": "gtanki online.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tanki Online",
+    "executable": "tanki online.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Team Fortress 2",
+    "executable": "hl2tf.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Teenage Mutant Ninja Turtles 2: Battle Nexus",
+    "executable": "tmnt2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Teeworlds",
+    "executable": "teeworlds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tekken 7",
+    "executable": "tekkengame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Temtem",
+    "executable": "temtem.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TERA",
+    "executable": "tera.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Terraria",
+    "executable": "terraria.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TerraTech",
+    "executable": "terratechwin32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tetris Ultimate",
+    "executable": "tetrisultimate.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Awesome Adventures of Captain Spirit",
+    "executable": "captainspirit-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Banner Saga",
+    "executable": "the banner saga.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Banner Saga 2",
+    "executable": "the banner saga 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Banner Saga 3",
+    "executable": "the banner saga 3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Beginner's Guide",
+    "executable": "beginnersguide.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Binding of Isaac",
+    "executable": "binding_of_isaac.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Binding of Isaac: Rebirth",
+    "executable": "isaac-ng.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Blood of Dawnwalker",
+    "executable": "dawnwalker.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Book of Unwritten Tales 2",
+    "executable": "bout2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Book of Unwritten Tales: The Critter Chronicles",
+    "executable": "critterchronicles.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Bureau: XCOM Declassified",
+    "executable": "thebureau.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Crew",
+    "executable": "thecrew.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Crew 2",
+    "executable": "thecrew2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Dark Eye: Chains of Satinav",
+    "executable": "satinav.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Darkness II",
+    "executable": "darknessii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Dig",
+    "executable": "the dig.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Dwarves",
+    "executable": "dwarves.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Elder Scrolls III: Morrowind",
+    "executable": "morrowind.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Elder Scrolls IV: Oblivion",
+    "executable": "oblivion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Elder Scrolls V: Skyrim",
+    "executable": "tesv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Elder Scrolls V: Skyrim",
+    "executable": "tesv_original.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Elder Scrolls: Legends",
+    "executable": "the elder scrolls legends.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The End Is Nigh",
+    "executable": "theendisnigh.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Escapists",
+    "executable": "theescapists.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Escapists 2",
+    "executable": "theescapists2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Evil Within",
+    "executable": "evilwithin.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Evil Within 2",
+    "executable": "tew2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Expendabros",
+    "executable": "expendabros.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The First Descendant",
+    "executable": "m1-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Flame in the Flood",
+    "executable": "rivergame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Floor is Lava",
+    "executable": "tfil.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Forest",
+    "executable": "theforest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Forgettable Dungeon",
+    "executable": "forgettabledungeon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Fruit of Grisaia",
+    "executable": "grisaia.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Guild 3",
+    "executable": "guild3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Guild: Gold Edition",
+    "executable": "europa1400gold.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Guild: Gold Edition",
+    "executable": "europa1400gold_tl.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Inner World",
+    "executable": "theinnerworld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Jackbox Party Pack",
+    "executable": "the jackbox party pack 3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Jackbox Party Pack",
+    "executable": "tjpp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Jackbox Party Pack 2",
+    "executable": "the jackbox party pack 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Jackbox Party Pack 4",
+    "executable": "the jackbox party pack 4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The King of Fighters 2002: Unlimited Match",
+    "executable": "kingoffighters2002um.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The King of Fighters XIII: Global Match",
+    "executable": "kofxiii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Last Remnant",
+    "executable": "tlr.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Legend of Heroes: Trails in the Sky",
+    "executable": "ed6_win.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Legend of Heroes: Trails in the Sky",
+    "executable": "ed6_win_dx9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Legend of Heroes: Trails in the Sky SC",
+    "executable": "ed6_win2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Legend of Heroes: Trails in the Sky SC",
+    "executable": "ed6_win2_dx9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The LEGO Movie Videogame",
+    "executable": "legoemmet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Long Dark",
+    "executable": "tld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Long Journey Home",
+    "executable": "tljh-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Lord of the Rings Online",
+    "executable": "lotroclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Marvellous Miss Take",
+    "executable": "misstake.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Metronomicon: Slay the Dance Floor",
+    "executable": "metronomicon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Misfits",
+    "executable": "themisfits.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Mound: Omen of Cthulhu",
+    "executable": "themound-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Outer Worlds",
+    "executable": "indianaepicgamestore-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Park",
+    "executable": "thepark.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sacred Tears TRUE",
+    "executable": "the sacred tears true.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Secret of Monkey Island: Special Edition",
+    "executable": "mise.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Secret of Monkey Island: Special Edition",
+    "executable": "misec.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Secret World",
+    "executable": "thesecretworld.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Secret World",
+    "executable": "thesecretworlddx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Settlers 7: Paths to a Kingdom",
+    "executable": "settlers7r.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Settlers: Rise of an Empire",
+    "executable": "settlers6.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sims 2: Ultimate Collection",
+    "executable": "sims2ep9.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sims 3",
+    "executable": "ts3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sims 3",
+    "executable": "ts3w.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sims 4",
+    "executable": "ts4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sims 4",
+    "executable": "ts4_dx9_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Sims 4",
+    "executable": "ts4_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Surge",
+    "executable": "thesurge.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Universim",
+    "executable": "the universim.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Vanishing of Ethan Carter",
+    "executable": "astronautsgame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Vanishing of Ethan Carter Redux",
+    "executable": "ethancarter-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Walking Dead",
+    "executable": "walkingdead101.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Walking Dead: Season Two",
+    "executable": "thewalkingdead2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Walking Dead: The Final Season",
+    "executable": "walkingdead4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Whispered World: Special Edition",
+    "executable": "twwse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Wild Eight",
+    "executable": "wildeight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Witcher 2: Assassins of Kings - Enhanced Edition",
+    "executable": "witcher2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Witcher 3: Wild Hunt",
+    "executable": "witcher3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Witness",
+    "executable": "witness64_d3d11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "The Wolf Among Us",
+    "executable": "thewolfamongus.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "theHunter Classic",
+    "executable": "thehunter.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "theHunter: Call of the Wild",
+    "executable": "thehuntercotw_f.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "There Was a Caveman",
+    "executable": "therewasacaveman.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "They Are Billions",
+    "executable": "theyarebillions.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Thief",
+    "executable": "shipping-thiefgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "This Is the Police 2",
+    "executable": "police2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "This War of Mine",
+    "executable": "this war of mine.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Thomas Was Alone",
+    "executable": "thomaswasalone.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Thrillville: Off the Rails",
+    "executable": "thrillville07.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Throne of Lies: Medieval Politics",
+    "executable": "throneoflies.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Thronebreaker: The Witcher Tales",
+    "executable": "thronebreaker.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tibia",
+    "executable": "tibia.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ticket to Ride",
+    "executable": "ticket to ride.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Time Clickers",
+    "executable": "timeclickers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TIS-100",
+    "executable": "tis100.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Titanfall",
+    "executable": "titanfall.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Titanfall 2",
+    "executable": "titanfall2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "To the Moon",
+    "executable": "to the moon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon",
+    "executable": "ghostrecon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon: Breakpoint",
+    "executable": "grb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon: Breakpoint",
+    "executable": "grb_upp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon: Breakpoint",
+    "executable": "grb_vulkan.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon: Future Soldier",
+    "executable": "future soldier dx11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon: Future Soldier",
+    "executable": "future soldier.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Ghost Recon: Wildlands",
+    "executable": "grw.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Rainbow Six 3: Gold Edition",
+    "executable": "ravenshield.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Rainbow Six: Vegas",
+    "executable": "r6vegas_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Rainbow Six: Vegas 2",
+    "executable": "r6vegas2_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Splinter Cell",
+    "executable": "splintercell.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Splinter Cell: Blacklist",
+    "executable": "blacklist_dx11_game.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's Splinter Cell: Chaos Theory",
+    "executable": "splintercell3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tom Clancy's The Division",
+    "executable": "the division.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider",
+    "executable": "tombraider.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider II",
+    "executable": "tomb2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider III: Adventures of Lara Croft",
+    "executable": "tomb3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider: Anniversary",
+    "executable": "tra.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider: Chronicles",
+    "executable": "pctomb5.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider: The Angel of Darkness",
+    "executable": "traod_p4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider: The Last Revelation",
+    "executable": "tomb4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tomb Raider: Underworld",
+    "executable": "tru.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tooth and Tail",
+    "executable": "toothandtail.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Torchlight",
+    "executable": "torchlight.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Torchlight II",
+    "executable": "torchlight2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Toribash",
+    "executable": "toribash.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tormentor X Punisher",
+    "executable": "tormentorxpunisher.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tormentor X Punisher",
+    "executable": "tormentorxpunishergit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Total War: Rome II",
+    "executable": "rome2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Total War: Shogun 2",
+    "executable": "shogun2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Total War: Warhammer II",
+    "executable": "warhammer2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Totally Accurate Battlegrounds",
+    "executable": "totallyaccuratebattlegrounds.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou 13.5 Hopeless Mascarade",
+    "executable": "th135.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou 13.5 Hopeless Mascarade",
+    "executable": "th135e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou 14.5: Urban Legend in Limbo",
+    "executable": "th145.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou 14.5: Urban Legend in Limbo",
+    "executable": "th145e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou 7.5: Immaterial and Missing Power",
+    "executable": "th075.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou 7.5: Immaterial and Missing Power",
+    "executable": "th075e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Bunkachou: Shoot the Bullet",
+    "executable": "th095.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Bunkachou: Shoot the Bullet",
+    "executable": "th095e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Chireiden: Subterranean Animism",
+    "executable": "th11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Chireiden: Subterranean Animism",
+    "executable": "th11e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Eiyashou: Imperishable Night",
+    "executable": "th08.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Eiyashou: Imperishable Night",
+    "executable": "th08e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Fuujinroku: Mountain of Faith",
+    "executable": "th10.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Fuujinroku: Mountain of Faith",
+    "executable": "th10e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Hisouten: Scarlet Weather Rhapsody",
+    "executable": "th105.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Hisouten: Scarlet Weather Rhapsody",
+    "executable": "th105e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Hisoutensoku: Choudokyuu Ginyoru no Nazo wo Oe",
+    "executable": "th123.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Hisoutensoku: Choudokyuu Ginyoru no Nazo wo Oe",
+    "executable": "th123e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Hyouibana: Antinomy of Common Flowers",
+    "executable": "th155.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Kaeizuka: Phantasmagoria of Flower View",
+    "executable": "th09.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Kaeizuka: Phantasmagoria of Flower View",
+    "executable": "th09e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Kanjuden: Legacy of Lunatic Kingdom",
+    "executable": "th15.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Kanjuden: Legacy of Lunatic Kingdom",
+    "executable": "th15e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Kishinjou: Double Dealing Character",
+    "executable": "th14.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Kishinjou: Double Dealing Character",
+    "executable": "th14e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Makuka Sai: Fantastic Danmaku Festival",
+    "executable": "thmhj.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Puppet Dance Performance",
+    "executable": "gn_enbu.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Seirensen: Undefined Fantastic Object",
+    "executable": "th12.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Seirensen: Undefined Fantastic Object",
+    "executable": "th12e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Shinreibyou: Ten Desires",
+    "executable": "th13.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Shinreibyou: Ten Desires",
+    "executable": "th13e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Sky Arena: Matsuri Climax",
+    "executable": "tsa.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Youyoumu: Perfect Cherry Blossom",
+    "executable": "th07.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Touhou Youyoumu: Perfect Cherry Blossom",
+    "executable": "th07e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tower Keepers",
+    "executable": "tower keepers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tower Unite",
+    "executable": "tower-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TowerFall Ascension",
+    "executable": "towerfall.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Town of Salem",
+    "executable": "townofsalem.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Townsmen",
+    "executable": "townsmen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TOXIKK",
+    "executable": "toxikk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trackday Manager",
+    "executable": "trackday manager.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TrackMania Turbo",
+    "executable": "trackmaniaturbo.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Train Simulator Classic",
+    "executable": "railworks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TransforBest",
+    "executable": "transforbest.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Transistor",
+    "executable": "transistor.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Transport Fever",
+    "executable": "transportfever.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trapped Dead: Lockdown",
+    "executable": "trappeddeadlockdown.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tree of Savior",
+    "executable": "client_tos.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trials Evolution",
+    "executable": "trialsfmx.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trials Fusion",
+    "executable": "trials_fusion.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trials of the Blood Dragon",
+    "executable": "trialsblooddragon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tribes: Ascend",
+    "executable": "tribesascend.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tricky Towers",
+    "executable": "trickytowers.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trine 2: Complete Story",
+    "executable": "trine2_32bit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trine 3: The Artifacts of Power",
+    "executable": "trine3_32bit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trine 3: The Artifacts of Power",
+    "executable": "trine3_64bit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trine Enchanted Edition",
+    "executable": "trine.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trine Enchanted Edition",
+    "executable": "trine1_32bit.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Triple Town",
+    "executable": "tripletown.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "TRISTOY",
+    "executable": "tristoy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tropico 3: Steam Special Edition",
+    "executable": "tropico3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tropico 4",
+    "executable": "tropico4.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trove",
+    "executable": "trove.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Trulon: The Shadow Engine",
+    "executable": "trulon.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Turmoil",
+    "executable": "turmoil_pc_full.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Twin Sector",
+    "executable": "twinsector_steam.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Two Point Hospital",
+    "executable": "tph.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Tyranny",
+    "executable": "tyranny.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ultimate Chicken Horse",
+    "executable": "ultimatechickenhorse.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ultimate Custom Night",
+    "executable": "ultimate custom night.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ultra Street Fighter IV",
+    "executable": "ssfiv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Undertale",
+    "executable": "undertale.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Universe Sandbox",
+    "executable": "universe sandbox x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Unravel",
+    "executable": "unravel.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Unreal Tournament III: Black Edition",
+    "executable": "ut3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Unturned",
+    "executable": "unturned.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Uurnog Uurnlimited",
+    "executable": "uurnog.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "VA-11 HALL-A",
+    "executable": "va-11 hall a.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Valkyria Chronicles Remastered",
+    "executable": "valkyria.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Vampire: The Masquerade - Bloodlines",
+    "executable": "vampire.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Vampyr",
+    "executable": "avgame-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Verdun",
+    "executable": "1914-1918 series.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Verdun",
+    "executable": "verdun.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Victoria II",
+    "executable": "victoria2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Viking Rage VR",
+    "executable": "vikingrage.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Vindictus",
+    "executable": "vindictus_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Viridi",
+    "executable": "viridi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Visage",
+    "executable": "visage-win64-shipping.exe"
+  },
+  {
+    "category": "Tool.GameEmulation",
+    "displayName": "VisualBoyAdvance",
+    "executable": "visualboyadvance.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "VVVVVV",
+    "executable": "vvvvvv.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "WAKFU",
+    "executable": "wakfu.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "War for the Overworld",
+    "executable": "wftogame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "War Robots",
+    "executable": "warrobots.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warcraft III: Reign of Chaos",
+    "executable": "war3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warcraft III: Reign of Chaos",
+    "executable": "warcraft iii.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warcraft III: Reign of Chaos",
+    "executable": "wc3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warframe",
+    "executable": "warframe.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wargame: Red Dragon",
+    "executable": "wargame3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warhammer 40,000: Dawn of War - Soulstorm",
+    "executable": "soulstorm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warhammer 40,000: Dawn of War III",
+    "executable": "relicdow3.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warhammer 40,000: Inquisitor - Martyr",
+    "executable": "warhammer_x64_11.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warhammer 40,000: Space Marine",
+    "executable": "spacemarine.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warhammer 40,000: Space Marine II",
+    "executable": "warhammer 40000 space marine 2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warhammer: End Times - Vermintide",
+    "executable": "vermintide.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warsow",
+    "executable": "warsow_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warsow",
+    "executable": "warsow_x86.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warzone 2100",
+    "executable": "warzone2100.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Warzone 2100",
+    "executable": "wz2100.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wasteland 2: Director's Cut",
+    "executable": "wl2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Watch Dogs 2",
+    "executable": "watchdogs2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "WaveLand",
+    "executable": "waveland.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "We Happy Few",
+    "executable": "glimpsegame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "We Need to Go Deeper",
+    "executable": "weneedtogodeeper.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "We Were Here",
+    "executable": "we were here.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "We Were Here Too",
+    "executable": "we were here too.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "West of Loathing",
+    "executable": "west of loathing.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Where Winds Meet",
+    "executable": "where winds meet.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Where Winds Meet",
+    "executable": "wwm.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Who's Your Daddy",
+    "executable": "whosyourdaddy.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "WildStar",
+    "executable": "wildstar.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "WildStar",
+    "executable": "wildstar64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Windscape",
+    "executable": "windscape.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wings of Vi",
+    "executable": "wings of vi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Witch It",
+    "executable": "propwitchhuntmodule-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wizard of Legend",
+    "executable": "wizardoflegend.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wizard101",
+    "executable": "wizard101.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wizard101",
+    "executable": "wizardgraphicalclient.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wolcen: Lords of Mayhem",
+    "executable": "wolcen.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wolfenstein II: The New Colossus",
+    "executable": "newcolossus_x64vk.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wolfenstein: The New Order",
+    "executable": "wolfneworder_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wolfenstein: The Old Blood",
+    "executable": "wolfoldblood_x32.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wolfenstein: The Old Blood",
+    "executable": "wolfoldblood_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wolfenstein: The Old Blood",
+    "executable": "wolfoldblood_x86.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wonder Wickets",
+    "executable": "wonder wickets.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wonder Wickets",
+    "executable": "wonderwickets-release.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Tanks",
+    "executable": "worldoftanks.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Tanks: Blitz",
+    "executable": "wotblitz.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Tanks: HEAT",
+    "executable": "wgcs_api.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Warcraft Classic",
+    "executable": "wowclassic.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Warcraft Public Test",
+    "executable": "wowt-64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Warcraft: Forever",
+    "executable": "wowb.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Warplanes",
+    "executable": "worldofwarplanes.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World of Warships",
+    "executable": "worldofwarships.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "World War 3",
+    "executable": "ww3-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Worlds Adrift",
+    "executable": "worldsadrift.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Worm.is: The Game",
+    "executable": "wormis.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Worms Revolution",
+    "executable": "wormsrevolution.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Worms W.M.D",
+    "executable": "worms w.m.d.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wrecked",
+    "executable": "getwrecked.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wulverblade",
+    "executable": "wulverblade.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Wuthering Waves",
+    "executable": "wuthering waves.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "WWE 2K18",
+    "executable": "wwe2k18_x64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "X-Plane 11",
+    "executable": "x-plane.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "XCOM 2",
+    "executable": "xcom2.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "XCOM: Enemy Unknown",
+    "executable": "xcomew.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "XCOM: Enemy Unknown",
+    "executable": "xcomgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Xenonauts",
+    "executable": "xenonauts.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Xonotic",
+    "executable": "xonotic.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Yakuza 0",
+    "executable": "yakuza0.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Yet Another Zombie Defense",
+    "executable": "yetanotherzombiedefense.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "YGOPro",
+    "executable": "ygopro_vs.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Ylands",
+    "executable": "ylands.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Yooka-Laylee",
+    "executable": "yookalaylee64.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Yousei Daisensou: Touhou Sangetsusei",
+    "executable": "th128.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Yousei Daisensou: Touhou Sangetsusei",
+    "executable": "th128e.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Youtubers Life",
+    "executable": "youtuberslife.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Zeus Battlegrounds",
+    "executable": "zeus-win64-shipping.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Zombi",
+    "executable": "zombi.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "Zombie Army Trilogy",
+    "executable": "zat.exe"
+  },
+  {
+    "category": "Tool.Fitness",
+    "displayName": "Zwift",
+    "executable": "zwiftapp.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ŌKAMI HD",
+    "executable": "okami.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "ドラゴンクエストＸ いにしえの竜の伝承 オンライン",
+    "executable": "dqxgame.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "マジカルバトルアリーナNEXT・幻想郷空閃姫",
+    "executable": "mban_f.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "マジカルバトルアリーナNEXT・幻想郷空閃姫",
+    "executable": "mban_m.exe"
+  },
+  {
+    "category": "Game",
+    "displayName": "던전앤파이터",
+    "executable": "dnf.exe"
+  }
+]

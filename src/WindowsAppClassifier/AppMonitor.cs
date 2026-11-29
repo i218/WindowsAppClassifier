@@ -19,6 +19,14 @@ public sealed record RunningApp(Guid Id, string DisplayName, string Category)
     /// <summary>Gets local Epic metadata when the executable matches an installation.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public EpicAppInfo? Epic { get; init; }
+
+    /// <summary>Gets the package family reported by Windows when the process has an unambiguous package identity.</summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string? PackageFamilyName { get; init; }
+
+    /// <summary>Gets matching predefined NVIDIA driver metadata when the optional local provider is enabled.</summary>
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public NvidiaProfileInfo? Nvidia { get; init; }
 }
 /// <summary>The complete application state at the time of a successful scan.</summary>
 /// <param name="ObservedAtUtc">The time of the scan in UTC.</param>
@@ -52,6 +60,7 @@ public sealed class AppMonitor
     private readonly EncryptedDiagnostics? _diagnostics;
     private readonly LocalSteamProvider? _steam;
     private readonly LocalEpicProvider? _epic;
+    private readonly LocalNvidiaProvider? _nvidia;
     private readonly Func<CancellationToken, IReadOnlyList<ProcessImage>> _scan;
     private readonly object _gate = new();
     private readonly HashSet<Channel<AppSnapshot>> _subscribers = [];
@@ -65,7 +74,19 @@ public sealed class AppMonitor
     /// <param name="interval">The delay between scans, from 100 milliseconds to one minute. Defaults to one second.</param>
     /// <param name="diagnostics">The optional encrypted diagnostics writer. Null disables diagnostic recording.</param>
     public AppMonitor(AppRules? rules = null, TimeSpan? interval = null, EncryptedDiagnostics? diagnostics = null)
-        : this(new WindowsProcessSource().Scan, rules, interval, diagnostics, new LocalSteamProvider(), new LocalEpicProvider())
+        : this(includeNvidiaProfiles: false, rules, interval, diagnostics)
+    {
+    }
+
+    /// <summary>Creates an application monitor with optional access to predefined NVIDIA driver profiles.</summary>
+    /// <param name="includeNvidiaProfiles">Whether to query the installed NVIDIA driver for profile matches.</param>
+    /// <param name="rules">The classification rules. Null uses the default rules and bundled catalog.</param>
+    /// <param name="interval">The delay between scans, from 100 milliseconds to one minute.</param>
+    /// <param name="diagnostics">The optional encrypted diagnostics writer. Null disables recording.</param>
+    public AppMonitor(bool includeNvidiaProfiles, AppRules? rules = null, TimeSpan? interval = null,
+        EncryptedDiagnostics? diagnostics = null)
+        : this(new WindowsProcessSource().Scan, rules, interval, diagnostics, new LocalSteamProvider(),
+            new LocalEpicProvider(), includeNvidiaProfiles ? new LocalNvidiaProvider() : null)
     {
         if (!OperatingSystem.IsWindows())
         {
@@ -75,7 +96,7 @@ public sealed class AppMonitor
 
     internal AppMonitor(Func<CancellationToken, IReadOnlyList<ProcessImage>> scan,
         AppRules? rules = null, TimeSpan? interval = null, EncryptedDiagnostics? diagnostics = null,
-        LocalSteamProvider? steam = null, LocalEpicProvider? epic = null)
+        LocalSteamProvider? steam = null, LocalEpicProvider? epic = null, LocalNvidiaProvider? nvidia = null)
     {
         _scan = scan;
         _rules = rules ?? new AppRules();
@@ -83,6 +104,7 @@ public sealed class AppMonitor
         _diagnostics = diagnostics;
         _steam = steam;
         _epic = epic;
+        _nvidia = nvidia;
 
         if (_interval < TimeSpan.FromMilliseconds(100) || _interval > TimeSpan.FromMinutes(1))
         {
@@ -211,6 +233,7 @@ public sealed class AppMonitor
                 _previous.Clear();
                 _current = null;
             }
+            _nvidia?.Clear();
             Volatile.Write(ref _running, 0);
         }
     }
@@ -256,6 +279,7 @@ public sealed class AppMonitor
     {
         var steamCatalog = _steam?.GetCatalog(cancellationToken);
         var epicCatalog = _epic?.GetCatalog(cancellationToken);
+        var nvidiaProfiles = _nvidia?.ReadCurrent(images, cancellationToken);
         var current = new Dictionary<ImageIdentity, RunningApp>(ImageIdentityComparer.Instance);
         foreach (var image in images)
         {
@@ -268,9 +292,20 @@ public sealed class AppMonitor
 
             var steam = steamCatalog?.Find(image.Path);
             var epic = epicCatalog?.Find(image.Path);
-            var (displayName, category) = _rules.Classify(image, steam, epic);
+            NvidiaProfileInfo? nvidia = null;
+            if (image.Path is { } path)
+            {
+                nvidiaProfiles?.TryGetValue(path, out nvidia);
+            }
+            var (displayName, category) = _rules.Classify(image, steam, epic, nvidia);
             var id = _previous.TryGetValue(identity, out var previous) ? previous.Id : Guid.NewGuid();
-            current.Add(identity, new RunningApp(id, displayName, category) { Steam = steam, Epic = epic });
+            current.Add(identity, new RunningApp(id, displayName, category)
+            {
+                Steam = steam,
+                Epic = epic,
+                PackageFamilyName = image.PackageFamilyName,
+                Nvidia = nvidia
+            });
         }
 
         var changed = _current is null || current.Count != _previous.Count
