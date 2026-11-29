@@ -3,6 +3,7 @@
     <Description>C#/.NET SDK for real-time Windows running application detection and classification with live snapshots and change events.</Description>
     <PackageTags>windows;running-process;application-classification;app-detection;categorization;game-detection</PackageTags>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageId>WindowsAppClassifier</PackageId>
     <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>

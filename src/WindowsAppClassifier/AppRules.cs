@@ -3,23 +3,44 @@ using System.Text.Json;
 
 namespace WindowsAppClassifier;
 
+/// <summary>Category identifiers used by the SDK's built-in rules.</summary>
 public static class AppCategories
 {
+    /// <summary>A game.</summary>
     public const string Game = "Game";
+    /// <summary>A game emulator.</summary>
     public const string GameEmulation = "Tool.GameEmulation";
+    /// <summary>A gaming utility.</summary>
     public const string GamingUtility = "Tool.Gaming";
+    /// <summary>A drawing or illustration tool.</summary>
     public const string Drawing = "Tool.Drawing";
+    /// <summary>A software development tool.</summary>
     public const string Coding = "Tool.Coding";
+    /// <summary>A capture or recording tool.</summary>
     public const string Capture = "Tool.Capture";
+    /// <summary>A desktop customization tool.</summary>
     public const string Customization = "Tool.Customization";
+    /// <summary>A web browser.</summary>
     public const string Browser = "Browser";
+    /// <summary>A communication application.</summary>
     public const string Communication = "Communication";
+    /// <summary>A media application.</summary>
     public const string Media = "Media";
+    /// <summary>A productivity application.</summary>
     public const string Productivity = "Productivity";
+    /// <summary>A system tool.</summary>
     public const string System = "System";
+    /// <summary>An application without a classification match.</summary>
     public const string Unknown = "Unknown";
 }
 
+/// <summary>A classification rule that requires all specified match fields to agree.</summary>
+/// <param name="Category">The assigned category. Custom categories use dot-separated alphanumeric segments.</param>
+/// <param name="DisplayName">The display name to use for a match, if supplied.</param>
+/// <param name="Executable">The executable file name including its extension, without a path.</param>
+/// <param name="ProductName">The product name from the executable's version resources.</param>
+/// <param name="CompanyName">The company name from the executable's version resources.</param>
+/// <param name="OriginalFilename">The original file name from the executable's version resources.</param>
 public sealed record AppRule(
     string Category,
     string? DisplayName = null,
@@ -28,12 +49,17 @@ public sealed record AppRule(
     string? CompanyName = null,
     string? OriginalFilename = null)
 {
+    /// <summary>Gets the optional exact Steam application ID to match.</summary>
     public uint? SteamAppId { get; init; }
+    /// <summary>Gets the optional Steam application type to match.</summary>
     public string? SteamType { get; init; }
+    /// <summary>Gets the optional Steam genre ID to match.</summary>
     public uint? SteamGenreId { get; init; }
+    /// <summary>Gets the optional Steam tag ID to match.</summary>
     public uint? SteamTagId { get; init; }
 }
 
+/// <summary>Holds custom and built-in application rules and an optional local catalog.</summary>
 public sealed class AppRules
 {
     private static readonly JsonSerializerOptions RuleJsonOptions = new(JsonSerializerDefaults.Web)
@@ -50,11 +76,18 @@ public sealed class AppRules
         return ReadCatalog(json);
     });
 
+    /// <summary>Creates a rule set with custom rules checked before built-in rules.</summary>
+    /// <param name="customRules">The custom rules in priority order.</param>
+    /// <param name="includeBuiltInRules">Whether to include the built-in rules and bundled catalog.</param>
     public AppRules(IEnumerable<AppRule>? customRules = null, bool includeBuiltInRules = true)
         : this(includeBuiltInRules, customRules, includeBuiltInRules)
     {
     }
 
+    /// <summary>Creates a rule set with independent controls for built-in rules and the bundled catalog.</summary>
+    /// <param name="includeImportedCatalog">Whether to include the bundled catalog.</param>
+    /// <param name="customRules">The custom rules in priority order.</param>
+    /// <param name="includeBuiltInRules">Whether to include the built-in rules.</param>
     public AppRules(bool includeImportedCatalog, IEnumerable<AppRule>? customRules = null, bool includeBuiltInRules = true)
     {
         var rules = Validate(customRules);
@@ -68,6 +101,8 @@ public sealed class AppRules
         _catalog = catalog;
     }
 
+    /// <summary>Returns a copy with the local catalog replaced by a JSON rule array.</summary>
+    /// <param name="json">A readable JSON stream. The caller owns the stream.</param>
     public AppRules WithCatalog(Stream json) => new(_rules, ReadCatalog(json));
 
     private static ImmutableArray<AppRule> Validate(IEnumerable<AppRule>? customRules)
@@ -93,6 +128,9 @@ public sealed class AppRules
         return rules;
     }
 
+    /// <summary>Loads custom rules from a JSON rule array.</summary>
+    /// <param name="json">A readable JSON stream. The caller owns the stream.</param>
+    /// <param name="includeBuiltInRules">Whether to include the built-in rules and bundled catalog.</param>
     public static AppRules FromJson(Stream json, bool includeBuiltInRules = true) =>
         new(ReadJson(json), includeBuiltInRules);
 

@@ -12,23 +12,10 @@ var rules = new AppRules([
         CompanyName: "My Studio")
 ]);
 var monitor = new AppMonitor(rules);
-var scan = monitor.RunAsync(stopping.Token);
-
 Console.WriteLine("Monitoring the current Windows session. Press Ctrl+C to stop.");
-try
+await foreach (var update in monitor.ObserveAsync(stopping.Token))
 {
-    await foreach (var update in monitor.WatchAsync(stopping.Token))
-    {
-        ApplyLiveState(update);
-    }
-}
-catch (OperationCanceledException) when (stopping.IsCancellationRequested)
-{
-}
-finally
-{
-    stopping.Cancel();
-    await scan;
+    ApplyLiveState(update);
 }
 
 static void ApplyLiveState(AppUpdate update)

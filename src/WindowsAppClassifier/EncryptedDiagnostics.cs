@@ -6,6 +6,7 @@ namespace WindowsAppClassifier;
 
 internal enum DiagnosticCode { ScanUnavailable, ScanRestored }
 
+/// <summary>Writes optional local diagnostic events encrypted for the configured recipient.</summary>
 public sealed class EncryptedDiagnostics
 {
     private const int MaximumRecords = 128;
@@ -20,6 +21,9 @@ public sealed class EncryptedDiagnostics
     private readonly string _keyId;
     private int _attempts;
 
+    /// <summary>Creates a diagnostic writer that requires only the recipient's public key.</summary>
+    /// <param name="localDirectory">An existing dedicated folder on a fixed local drive.</param>
+    /// <param name="rsaPublicKeyPem">One RSA SPKI public key encoded as PEM, with at least 2048 bits.</param>
     public EncryptedDiagnostics(string localDirectory, string rsaPublicKeyPem)
     {
         ArgumentNullException.ThrowIfNull(localDirectory);

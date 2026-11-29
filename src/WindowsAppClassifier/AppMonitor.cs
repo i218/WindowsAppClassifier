@@ -6,19 +6,45 @@ using System.Threading.Channels;
 
 namespace WindowsAppClassifier;
 
+/// <summary>An observed running application, without process IDs or executable paths.</summary>
+/// <param name="Id">An opaque identifier stable while the application remains in the monitor's snapshots.</param>
+/// <param name="DisplayName">The application name selected by classification.</param>
+/// <param name="Category">The category selected by classification.</param>
 public sealed record RunningApp(Guid Id, string DisplayName, string Category)
 {
+    /// <summary>Gets local Steam metadata when the executable matches an installation.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public SteamAppInfo? Steam { get; init; }
 
+    /// <summary>Gets local Epic metadata when the executable matches an installation.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public EpicAppInfo? Epic { get; init; }
 }
+/// <summary>The complete application state at the time of a successful scan.</summary>
+/// <param name="ObservedAtUtc">The time of the scan in UTC.</param>
+/// <param name="Apps">The applications found in the monitored Windows session.</param>
 public sealed record AppSnapshot(DateTimeOffset ObservedAtUtc, ImmutableArray<RunningApp> Apps);
-public enum AppChangeKind { Started, Stopped, Updated }
+/// <summary>The type of change observed between delivered snapshots.</summary>
+public enum AppChangeKind
+{
+    /// <summary>An application appeared in the snapshot.</summary>
+    Started,
+    /// <summary>An application disappeared from the snapshot.</summary>
+    Stopped,
+    /// <summary>An application's classification or metadata changed.</summary>
+    Updated
+}
+/// <summary>A change to one application between delivered snapshots.</summary>
+/// <param name="Kind">The type of change.</param>
+/// <param name="App">The current application record, or the last known record when it stopped.</param>
 public sealed record AppChange(AppChangeKind Kind, RunningApp App);
+/// <summary>A complete snapshot and changes relative to the last delivered snapshot.</summary>
+/// <param name="Snapshot">The current state.</param>
+/// <param name="IsInitial">Whether this is the first update delivered to this subscriber.</param>
+/// <param name="Changes">The changes since the previous delivery. Empty for the initial snapshot.</param>
 public sealed record AppUpdate(AppSnapshot Snapshot, bool IsInitial, ImmutableArray<AppChange> Changes);
 
+/// <summary>Observes running applications in the current Windows session.</summary>
 public sealed class AppMonitor
 {
     private readonly AppRules _rules;
@@ -34,6 +60,10 @@ public sealed class AppMonitor
     private int _running;
     private int _diagnosticWriteFailed;
 
+    /// <summary>Creates an application monitor. No scan starts until a read or run method is called.</summary>
+    /// <param name="rules">The classification rules. Null uses the default rules and bundled catalog.</param>
+    /// <param name="interval">The delay between scans, from 100 milliseconds to one minute. Defaults to one second.</param>
+    /// <param name="diagnostics">The optional encrypted diagnostics writer. Null disables diagnostic recording.</param>
     public AppMonitor(AppRules? rules = null, TimeSpan? interval = null, EncryptedDiagnostics? diagnostics = null)
         : this(new WindowsProcessSource().Scan, rules, interval, diagnostics, new LocalSteamProvider(), new LocalEpicProvider())
     {
@@ -60,6 +90,7 @@ public sealed class AppMonitor
         }
     }
 
+    /// <summary>Gets the last successful snapshot, or null before the first scan and after shutdown.</summary>
     public AppSnapshot? Current
     {
         get
@@ -71,15 +102,64 @@ public sealed class AppMonitor
         }
     }
 
+    /// <summary>Gets whether an encrypted diagnostic write failed or exceeded its limit.</summary>
     public bool DiagnosticWriteFailed => Volatile.Read(ref _diagnosticWriteFailed) != 0;
 
-    public async Task RunAsync(CancellationToken cancellationToken)
+    /// <summary>Runs the scan loop for a host that manages its lifetime independently of subscribers.</summary>
+    /// <param name="cancellationToken">Stops the scan loop and completes its subscriptions.</param>
+    public Task RunAsync(CancellationToken cancellationToken) => TryBeginRun()
+        ? RunCoreAsync(cancellationToken)
+        : Task.FromException(new InvalidOperationException("The monitor already has an active scan loop."));
+
+    /// <summary>Starts a scan loop and streams updates. Disposing the enumeration stops the loop.</summary>
+    /// <param name="cancellationToken">Stops observation and completes the stream.</param>
+    /// <exception cref="InvalidOperationException">The monitor already has an active scan loop.</exception>
+    public async IAsyncEnumerable<AppUpdate> ObserveAsync(
+        [EnumeratorCancellation] CancellationToken cancellationToken = default)
     {
-        if (Interlocked.Exchange(ref _running, 1) != 0)
+        using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+        if (!TryBeginRun())
         {
             throw new InvalidOperationException("The monitor already has an active scan loop.");
         }
 
+        // Register before starting so that even an immediately failing scan completes this subscription.
+        await using var subscription = WatchAsync().GetAsyncEnumerator();
+        var next = subscription.MoveNextAsync();
+        var scan = RunCoreAsync(lifetime.Token);
+        try
+        {
+            while (await next.ConfigureAwait(false))
+            {
+                yield return subscription.Current;
+                next = subscription.MoveNextAsync();
+            }
+        }
+        finally
+        {
+            await lifetime.CancelAsync().ConfigureAwait(false);
+            await scan.ConfigureAwait(false);
+        }
+    }
+
+    /// <summary>Waits for one successful snapshot and stops the scan loop before returning.</summary>
+    /// <param name="cancellationToken">Cancels the capture if no snapshot is ready.</param>
+    /// <exception cref="InvalidOperationException">The monitor already has an active scan loop.</exception>
+    public async Task<AppSnapshot> CaptureAsync(CancellationToken cancellationToken = default)
+    {
+        await foreach (var update in ObserveAsync(cancellationToken).ConfigureAwait(false))
+        {
+            return update.Snapshot;
+        }
+
+        cancellationToken.ThrowIfCancellationRequested();
+        throw new InvalidOperationException("The monitor completed without a snapshot.");
+    }
+
+    private bool TryBeginRun() => Interlocked.CompareExchange(ref _running, 1, 0) == 0;
+
+    private async Task RunCoreAsync(CancellationToken cancellationToken)
+    {
         try
         {
             await Task.CompletedTask.ConfigureAwait(ConfigureAwaitOptions.ForceYielding);
@@ -135,6 +215,8 @@ public sealed class AppMonitor
         }
     }
 
+    /// <summary>Subscribes to a separately managed scan loop without starting or stopping it.</summary>
+    /// <param name="cancellationToken">Cancels this subscription only.</param>
     public async IAsyncEnumerable<AppUpdate> WatchAsync(
         [EnumeratorCancellation] CancellationToken cancellationToken = default)
     {

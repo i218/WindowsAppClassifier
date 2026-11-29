@@ -5,6 +5,59 @@ namespace WindowsAppClassifier.Tests;
 public sealed class MonitorTests
 {
     [Fact]
+    public async Task ObservationOwnsTheScanAndStopsWhenTheReaderBreaks()
+    {
+        var monitor = new AppMonitor(_ => [new ProcessImage("krita.exe", null, default)]);
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+
+        await foreach (var update in monitor.ObserveAsync(timeout.Token))
+        {
+            Assert.True(update.IsInitial);
+            Assert.Equal(AppCategories.Drawing, Assert.Single(update.Snapshot.Apps).Category);
+            break;
+        }
+
+        Assert.Null(monitor.Current);
+        var snapshot = await monitor.CaptureAsync(timeout.Token);
+        Assert.Equal(AppCategories.Drawing, Assert.Single(snapshot.Apps).Category);
+        Assert.Null(monitor.Current);
+    }
+
+    [Fact]
+    public async Task CancellationCompletesObservationAndCancelsAnUnfinishedCapture()
+    {
+        var monitor = new AppMonitor(_ => []);
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+        await using var updates = monitor.ObserveAsync(timeout.Token).GetAsyncEnumerator();
+        Assert.True(await updates.MoveNextAsync());
+        await timeout.CancelAsync();
+        Assert.False(await updates.MoveNextAsync());
+        Assert.Null(monitor.Current);
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => monitor.CaptureAsync(timeout.Token));
+    }
+
+    [Fact]
+    public async Task ASecondManagedObserverCannotStopTheActiveScan()
+    {
+        var monitor = new AppMonitor(_ => []);
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+        await using var active = monitor.ObserveAsync(timeout.Token).GetAsyncEnumerator();
+        Assert.True(await active.MoveNextAsync());
+        await using var other = monitor.ObserveAsync(timeout.Token).GetAsyncEnumerator();
+        await Assert.ThrowsAsync<InvalidOperationException>(() => other.MoveNextAsync().AsTask());
+        Assert.NotNull(monitor.Current);
+    }
+
+    [Fact]
+    public async Task CapturePropagatesAnUnexpectedScanError()
+    {
+        var monitor = new AppMonitor(_ => throw new FormatException("Synthetic scan error."));
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+        await Assert.ThrowsAsync<FormatException>(() => monitor.CaptureAsync(timeout.Token));
+        Assert.Null(monitor.Current);
+    }
+
+    [Fact]
     public async Task WatchDeduplicatesAndReportsStartStopAndMetadataChanges()
     {
         var code = new ProcessImage("Code.exe", @"C:\one\Code.exe", default);
