@@ -1,10 +1,56 @@
 using System.Security.Cryptography;
 using System.Text.Json;
+using WindowsAppClassifier.Api;
 
 namespace WindowsAppClassifier.Tests;
 
 public sealed class DiagnosticsTests
 {
+    [Fact]
+    public void ApiDiagnosticsCanBeDisabledWithoutReadingStoredOptions()
+    {
+        Assert.Null(ApiSettings.LoadDiagnostics(name => name == "WAC_DIAGNOSTICS_ENABLED"
+            ? "0" : throw new InvalidOperationException("Diagnostics options should not be read.")));
+        Assert.Null(ApiSettings.LoadDiagnostics(_ => null));
+    }
+
+    [Theory]
+    [InlineData("1")]
+    [InlineData("unexpected")]
+    public void ApiDiagnosticsRejectIncompleteOrInvalidConfiguration(string enabled)
+    {
+        Assert.Throws<ArgumentException>(() => ApiSettings.LoadDiagnostics(
+            name => name == "WAC_DIAGNOSTICS_ENABLED" ? enabled : null));
+    }
+
+    [Theory]
+    [InlineData("1")]
+    [InlineData(null)]
+    public void ApiDiagnosticsUseTheConfiguredRecipient(string? enabled)
+    {
+        var directory = Directory.CreateTempSubdirectory("WacTests-");
+        try
+        {
+            using var recipient = RSA.Create(2048);
+            var publicKey = recipient.ExportSubjectPublicKeyInfoPem();
+            var diagnostic = Assert.IsType<EncryptedDiagnostics>(ApiSettings.LoadDiagnostics(name => name switch
+            {
+                "WAC_DIAGNOSTICS_ENABLED" => enabled,
+                "WAC_DIAGNOSTICS_DIR" => directory.FullName,
+                "WAC_DIAGNOSTICS_PUBLIC_KEY_PEM" => publicKey,
+                _ => null
+            }));
+            Assert.True(diagnostic.TryWrite(DiagnosticCode.ScanUnavailable));
+            using var envelope = JsonDocument.Parse(File.ReadAllText(Assert.Single(directory.GetFiles()).FullName));
+            Assert.Equal(Convert.ToHexString(SHA256.HashData(recipient.ExportSubjectPublicKeyInfo())),
+                envelope.RootElement.GetProperty("keyId").GetString());
+        }
+        finally
+        {
+            directory.Delete(recursive: true);
+        }
+    }
+
     [Fact]
     public void EnvelopeRequiresTheRecipientKeyAndRejectsTampering()
     {

@@ -25,14 +25,7 @@ try
         rules = (rules ?? new AppRules(includeImportedCatalog: false)).WithCatalog(json);
     }
 
-    var diagnosticsDirectory = Environment.GetEnvironmentVariable("WAC_DIAGNOSTICS_DIR");
-    var publicKey = Environment.GetEnvironmentVariable("WAC_DIAGNOSTICS_PUBLIC_KEY_PEM");
-    if ((diagnosticsDirectory is null) != (publicKey is null))
-    {
-        throw new ArgumentException("Both diagnostics options are required.");
-    }
-
-    var diagnostics = diagnosticsDirectory is null ? null : new EncryptedDiagnostics(diagnosticsDirectory, publicKey!);
+    var diagnostics = ApiSettings.LoadDiagnostics(Environment.GetEnvironmentVariable);
     var monitor = new AppMonitor(rules, diagnostics: diagnostics);
     await using var app = LocalApi.Create(settings, monitor);
     using var shutdown = CancellationTokenSource.CreateLinkedTokenSource(app.Lifetime.ApplicationStopping);

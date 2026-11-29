@@ -6,6 +6,9 @@ TestResults/
 *.suo
 *.pem
 *.pfx
+*.p12
+*.key
+*.pub
 *.encrypted.jsonl
 __pycache__/
 /patches/review/

@@ -1,7 +1,7 @@
 using System.Globalization;
-using System.Security;
 using System.Text;
 using Microsoft.Win32;
+using static WindowsAppClassifier.LocalFiles;
 
 namespace WindowsAppClassifier;
 
@@ -169,19 +169,6 @@ internal sealed class LocalSteamProvider
     private static string? ValidateDirectory(string? path) =>
         string.IsNullOrWhiteSpace(path) ? null : LocalFiles.Validate(path.Replace('/', '\\'), directory: true);
 
-    internal static T? TryLocal<T>(Func<T?> action) where T : class
-    {
-        try
-        {
-            return action();
-        }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException or InvalidDataException
-                                  or SecurityException or ArgumentException or NotSupportedException)
-        {
-            return null;
-        }
-    }
-
     private static string? FindSteamRoot()
     {
         var user = TryLocal(() => ReadSteamPath(RegistryHive.CurrentUser, RegistryView.Default, "SteamPath"));
@@ -232,7 +219,7 @@ internal sealed class SteamCatalog
             return null;
         }
 
-        var path = LocalSteamProvider.TryLocal(() => Path.GetFullPath(executablePath));
+        var path = TryLocal(() => Path.GetFullPath(executablePath));
         if (path is null)
         {
             return null;
@@ -242,7 +229,7 @@ internal sealed class SteamCatalog
         {
             if (path.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
             {
-                return app is not null && LocalSteamProvider.TryLocal(() => LocalFiles.Validate(path, directory: false)) is not null
+                return app is not null && TryLocal(() => LocalFiles.Validate(path, directory: false)) is not null
                     ? app : null;
             }
         }

@@ -1,13 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <Description>Windows running process application classification and game detection SDK for .NET.</Description>
+    <Description>C#/.NET SDK for real-time Windows running application detection and classification with live snapshots and change events.</Description>
     <PackageTags>windows;running-process;application-classification;app-detection;categorization;game-detection</PackageTags>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <PackageId>WindowsAppClassifier</PackageId>
+    <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
     <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../../catalog/THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
     <EmbeddedResource Include="../../catalog/rules.json" LogicalName="WindowsAppClassifier.Catalog.rules.json" />
     <InternalsVisibleTo Include="WindowsAppClassifier.Tests" />

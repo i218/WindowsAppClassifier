@@ -1,12 +1,12 @@
-# WindowsAppClassifier — Windows Running Process Application Classification SDK for .NET
+# WindowsAppClassifier
 
-C#/.NET SDK for Windows running process classification, running app detection, application categorization, and rule-based game detection. It exposes a live app snapshot and change events through a direct library integration or a separate opt-in localhost HTTP API.
+A C#/.NET SDK for detecting and classifying applications running concurrently in a Windows session. It identifies games, drawing tools, coding tools, and other applications using executable names, file metadata, and extensible rules.
 
-WindowsAppClassifier определяет, какие приложения одновременно запущены в текущей сессии Windows. Ядро подходит для прямого подключения через `ProjectReference`. API поставляется отдельным процессом для клиентов на других языках и для локальных сервисов.
+Use the SDK directly in C# or enable the separate localhost HTTP API for other local services. Both expose live snapshots and change events. The SDK collects no telemetry, usage metrics, or activity history.
 
-## Сборка
+## Build and run
 
-Требуются Windows и .NET 10 SDK. Ядро использует стандартную библиотеку .NET и Windows API, HTTP-модуль использует ASP.NET Core, тесты используют xUnit.
+Use Windows and the .NET 10 SDK. The core uses the .NET standard library and Windows APIs. The optional HTTP API uses ASP.NET Core.
 
 ```powershell
 $env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
@@ -15,11 +15,11 @@ dotnet test WindowsAppClassifier.sln -c Release --no-build
 dotnet run --project examples/DirectIntegration
 ```
 
-Сборка и тесты могут обращаться к настроенным источникам NuGet для восстановления зависимостей. Во время работы SDK обращения к NuGet отсутствуют.
+Dependency restore may contact configured NuGet sources during the build. The running monitor makes no outbound requests.
 
-## Прямая интеграция C#
+## C# integration
 
-Добавьте ссылку на `src/WindowsAppClassifier/WindowsAppClassifier.csproj` из Windows-проекта с целевой платформой `net10.0-windows`.
+Reference [WindowsAppClassifier.csproj](src/WindowsAppClassifier/WindowsAppClassifier.csproj) from a project targeting `net10.0-windows`. See the [console example](examples/DirectIntegration/Program.cs) for a complete integration with Ctrl+C shutdown.
 
 ```csharp
 using WindowsAppClassifier;
@@ -27,12 +27,10 @@ using WindowsAppClassifier;
 var monitor = new AppMonitor();
 using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(stoppingToken);
 var scan = monitor.RunAsync(lifetime.Token);
-
 try
 {
     await foreach (var update in monitor.WatchAsync(lifetime.Token))
     {
-        // PublishToLocalConsumer — метод вашего приложения.
         PublishToLocalConsumer(update.Snapshot, update.Changes);
     }
 }
@@ -46,18 +44,16 @@ finally
 }
 ```
 
-Полный консольный пример с остановкой по Ctrl+C находится в `examples/DirectIntegration/Program.cs`.
+- `Current` returns the last successful snapshot. It is `null` before the first successful scan and after shutdown. An unsuccessful scan preserves the previous snapshot and its observation time.
+- The default delay after a scan is one second. Set `interval` to a value between 100 milliseconds and one minute. Scanning runs off the UI context. Dispatch notifications to the UI thread if your application requires it.
+- A subscription starts with a full snapshot and an empty change list. Later updates report `Started`, `Stopped`, and `Updated` relative to the last delivered snapshot. Each subscriber holds at most one pending snapshot, so a slow consumer may miss intermediate states. Subscribe again after restarting the monitor.
+- Each record has an opaque ID, a display name, a category, and optional local provider metadata. The ID lasts until the app disappears from a successful snapshot or the monitor stops. Snapshots and events omit PIDs, full paths, launch arguments, and raw EXE version resources.
 
-- `Current` возвращает последний успешный снимок или `null` до первого успешного сканирования и после остановки. `ObservedAtUtc` обновляется при каждом успешном сканировании, даже когда состав приложений прежний. При сбое перечисления предыдущий снимок сохраняет прежнее время наблюдения.
-- Интервал между завершением сканирования и следующим опросом по умолчанию составляет 1 секунду. Его можно задать через параметр `interval` от 100 мс до 1 минуты. Сканирование выполняется вне UI-контекста. Клиент с интерфейсом сам переводит обработку уведомлений в свой UI-поток.
-- Подписчик получает начальный снимок с `IsInitial = true` и пустым списком изменений. Далее изменения `Started`, `Stopped` и `Updated` вычисляются относительно последнего выданного ему снимка. Для `Stopped` используется последняя известная запись. Буфер на одного подписчика хранит только один ожидающий снимок. При отставании промежуточные состояния могут быть пропущены. После остановки подписки завершаются, при перезапуске создайте их заново.
-- Снимок содержит время наблюдения, непрозрачный идентификатор приложения, отображаемое имя и категорию. Для распознанных установок Steam он также содержит данные из локального кеша. Идентификатор живёт до первого успешного снимка, в котором приложение исчезло, или до остановки монитора. PID, полные пути и ресурсы версии EXE в снимок и события не входят.
+## Categories and rules
 
-## Категории и правила
+Built-in categories include `Game`, `Tool.Drawing`, `Tool.Coding`, `Tool.Capture`, `Tool.Customization`, `Tool.GameEmulation`, `Tool.Gaming`, `Browser`, `Communication`, `Media`, `Productivity`, and `System`. Apps without a match are reported as `Unknown`. Custom categories use dot-separated alphanumeric segments.
 
-Каталог включает `Game`, `Tool.Drawing`, `Tool.Coding`, `Tool.Capture`, `Tool.Customization`, `Browser`, `Communication`, `Media`, `Productivity`, `System` и `Unknown`. Поддерживаются собственные категории из буквенно-цифровых сегментов с точками. Примеры встроенных правил: Counter-Strike 2 → `Game`, Krita → `Tool.Drawing`, VS Code → `Tool.Coding`.
-
-Создайте `new AppRules(customRules)` или загрузите JSON через `AppRules.FromJson(stream)`. Пользовательские правила проверяются первыми в исходном порядке. Первое совпадение побеждает. Все поля, заданные в одном правиле, должны совпасть целиком без учёта регистра. Поле `executable` принимает имя файла вместе с расширением. `productName`, `companyName` и `originalFilename` берутся из ресурсов версии EXE. С `includeBuiltInRules: false` библиотечный клиент может использовать только свои правила.
+Pass rules to `new AppRules(customRules)` or load them with `AppRules.FromJson(stream)`. The first matching user rule wins within the user rule list. All specified fields must match case-insensitively. `executable` takes the file name including its extension. `productName`, `companyName`, and `originalFilename` come from EXE version resources.
 
 ```json
 [
@@ -66,140 +62,66 @@ finally
     "displayName": "My Drawing App",
     "executable": "MyDrawingApp.exe",
     "companyName": "My Studio"
-  },
-  {
-    "category": "Tool.CAD",
-    "executable": "MyCad.exe",
-    "originalFilename": "MyCadLauncher.exe"
   }
 ]
 ```
 
-Готовый пример есть в `examples/rules.json`. Для другого набора продуктов подставьте фактические метаданные их EXE. При отсутствии совпадения приложение остаётся в снимке как `Unknown`.
+The SDK checks a confirmed Steam game type first, then custom and built-in rules, then a confirmed Epic game if there is no Steam match, and finally the bundled rules. `AppRules.WithCatalog(stream)` substitutes a local JSON catalog. Use `includeImportedCatalog: false` to disable the bundled catalog. See the [rule examples](examples/rules.json) and [catalog maintenance guide](tools/catalog/README.md).
 
-Эмуляторы из встроенных правил, в том числе PCSX2 и RetroArch, получают `Tool.GameEmulation`. Утилиты для геймпадов, масштабирования и стриминга игр, в том числе DS4Windows, Magpie и Sunshine, получают `Tool.Gaming`. Категория описывает назначение процесса. Определение игры, запущенной внутри эмулятора или трансляции, требует других данных.
+## Optional localhost HTTP API
 
-Часть имён EXE для встроенных правил проверена вручную по ярлыкам portable-версий в LiteCatalog AppsDB. Правила хранятся в SDK и редактируются вручную. [Снимок AppsDB](https://github.com/litecatalog/AppsDB/tree/79b0d60a9c371c1921cf696e352a2a5d7ef637cb)
-
-## Локальные данные Steam
-
-Монитор автоматически читает локальные библиотеки Steam. Путь установки клиента берётся из реестра Windows, список библиотек — из `steamapps/libraryfolders.vdf`, AppID и папки приложений — из `appmanifest_*.acf`. Полный путь работающего EXE сопоставляется с папкой установки. Учитываются несколько установок одного AppID и дочерние EXE. Совпадение указывает на папку установки, из которой работает процесс. Источник запуска процесса при этом неизвестен.
-
-Для найденного приложения поле `RunningApp.Steam` содержит `AppId`, `Name`, `Type`, `GenreIds` и `TagIds`. Эти же поля доступны в JSON снимка и событий. Имена жанров и тегов отдельно не запрашиваются. При отсутствии пути или совпадения `Steam` равно `null` и отсутствует в JSON. Если кеш временно недоступен или его формат неизвестен, соответствие по манифесту сохраняет AppID и имя, а тип и списки остаются пустыми.
-
-Тип Steam `Game` сразу даёт категорию `Game` и имя из манифеста. Для прочих типов действуют обычные правила, включая `Unknown` при отсутствии совпадений. Встроенные правила по AppID относят ShareX (`400040`) к `Tool.Capture`, а Wallpaper Engine (`431960`) к `Tool.Customization`. В пользовательских правилах можно добавить условия `steamAppId`, `steamType`, `steamGenreId` и `steamTagId`. Например, локальная политика может переопределить категорию ShareX на `Tool.Recording`.
-
-```json
-[
-  {
-    "category": "Tool.Recording",
-    "displayName": "ShareX",
-    "steamAppId": 400040,
-    "executable": "ShareX.exe"
-  }
-]
-```
-
-Сведения об установках обновляются в памяти примерно раз в минуту. Поддерживается локальный `appinfo.vdf` версий 39–41 и раздельные файлы версии 42. Провайдер читает только локальные фиксированные тома, работает без Steam Web API и ничего не записывает. Ярлыки сторонних приложений из Steam, сведения об аккаунте и история активности не читаются. [Описание формата AppInfo](https://github.com/xPaw/SteamAppInfo#appinfovdf)
-
-## Импортируемый каталог Scoop и WinGet
-
-`catalog/rules.json` содержит сгенерированные правила из Scoop Main, Scoop Extras и WinGet Community Repository. SDK встраивает файл при сборке и использует его по умолчанию. Сначала действуют тип Steam `Game`, пользовательские и встроенные правила (включая точные AppID), затем импорт. Импорт проверяет пару «продукт + компания» из ресурсов версии EXE, затем имя EXE. Конфликтующие идентификаторы исключаются при генерации.
-
-- `new AppRules(includeImportedCatalog: false)` отключает импорт для сравнения или для интеграции со своим каталогом.
-- `AppRules.WithCatalog(stream)` заменяет импортируемую часть на другой локальный JSON и сохраняет приоритет обычных правил. Для API аналогичную роль выполняет `WAC_CATALOG_FILE` с абсолютным путём к файлу. `WAC_RULES_FILE` по-прежнему задаёт пользовательские правила.
-- `catalog/sources.json` фиксирует Git-ревизии, SHA-256 архивов и количество обработанных записей. Лицензии манифестов включены в `catalog/THIRD-PARTY-NOTICES.txt`.
-
-Обновление выполняется отдельно от мониторинга. В каталоге входных данных должны быть архивы `scoop-main.tar.gz`, `scoop-extras.tar.gz`, `winget.tar.gz` и `revisions.json` с этими именами без расширения в качестве ключей и полными Git SHA в качестве значений. Используйте архивы соответствующих GitHub-ревизий по адресу `https://codeload.github.com/<owner>/<repo>/tar.gz/<sha>`. Версии текущей выгрузки есть в `catalog/sources.json`.
-
-```powershell
-python -m pip install -r tools/catalog/requirements.txt
-python tools/catalog/import_catalog.py --sources C:/path/to/catalog-sources --output catalog
-dotnet build WindowsAppClassifier.sln -c Release
-```
-
-Python нужен только генератору. Генератор читает архивы без распаковки на диск и исполняемого содержимого, а использует только манифесты. В WinGet ссылки на EXE установщиков не становятся правилами. Пакеты Store и программы, для которых мало признаков, могут остаться `Unknown`. Монитор не скачивает данные и ничего не записывает для импортируемого каталога.
-
-### Обновление каталога на GitHub
-
-Workflow **Catalog update review** запускается ежедневно в 04:23 UTC. Для проверки вне расписания используйте **Actions → Catalog update review → Run workflow** на ветке `main`. Режим `preview` проверяет патч и показывает изменения в логе запуска. Обычный запуск при новой ревизии Scoop или WinGet готовит отдельную ветку и открывает pull request. В описании PR указаны новые ревизии и число добавленных, удалённых и изменённых правил. Пока открыт один PR обновления, workflow ждёт ревью. Слияние выполняет человек.
-
-Workflow использует встроенный `GITHUB_TOKEN`. Публикация PR включается переменной репозитория `CATALOG_PR_ENABLED=true` только после разрешения GitHub Actions на создание PR. Пока переменная не задана, расписание проверяет обновления в режиме предварительного просмотра. Сеть нужна только при подготовке обновления на GitHub. Запущенный классификатор читает локальные данные.
-
-### Локальная подготовка патча каталога
-
-Из корня проекта запустите подготовку патча в PowerShell:
-
-```powershell
-.\tools\Prepare-Patch.ps1
-```
-
-Команда сравнит Git SHA из `catalog/sources.json` с публичными ревизиями Scoop Main, Scoop Extras и WinGet. При изменениях она скачает архивы по точным SHA, соберёт кандидат во временной папке и проверит его через `git apply --check`. Проверенный патч появится в `patches/review`. Вывод показывает изменившиеся источники и количество добавленных, удалённых и изменённых правил. Если ревизии совпадают, команда сообщает `unchanged` и нового файла не создаёт.
-
-Патч затрагивает только `catalog/rules.json`, `catalog/sources.json` и файл лицензий при его изменении. После ревью его можно применить вручную и собрать SDK. Подготовка патча не заменяет каталог, не делает коммит и не отправляет изменения. Скрипт, кеш и зависимости обновления используются только при подготовке исходников.
-
-На машине разработчика нужен Python 3 с зависимостями из `tools/catalog/requirements.txt`. При необходимости передайте путь к интерпретатору через `-Python`, а к отдельно установленным модулям через `-PythonModules`. Для локальной настройки можно сохранить `python` и относительный путь `pythonModules` в `patches/review/settings.json`. Папка ревью вместе с кешем и настройками исключена из Git. Для проверки по готовым архивам используйте `-OfflineSources`. Подготовку с собственным именем файла можно вызвать напрямую через `tools/catalog/update_catalog.py`.
-
-## Опциональный localhost HTTP API
-
-Запустите `src/WindowsAppClassifier.Api` в той Windows-сессии, которую нужно наблюдать. Без `WAC_API_ENABLED=1` процесс завершается без создания монитора и без открытия порта. При активации обязательны явный порт `WAC_API_PORT` и секрет `WAC_API_TOKEN` из 64 шестнадцатеричных символов. Значение токена сравнивается с учётом регистра. Опционально задайте `WAC_RULES_FILE` как абсолютный путь к локальному JSON.
-
-Пример запуска в PowerShell 7. Выберите свободный порт, предназначенный для этого экземпляра.
+Run `src/WindowsAppClassifier.Api` in the Windows session you want to observe. The server starts only with `WAC_API_ENABLED=1`. It requires an explicit port and a 64-character hexadecimal bearer token. Choose an available port for this instance.
 
 ```powershell
 $env:WAC_API_ENABLED = '1'
 $env:WAC_API_PORT = Read-Host 'Local API port'
 $env:WAC_API_TOKEN = [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))
-$env:WAC_RULES_FILE = (Resolve-Path ./examples/rules.json).Path
 dotnet run --project src/WindowsAppClassifier.Api --no-launch-profile
 ```
 
-Передайте порт и токен клиенту через настройки запуска или защищённое хранилище. Клиент отправляет заголовок `Authorization: Bearer <token>`.
+Set `WAC_RULES_FILE` or `WAC_CATALOG_FILE` to an absolute local JSON path if needed. Pass the token to your client through protected configuration and send it as `Authorization: Bearer <token>`.
 
-| Endpoint | Поведение |
+| Endpoint | Behavior |
 | --- | --- |
-| `GET /v1/snapshot` | JSON текущего снимка. До первого успешного сканирования возвращается HTTP 503. |
-| `GET /v1/events` | Server-Sent Events. Первое сообщение `snapshot`, последующие `change`. Каждый `data:` содержит полный снимок и изменения. При отсутствии изменений поток молчит. При переподключении клиент получает новый начальный снимок. |
+| `GET /v1/snapshot` | Returns the current snapshot as JSON. Returns HTTP 503 before the first successful scan. |
+| `GET /v1/events` | Sends an initial `snapshot` event and then `change` events, each containing the current snapshot and changes. Reconnecting sends a fresh initial snapshot. |
 
-Сервер слушает только IPv4 `127.0.0.1` и проверяет адрес клиента и заголовок `Host`. Используйте адрес `http://127.0.0.1:<port>` в нативном клиенте. Запросы с `Origin` блокируются. Токены в URL, CORS, переадресация, replay, запись запросов и кеширование ответов отсутствуют. Медленный поток получает объединённые обновления, а зависшая запись прерывается через 5 секунд. Одновременно допускается до 32 HTTP-соединений.
+The API binds to IPv4 loopback at `127.0.0.1`. It checks the client address and `Host` header, rejects requests with `Origin`, and disables request logging and response caching. Use a trusted machine, keep the token private, and do not forward the port. Restart the API to rotate the token.
 
-Пример запроса для клиента, которому уже переданы `WAC_API_PORT` и `WAC_API_TOKEN`. Значение присваивается переменной, чтобы терминал случайно не напечатал список приложений.
+## Local providers
 
-```powershell
-$headers = @{ Authorization = "Bearer $env:WAC_API_TOKEN" }
-$uri = "http://127.0.0.1:$env:WAC_API_PORT/v1/snapshot"
-$snapshot = Invoke-RestMethod -Uri $uri -Headers $headers -NoProxy
-```
+Providers read local installation data from fixed drives and refresh it in memory about once a minute. A match identifies an installation by the running executable's location. The launcher that started the process remains unknown.
 
-## Диагностика и криптография
+| Provider | Local sources | Metadata exposed |
+| --- | --- | --- |
+| Steam | Windows registry, `libraryfolders.vdf`, `appmanifest_*.acf`, and cached `appinfo.vdf` versions 39–42 | `RunningApp.Steam` includes AppID, name, type, genre IDs, and tag IDs when available. |
+| Epic Games Store | Epic launcher `.item` manifests and `LauncherInstalled.dat` | `RunningApp.Epic` includes the catalog namespace, catalog item ID, artifact name, display name, and a confirmed game flag. |
 
-По умолчанию SDK держит только состояние, необходимое для текущих снимков и доставки событий. Сбор метрик, экспорт телеметрии, исходящие сетевые отправки, история пользовательской активности и статистика использования отсутствуют. Ядро само не открывает сетевых сокетов. API отдаёт данные по запросу авторизованному локальному клиенту. Политика относится к выполняемому модулю. Сторонние агенты наблюдения, трассировщики среды .NET и политика самого приложения находятся под контролем оператора.
+Steam rules can match `steamAppId`, `steamType`, `steamGenreId`, or `steamTagId`. The provider exposes IDs from the local cache. See the [AppInfo format notes](https://github.com/xPaw/SteamAppInfo#appinfovdf).
 
-Диагностика включается явно. Для библиотеки передайте `new EncryptedDiagnostics(existingLocalDirectory, publicKeyPem)` через параметр `diagnostics` конструктора `AppMonitor`. Для API одновременно задайте `WAC_DIAGNOSTICS_DIR` и `WAC_DIAGNOSTICS_PUBLIC_KEY_PEM`. Каталог создаётся оператором заранее на фиксированном локальном томе, с подходящими ACL и вне каталогов облачной синхронизации. Выбирайте каталог и ключ из доверенной конфигурации. В конструктор передаётся один PEM-блок `PUBLIC KEY` в формате SPKI с RSA-ключом от 2048 бит. Приватный ключ держите у уполномоченного получателя, отдельно от процесса записи и API.
+Epic requires a completed installation with an explicit `games` category and a matching launch executable or declared main-window process inside the installation directory. An unambiguous helper executable can receive Epic metadata while keeping its usual category. Add-ons, plugins, and other explicitly non-game entries cannot establish `Game`. The local installation index can recover a stale location when all three IDs match a single candidate path.
 
-Журнал состоит из кодов `ScanUnavailable` и `ScanRestored` с временем UTC. Не записываются имена приложений, пути, PID, исключения, токены и содержимое запросов. Каждая попытка записи использует новый файл с непрозрачным именем, а один объект записи ограничен 128 попытками. Ошибка шифрования или записи не вызывает записи резервного открытого журнала. Свойство `AppMonitor.DiagnosticWriteFailed` показывает, была ли такая ошибка или достигнут лимит. Каталог может содержать неполный шифрованный файл после аварийного завершения. Оператор определяет срок хранения и удаляет устаревшие файлы.
+## Privacy and diagnostics
 
-Конверт `*.encrypted.jsonl` содержит одну JSON-строку с `version` (1), `keyId` (верхний регистр hex SHA-256 от DER SPKI), `wrappedKey`, `nonce`, `tag` и `ciphertext`. Четыре последних поля закодированы Base64. Для чтения вне процесса SDK:
+The monitor keeps only the state required for live snapshots and events. It does not send data, collect usage statistics, or keep an activity timeline. Connected services are responsible for consent, access controls, retention, deletion, and transfer if they choose to store what they receive.
 
-1. Выберите приватный ключ получателя по `keyId` и восстановите 32-байтный AES-ключ из `wrappedKey` с RSA-OAEP-SHA256.
-2. Расшифруйте `ciphertext` через AES-256-GCM с 12-байтным `nonce`, 16-байтным `tag` и AAD из UTF-8 байтов строки `WindowsAppClassifier.Diagnostics.v1`.
-3. После проверки тега прочитайте UTF-8 JSON с полями `atUtc` и `code`. Отклоняйте неизвестную версию, неполные файлы и ошибки проверки тега. `DiagnosticsTests.cs` содержит пример совместимой расшифровки и проверки подмены шифротекста.
+Encrypted diagnostic logging is optional and off by default. It records only scan availability codes and UTC timestamps. It omits process details, paths, exception text, tokens, and requests. Logging failures have no plaintext fallback.
 
-## Модель угроз и ответственность клиента
+- For C# hosts, an operator can supply `new EncryptedDiagnostics(existingLocalDirectory, publicKeyPem)` through the `diagnostics` parameter. Omit the parameter to disable logging.
+- For the API, set `WAC_DIAGNOSTICS_ENABLED=1`, `WAC_DIAGNOSTICS_DIR`, and `WAC_DIAGNOSTICS_PUBLIC_KEY_PEM`. Set `WAC_DIAGNOSTICS_ENABLED=0` to disable logging even when the directory and key are configured. For compatibility, the configured pair enables it when the switch is unset. Restart the API after a configuration change.
+- For project-operated deployments, the operator supplies the project's public key through trusted configuration outside the checkout and package. The writer accepts one RSA SPKI `PUBLIC KEY` PEM block with at least 2048 bits. The private key stays in the owner's restricted storage outside the monitor and API. Keys and logs are kept out of Git and are not distributed to developers or connected services. Use a dedicated directory on a fixed local drive with restricted access and no cloud sync.
 
-Шифрование защищает содержимое скопированного журнала при сохранении приватного ключа в секрете. Имена файлов случайны, но число файлов, размеры и системные отметки времени доступны наблюдателю с доступом к каталогу. Запись с открытым ключом не доказывает происхождение файла. Владелец публичного ключа может создать свой конверт, а доступ к каталогу позволяет удалить или подменить целые файлы. Подмена открытого ключа при настройке позволит читать будущие записи. Компрометация приватного ключа раскрывает ранее собранные записи для этого ключа.
+Each record uses a fresh AES-256-GCM key wrapped with RSA-OAEP-SHA256. The one-line JSON envelope contains `version`, `keyId` (uppercase SHA-256 of the DER SPKI), and Base64 values for `wrappedKey`, `nonce`, `tag`, and `ciphertext`. Version 1 uses the UTF-8 bytes of `WindowsAppClassifier.Diagnostics.v1` as authenticated associated data. An authorized reader uses the private key corresponding to `keyId` and verifies the authentication tag before reading `atUtc` and `code`. A writer instance allows up to 128 attempts. `DiagnosticWriteFailed` reports a failed write or exhausted limit. The operator sets retention and removes old files.
 
-Приложения в снимке и bearer-токен присутствуют в памяти. Локальный HTTP без TLS рассчитан на доверенный компьютер. Он не защищает от администратора, отладчика, вредоносного процесса с доступом к памяти или трафику, скомпрометированной ОС и проксирования порта оператором. Не пробрасывайте порт и держите токен в секрете. Для смены токена остановите API и запустите его с новым значением. Защитите каталог от записи другими пользователями и процессов с неподходящим уровнем доверия. Проверки локального пути отсекают UNC, сетевые диски и точки повторной обработки при обычном доступе. Они не предназначены для защиты от одновременной подмены файловой системы привилегированным противником.
+Encryption protects saved content while the recipient key remains private. The file count, sizes, and filesystem timestamps remain visible to anyone with directory access. The public key does not establish a writer's identity. An attacker who can replace the configured public key can expose future entries. A compromised OS or process can access data in memory or localhost traffic. Local file validation rejects UNC paths, network drives, and reparse points in normal operation. It cannot prevent filesystem races by a privileged attacker.
 
-Подключённый сервис распоряжается полученными снимками. Он отвечает за согласие, права доступа, хранение, удаление и передачу данных, если ведёт собственный журнал. Снимки могут раскрывать сведения о пользователе даже без полных путей, поэтому передавайте их только клиентам, которым они нужны.
+## Detection limits
 
-## Как определяется EXE и где проходят границы
+- Monitoring is limited to the observer's Windows session. Run it in the target interactive session to observe a desktop. Normal operation uses limited process-query privileges.
+- Processes with the same full executable path collapse into one record. If Windows withholds the path, the monitor groups the name-only observation separately. Different EXEs from the same product can appear separately.
+- The monitor reads no process memory, command lines, window titles, keyboard input, or screen content. It does not identify which application is in focus or infer what a user is doing.
+- Names and file metadata can be spoofed. Do not use classifications for authorization. Short-lived processes between scans may be missed.
 
-- Инвентаризация ограничена сессией Windows процесса-наблюдателя. Служба из Session 0 видит свою сессию. Для рабочего стола запускайте монитор в нужной интерактивной сессии. Обычной учётной записи достаточно для штатного использования.
-- Для пути EXE используется `QueryFullProcessImageNameW` с `PROCESS_QUERY_LIMITED_INFORMATION`. При недоступном пути остаётся имя процесса, если Windows его возвращает. DLL, память других процессов, аргументы, заголовки окон, клавиатура и экран не читаются. Метаданные версии считываются только для доступных локальных файлов на фиксированных томах.
-- Процессы с одним путём к EXE объединяются без учёта регистра. Экземпляры с одинаковым именем из разных путей различаются. Когда путь недоступен, экземпляры объединяются по имени в отдельную группу. При изменении доступности пути идентификатор может измениться. Разные EXE одного продукта могут появиться как отдельные приложения.
-- Каталог эвристический и неполный. Имена и ресурсы EXE можно подделать. Результат не подходит для решений об авторизации. Универсальные рантаймы и игровые лаунчеры не позволяют определить запущенную через них игру по одному имени процесса. Инвентаризация не определяет активное окно, вкладки браузера, лаунчер как доказательство игры или использование приложения человеком. Процессы, живущие меньше интервала опроса, могут быть пропущены.
+## License
 
-Источники платформенных API: [права доступа Windows](https://learn.microsoft.com/en-us/windows/win32/procthread/process-security-and-access-rights), [QueryFullProcessImageName](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-queryfullprocessimagenamea), [конечные точки Kestrel](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/endpoints?view=aspnetcore-10.0), [RSA OAEP-SHA256](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.rsaencryptionpadding.oaepsha256?view=net-10.0).
-
-Код SDK реализован независимо. Локальный каталог использует метаданные Scoop и WinGet. Лицензии этих данных приведены в `catalog/THIRD-PARTY-NOTICES.txt`. Имена приложений используются для идентификации.
+The project's code and documentation use the BSD 3-Clause License. Retain the copyright notice and original repository link when redistributing source or binaries. Third-party catalog data retain their own terms. [Project license](LICENSE) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.txt)

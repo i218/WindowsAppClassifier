@@ -10,6 +10,9 @@ public sealed record RunningApp(Guid Id, string DisplayName, string Category)
 {
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public SteamAppInfo? Steam { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public EpicAppInfo? Epic { get; init; }
 }
 public sealed record AppSnapshot(DateTimeOffset ObservedAtUtc, ImmutableArray<RunningApp> Apps);
 public enum AppChangeKind { Started, Stopped, Updated }
@@ -22,6 +25,7 @@ public sealed class AppMonitor
     private readonly TimeSpan _interval;
     private readonly EncryptedDiagnostics? _diagnostics;
     private readonly LocalSteamProvider? _steam;
+    private readonly LocalEpicProvider? _epic;
     private readonly Func<CancellationToken, IReadOnlyList<ProcessImage>> _scan;
     private readonly object _gate = new();
     private readonly HashSet<Channel<AppSnapshot>> _subscribers = [];
@@ -31,7 +35,7 @@ public sealed class AppMonitor
     private int _diagnosticWriteFailed;
 
     public AppMonitor(AppRules? rules = null, TimeSpan? interval = null, EncryptedDiagnostics? diagnostics = null)
-        : this(new WindowsProcessSource().Scan, rules, interval, diagnostics, new LocalSteamProvider())
+        : this(new WindowsProcessSource().Scan, rules, interval, diagnostics, new LocalSteamProvider(), new LocalEpicProvider())
     {
         if (!OperatingSystem.IsWindows())
         {
@@ -41,13 +45,14 @@ public sealed class AppMonitor
 
     internal AppMonitor(Func<CancellationToken, IReadOnlyList<ProcessImage>> scan,
         AppRules? rules = null, TimeSpan? interval = null, EncryptedDiagnostics? diagnostics = null,
-        LocalSteamProvider? steam = null)
+        LocalSteamProvider? steam = null, LocalEpicProvider? epic = null)
     {
         _scan = scan;
         _rules = rules ?? new AppRules();
         _interval = interval ?? TimeSpan.FromSeconds(1);
         _diagnostics = diagnostics;
         _steam = steam;
+        _epic = epic;
 
         if (_interval < TimeSpan.FromMilliseconds(100) || _interval > TimeSpan.FromMinutes(1))
         {
@@ -168,6 +173,7 @@ public sealed class AppMonitor
     private void Publish(IReadOnlyList<ProcessImage> images, CancellationToken cancellationToken)
     {
         var steamCatalog = _steam?.GetCatalog(cancellationToken);
+        var epicCatalog = _epic?.GetCatalog(cancellationToken);
         var current = new Dictionary<ImageIdentity, RunningApp>(ImageIdentityComparer.Instance);
         foreach (var image in images)
         {
@@ -179,9 +185,10 @@ public sealed class AppMonitor
             }
 
             var steam = steamCatalog?.Find(image.Path);
-            var (displayName, category) = _rules.Classify(image, steam);
+            var epic = epicCatalog?.Find(image.Path);
+            var (displayName, category) = _rules.Classify(image, steam, epic);
             var id = _previous.TryGetValue(identity, out var previous) ? previous.Id : Guid.NewGuid();
-            current.Add(identity, new RunningApp(id, displayName, category) { Steam = steam });
+            current.Add(identity, new RunningApp(id, displayName, category) { Steam = steam, Epic = epic });
         }
 
         var changed = _current is null || current.Count != _previous.Count

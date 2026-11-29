@@ -27,6 +27,32 @@ internal sealed record ApiSettings(int Port, string Token)
         return new ApiSettings(port, token);
     }
 
+    internal static EncryptedDiagnostics? LoadDiagnostics(Func<string, string?> readEnvironment)
+    {
+        var enabled = readEnvironment("WAC_DIAGNOSTICS_ENABLED");
+        if (enabled == "0")
+        {
+            return null;
+        }
+        if (enabled is not (null or "1"))
+        {
+            throw new ArgumentException("WAC_DIAGNOSTICS_ENABLED must be 0 or 1.");
+        }
+
+        var directory = readEnvironment("WAC_DIAGNOSTICS_DIR");
+        var publicKey = readEnvironment("WAC_DIAGNOSTICS_PUBLIC_KEY_PEM");
+        if (enabled is null && directory is null && publicKey is null)
+        {
+            return null;
+        }
+        if (string.IsNullOrWhiteSpace(directory) || string.IsNullOrWhiteSpace(publicKey))
+        {
+            throw new ArgumentException("Diagnostics require a local directory and the recipient's public key.");
+        }
+
+        return new EncryptedDiagnostics(directory, publicKey);
+    }
+
     public override string ToString() => $"Local API port {Port}";
 }
 

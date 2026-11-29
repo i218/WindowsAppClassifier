@@ -116,7 +116,8 @@ public sealed class AppRules
         return new ImportedCatalog(rules);
     }
 
-    internal (string DisplayName, string Category) Classify(ProcessImage image, SteamAppInfo? steam = null)
+    internal (string DisplayName, string Category) Classify(
+        ProcessImage image, SteamAppInfo? steam = null, EpicAppInfo? epic = null)
     {
         if (steam is not null && string.Equals(steam.Type, "Game", StringComparison.OrdinalIgnoreCase))
         {
@@ -133,6 +134,11 @@ public sealed class AppRules
             {
                 return (rule.DisplayName ?? image.Executable, rule.Category);
             }
+        }
+
+        if (steam is null && epic is { IsGame: true })
+        {
+            return (epic.Name, AppCategories.Game);
         }
 
         var imported = _catalog?.Find(image);
