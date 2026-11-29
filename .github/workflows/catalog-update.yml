@@ -34,15 +34,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_PROMPT_DISABLED: '1'
-          PREVIEW_ONLY: ${{ inputs.preview }}
+          PREVIEW_ONLY: ${{ inputs.preview == true || vars.CATALOG_PR_ENABLED != 'true' }}
           TZ: UTC
         run: |
-          pending="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --state open \
-            --limit 100 --json headRefName,isCrossRepository,url \
-            --jq '.[] | select((.isCrossRepository | not) and (.headRefName | startswith("automation/catalog-update-"))) | .url')"
-          if [[ -n "$pending" ]]; then
-            printf 'An existing catalog update is waiting for review:\n%s\n' "$pending"
-            exit 0
+          if [[ "$PREVIEW_ONLY" != true ]]; then
+            pending="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --state open \
+              --limit 100 --json headRefName,isCrossRepository,url \
+              --jq '.[] | select((.isCrossRepository | not) and (.headRefName | startswith("automation/catalog-update-"))) | .url')"
+            if [[ -n "$pending" ]]; then
+              printf 'An existing catalog update is waiting for review:\n%s\n' "$pending"
+              exit 0
+            fi
           fi
 
           python3 -m venv "$RUNNER_TEMP/catalog-venv"
