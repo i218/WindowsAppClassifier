@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '23 4 * * *'
   workflow_dispatch:
+    inputs:
+      preview:
+        description: Check candidate changes without pushing a branch or opening a PR
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -29,6 +34,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_PROMPT_DISABLED: '1'
+          PREVIEW_ONLY: ${{ inputs.preview }}
           TZ: UTC
         run: |
           pending="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --state open \
@@ -53,6 +59,14 @@ jobs:
           fi
           jq -e '.status == "patch-created"' "$result" >/dev/null
           [[ -s "$candidate" ]]
+
+          if [[ "$PREVIEW_ONLY" == true ]]; then
+            git apply --check -- "$candidate"
+            git apply --stat -- "$candidate"
+            jq '.updatedSources, .rules' "$result"
+            echo 'Preview complete.'
+            exit 0
+          fi
 
           candidate_id="$(git hash-object "$candidate")"
           branch="automation/catalog-update-$candidate_id"
