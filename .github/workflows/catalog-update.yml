@@ -1,0 +1,105 @@
+name: Catalog update review
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: catalog-update-review
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Prepare catalog review
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+          TZ: UTC
+        run: |
+          pending="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --state open \
+            --limit 100 --json headRefName,isCrossRepository,url \
+            --jq '.[] | select((.isCrossRepository | not) and (.headRefName | startswith("automation/catalog-update-"))) | .url')"
+          if [[ -n "$pending" ]]; then
+            printf 'An existing catalog update is waiting for review:\n%s\n' "$pending"
+            exit 0
+          fi
+
+          python3 -m venv "$RUNNER_TEMP/catalog-venv"
+          python="$RUNNER_TEMP/catalog-venv/bin/python"
+          "$python" -m pip install --disable-pip-version-check --requirement tools/catalog/requirements.txt
+          "$python" -B -m unittest discover -s tools/catalog
+
+          candidate="$RUNNER_TEMP/catalog-update.patch"
+          result="$RUNNER_TEMP/catalog-result.json"
+          GITHUB_TOKEN="$GH_TOKEN" "$python" -B tools/catalog/update_catalog.py --patch "$candidate" > "$result"
+          if [[ "$(jq -er '.status' "$result")" == unchanged ]]; then
+            echo 'Scoop and WinGet revisions match the current catalog.'
+            exit 0
+          fi
+          jq -e '.status == "patch-created"' "$result" >/dev/null
+          [[ -s "$candidate" ]]
+
+          candidate_id="$(git hash-object "$candidate")"
+          branch="automation/catalog-update-$candidate_id"
+          previous="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+            --state all --limit 100 --json isCrossRepository,url \
+            --jq 'map(select(.isCrossRepository | not)) | .[0].url // empty')"
+          if [[ -n "$previous" ]]; then
+            printf 'This exact candidate has already been submitted: %s\n' "$previous"
+            exit 0
+          fi
+
+          git switch --create "$branch"
+          git apply --index -- "$candidate"
+          git diff --cached --check
+          mapfile -t changed_files < <(git diff --cached --name-only)
+          [[ "${#changed_files[@]}" -gt 0 ]]
+          for file in "${changed_files[@]}"; do
+            case "$file" in
+              catalog/rules.json|catalog/sources.json|catalog/THIRD-PARTY-NOTICES.txt) ;;
+              *) printf 'Unexpected catalog patch path: %s\n' "$file" >&2; exit 1 ;;
+            esac
+          done
+
+          remote_ref="refs/heads/$branch"
+          if git ls-remote --exit-code --heads origin "$remote_ref" >/dev/null; then
+            git fetch --no-tags --depth=1 origin "$remote_ref"
+            if [[ "$(git rev-parse 'FETCH_HEAD^{tree}')" != "$(git write-tree)" ]]; then
+              echo 'Existing review branch does not match the generated candidate.' >&2
+              exit 1
+            fi
+          else
+            status=$?
+            [[ "$status" -eq 2 ]] || exit "$status"
+            git -c user.name=WindowsAppClassifier -c user.email=project@local.invalid \
+              -c commit.gpgSign=false commit -m 'Refresh Scoop and WinGet catalog'
+            git push origin "HEAD:$remote_ref"
+          fi
+
+          body="$RUNNER_TEMP/catalog-review.md"
+          {
+            echo 'Generated from pinned revisions of the public Scoop and WinGet manifest repositories.'
+            echo
+            jq -r '.updatedSources | to_entries[] | "- " + .key + ": " + .value.before + " -> " + .value.after' "$result"
+            echo
+            jq -r '.rules | "Rules: \(.added) added, \(.removed) removed, \(.changed) changed."' "$result"
+            echo
+            echo 'The catalog and source revisions are ready for human review.'
+          } > "$body"
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+            --title 'Refresh Scoop and WinGet catalog' --body-file "$body"

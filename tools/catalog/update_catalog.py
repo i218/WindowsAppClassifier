@@ -4,6 +4,7 @@ import argparse
 from difflib import diff_bytes, unified_diff
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -31,10 +32,12 @@ def validate_revisions(revisions):
 
 
 def latest_revisions():
+    headers = {**GITHUB_HEADERS, "Accept": "application/vnd.github+json"}
+    if token := os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
     revisions = {}
     for name, repo in REPOSITORIES.items():
-        request = Request(f"https://api.github.com/repos/{repo}/commits/master",
-                          headers={**GITHUB_HEADERS, "Accept": "application/vnd.github+json"})
+        request = Request(f"https://api.github.com/repos/{repo}/commits/master", headers=headers)
         with urlopen(request, timeout=30) as response:
             revisions[name] = json.load(response)["sha"]
     return validate_revisions(revisions)
