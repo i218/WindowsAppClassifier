@@ -6,6 +6,8 @@ namespace WindowsAppClassifier;
 public static class AppCategories
 {
     public const string Game = "Game";
+    public const string GameEmulation = "Tool.GameEmulation";
+    public const string GamingUtility = "Tool.Gaming";
     public const string Drawing = "Tool.Drawing";
     public const string Coding = "Tool.Coding";
     public const string Capture = "Tool.Capture";
@@ -195,6 +197,30 @@ public sealed class AppRules
         new(AppCategories.Productivity, "Microsoft Word", "WINWORD.EXE"),
         new(AppCategories.Productivity, "Microsoft Excel", "EXCEL.EXE"),
         new(AppCategories.System, "Windows Explorer", "explorer.exe"),
-        new(AppCategories.System, "Task Manager", "Taskmgr.exe")
+        new(AppCategories.System, "Task Manager", "Taskmgr.exe"),
+
+        // Manually reviewed application identities. Keep installer and generic launcher names out.
+        new(AppCategories.Coding, "API Monitor", "apimonitor-x86.exe"),
+        new(AppCategories.Coding, "API Monitor", "apimonitor-x64.exe"),
+        new(AppCategories.Coding, "CFF Explorer", "CFF Explorer.exe"),
+        new(AppCategories.Coding, "x64dbg", "x32dbg.exe"),
+        new(AppCategories.Coding, "x64dbg", "x64dbg.exe"),
+        new(AppCategories.Coding, "x64dbg", "x96dbg.exe"),
+        new(AppCategories.GameEmulation, "DuckStation", "duckstation-qt-x64-ReleaseLTCG.exe"),
+        new(AppCategories.GameEmulation, "mGBA", "mGBA.exe"),
+        new(AppCategories.GameEmulation, "PCSX2", "pcsx2-qt.exe"),
+        new(AppCategories.GameEmulation, "RetroArch", "retroarch.exe"),
+        new(AppCategories.GamingUtility, "AntiMicroX", "antimicrox.exe"),
+        new(AppCategories.GamingUtility, "DS4Windows", "DS4Windows.exe"),
+        new(AppCategories.GamingUtility, "DSAdvance", "DSAdvance.exe"),
+        new(AppCategories.GamingUtility, "JoyShockMapper", "JoyShockMapper.exe"),
+        new(AppCategories.GamingUtility, "Magpie", "Magpie.exe"),
+        new(AppCategories.GamingUtility, "Sunshine", "sunshine.exe"),
+        new(AppCategories.Media, "VirtualDub2", "VirtualDub2.exe"),
+        new("Tool.Security", "KeePassXC", "KeePassXC.exe"),
+        new("Tool.Utilities", "balenaEtcher", "balenaEtcher.exe"),
+        new("Tool.Utilities", "WinDirStat", "WinDirStat.exe"),
+        new(AppCategories.System, "HWiNFO", "HWiNFO64.exe"),
+        new(AppCategories.System, "Process Monitor", "Procmon.exe")
     ];
 }

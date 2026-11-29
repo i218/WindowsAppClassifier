@@ -17,6 +17,46 @@ public sealed class ClassificationTests
         Assert.Equal(category, rules.Classify(new ProcessImage(name, null, default)).Category);
     }
 
+    [Theory]
+    [InlineData("apimonitor-x86.exe", "API Monitor", AppCategories.Coding)]
+    [InlineData("apimonitor-x64.exe", "API Monitor", AppCategories.Coding)]
+    [InlineData("CFF Explorer.exe", "CFF Explorer", AppCategories.Coding)]
+    [InlineData("x32dbg.exe", "x64dbg", AppCategories.Coding)]
+    [InlineData("x64dbg.exe", "x64dbg", AppCategories.Coding)]
+    [InlineData("x96dbg.exe", "x64dbg", AppCategories.Coding)]
+    [InlineData("duckstation-qt-x64-ReleaseLTCG.exe", "DuckStation", AppCategories.GameEmulation)]
+    [InlineData("mGBA.exe", "mGBA", AppCategories.GameEmulation)]
+    [InlineData("pcsx2-qt.exe", "PCSX2", AppCategories.GameEmulation)]
+    [InlineData("retroarch.exe", "RetroArch", AppCategories.GameEmulation)]
+    [InlineData("antimicrox.exe", "AntiMicroX", AppCategories.GamingUtility)]
+    [InlineData("DS4Windows.exe", "DS4Windows", AppCategories.GamingUtility)]
+    [InlineData("DSAdvance.exe", "DSAdvance", AppCategories.GamingUtility)]
+    [InlineData("JoyShockMapper.exe", "JoyShockMapper", AppCategories.GamingUtility)]
+    [InlineData("Magpie.exe", "Magpie", AppCategories.GamingUtility)]
+    [InlineData("sunshine.exe", "Sunshine", AppCategories.GamingUtility)]
+    [InlineData("VirtualDub2.exe", "VirtualDub2", AppCategories.Media)]
+    [InlineData("KeePassXC.exe", "KeePassXC", "Tool.Security")]
+    [InlineData("balenaEtcher.exe", "balenaEtcher", "Tool.Utilities")]
+    [InlineData("WinDirStat.exe", "WinDirStat", "Tool.Utilities")]
+    [InlineData("HWiNFO64.exe", "HWiNFO", AppCategories.System)]
+    [InlineData("Procmon.exe", "Process Monitor", AppCategories.System)]
+    public void ReviewedApplicationsMatchSpecificExecutableNames(string executable, string name, string category)
+    {
+        var rules = new AppRules();
+        var image = new ProcessImage(executable.ToUpperInvariant(), null, default);
+        Assert.Equal((name, category), rules.Classify(image));
+    }
+
+    [Theory]
+    [InlineData("setup.exe")]
+    [InlineData("launcher.exe")]
+    [InlineData("SteamSetup.exe")]
+    public void GenericRunnersAndInstallersDoNotMatchBuiltInRules(string executable)
+    {
+        var rules = new AppRules(includeImportedCatalog: false);
+        Assert.Equal(AppCategories.Unknown, rules.Classify(new(executable, null, default)).Category);
+    }
+
     [Fact]
     public void JsonRulesMatchAllFieldsAndOverrideBuiltIns()
     {
