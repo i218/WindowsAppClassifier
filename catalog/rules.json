@@ -1699,12 +1699,6 @@
   },
   {
     "category": "Tool.Utilities",
-    "displayName": "Coxswain",
-    "productName": "Coxswain",
-    "companyName": "mwo"
-  },
-  {
-    "category": "Tool.Utilities",
     "displayName": "Coxswain (terminal)",
     "productName": "Coxswain (terminal)",
     "companyName": "Michael W. Olesen"
@@ -11948,7 +11942,7 @@
   {
     "category": "Tool.Capture",
     "displayName": "PingYi",
-    "productName": "截屏释义 完全版 version 0.10.2",
+    "productName": "截屏释义 完全版 version 0.10.3",
     "companyName": "PingYi contributors"
   },
   {
@@ -13587,16 +13581,6 @@
     "category": "Tool.Networking",
     "displayName": "PIA-client",
     "executable": "pia-client.exe"
-  },
-  {
-    "category": "Tool.Networking",
-    "displayName": "Private Internet Access",
-    "executable": "pia-windows-arm64-3.8-08539.exe"
-  },
-  {
-    "category": "Tool.Networking",
-    "displayName": "Private Internet Access",
-    "executable": "pia-windows-x64-3.8-08539.exe"
   },
   {
     "category": "Tool.Capture",
