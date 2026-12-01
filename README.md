@@ -1,9 +1,16 @@
 # WindowsAppClassifier
 
-C#/.NET SDK for detecting and classifying applications running concurrently in a Windows session. It provides live snapshots and change events through a direct library integration or an optional localhost HTTP API.
+WindowsAppClassifier is an open-source C# SDK for Windows application detection and classification. It identifies and categorizes applications running concurrently in the current Windows session, including games, drawing tools, and coding tools.
 
-The SDK collects no telemetry, usage metrics, or activity history. Optional local diagnostics are encrypted and off by default.
+## What it provides
 
-[Documentation Wiki](https://github.com/i218/WindowsAppClassifier/wiki) · [Releases](https://github.com/i218/WindowsAppClassifier/releases) · [Contributing](CONTRIBUTING.md)
+- **Running process monitoring.** Get a snapshot of running applications or subscribe to start, stop, and classification changes in real time.
+- **Application identification and categorization.** Match executable names (EXE), file metadata, and local platform evidence using bundled and customizable rules. Unmatched applications are reported as `Unknown`.
+- **Game detection.** Identify known running games with the same rules and local evidence used for desktop apps.
+- **C# library and localhost HTTP API.** Reference the .NET 10 SDK directly or connect a local service through the optional authenticated API.
 
-[BSD 3-Clause](LICENSE) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.txt)
+The monitor collects no telemetry, usage metrics, or activity history. Optional encrypted diagnostics stay local and are off by default. The Offline edition bundles the executable catalog. The Online edition can fetch that catalog from GitHub on explicit request.
+
+[Getting Started](https://github.com/i218/WindowsAppClassifier/wiki/Getting-Started) · [C# SDK](https://github.com/i218/WindowsAppClassifier/wiki/CSharp-SDK) · [Local HTTP API](https://github.com/i218/WindowsAppClassifier/wiki/Local-HTTP-API) · [SDK and API downloads](https://github.com/i218/WindowsAppClassifier/releases)
+
+[Documentation Wiki](https://github.com/i218/WindowsAppClassifier/wiki) · [Contributing](CONTRIBUTING.md) · [BSD 3-Clause](LICENSE) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.txt)
