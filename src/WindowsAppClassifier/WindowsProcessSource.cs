@@ -10,9 +10,10 @@ internal readonly record struct ImageMetadata(string? ProductName, string? Compa
 internal sealed record ProcessImage(string Executable, string? Path, ImageMetadata Metadata)
 {
     internal string? PackageFamilyName { get; init; }
+    internal bool IsMinecraftJava { get; init; }
 }
 
-internal sealed class WindowsProcessSource
+internal sealed class WindowsProcessSource(bool includeMinecraftJava = false)
 {
     private const uint ProcessQueryLimitedInformation = 0x1000;
     private readonly int _sessionId = GetSessionId();
@@ -49,10 +50,18 @@ internal sealed class WindowsProcessSource
                         continue;
                     }
 
+                    var executable = Path.GetFileName(path);
+                    if (includeMinecraftJava && MinecraftJavaClient.IsJavaExecutable(executable)
+                        && MinecraftJavaClient.IsClient(handle))
+                    {
+                        images.Add(new ProcessImage(executable, null, default) { IsMinecraftJava = true });
+                        continue;
+                    }
+
                     var family = ReadPackageFamilyName(handle, pathBuffer);
                     if (!byPath.TryGetValue(path, out var image))
                     {
-                        byPath.Add(path, new ProcessImage(Path.GetFileName(path), path, ReadMetadata(path))
+                        byPath.Add(path, new ProcessImage(executable, path, ReadMetadata(path))
                         {
                             PackageFamilyName = family
                         });

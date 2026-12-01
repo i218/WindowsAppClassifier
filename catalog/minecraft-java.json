@@ -1,0 +1,34 @@
+{
+  "displayName": "Minecraft: Java Edition",
+  "signatures": [
+    { "sources": ["mojang"], "mainClasses": ["net.minecraft.client.main.Main", "net.minecraft.client.Minecraft"] },
+    { "sources": ["fabric"], "mainClasses": ["net.fabricmc.loader.impl.launch.knot.KnotClient", "net.fabricmc.loader.launch.knot.KnotClient"] },
+    { "sources": ["quilt"], "mainClasses": ["org.quiltmc.loader.impl.launch.knot.KnotClient", "org.quiltmc.loader.launch.knot.KnotClient"] },
+    { "sources": ["prism"], "mainClasses": ["org.prismlauncher.EntryPoint"] },
+    { "sources": ["multimc"], "mainClasses": ["org.multimc.EntryPoint"] },
+    { "sources": ["neoforge"], "mainClasses": ["net.neoforged.fml.startup.Client"] },
+    {
+      "sources": ["forge", "neoforge"],
+      "mainClasses": ["cpw.mods.bootstraplauncher.BootstrapLauncher", "cpw.mods.modlauncher.Launcher", "net.minecraftforge.bootstrap.ForgeBootstrap"],
+      "clientOption": "--launchTarget",
+      "clientValues": ["forgeclient", "forge_client", "neoforgeclient"]
+    },
+    {
+      "sources": ["mojang", "forge", "fabric"],
+      "mainClasses": ["net.minecraft.launchwrapper.Launch"],
+      "clientOption": "--tweakClass",
+      "allowMultiple": true,
+      "clientValues": [
+        "net.minecraftforge.fml.common.launcher.FMLTweaker",
+        "cpw.mods.fml.common.launcher.FMLTweaker",
+        "net.minecraft.launchwrapper.VanillaTweaker",
+        "net.fabricmc.loader.impl.game.minecraft.launchwrapper.FabricClientTweaker"
+      ],
+      "rejectedValues": [
+        "net.minecraftforge.fml.common.launcher.FMLServerTweaker",
+        "cpw.mods.fml.common.launcher.FMLServerTweaker",
+        "net.fabricmc.loader.impl.game.minecraft.launchwrapper.FabricServerTweaker"
+      ]
+    }
+  ]
+}

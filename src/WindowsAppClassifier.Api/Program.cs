@@ -34,7 +34,8 @@ try
 
     var diagnostics = ApiSettings.LoadDiagnostics(Environment.GetEnvironmentVariable);
     var includeNvidiaProfiles = Environment.GetEnvironmentVariable("WAC_NVIDIA_PROFILES_ENABLED") == "1";
-    var monitor = new AppMonitor(includeNvidiaProfiles, rules, diagnostics: diagnostics);
+    var includeMinecraftJava = Environment.GetEnvironmentVariable("WAC_MINECRAFT_JAVA_ENABLED") == "1";
+    var monitor = new AppMonitor(includeNvidiaProfiles, includeMinecraftJava, rules, diagnostics: diagnostics);
     await using var app = LocalApi.Create(settings, monitor);
     using var shutdown = CancellationTokenSource.CreateLinkedTokenSource(app.Lifetime.ApplicationStopping);
 

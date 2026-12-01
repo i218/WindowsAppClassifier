@@ -180,6 +180,11 @@ public sealed partial class AppRules
     internal (string DisplayName, string Category) Classify(
         ProcessImage image, SteamAppInfo? steam = null, EpicAppInfo? epic = null, NvidiaProfileInfo? nvidia = null)
     {
+        if (image.IsMinecraftJava)
+        {
+            return (MinecraftJavaClient.DisplayName, AppCategories.Game);
+        }
+
         if (steam is not null && string.Equals(steam.Type, "Game", StringComparison.OrdinalIgnoreCase))
         {
             return (steam.Name, AppCategories.Game);

@@ -85,7 +85,19 @@ public sealed class AppMonitor
     /// <param name="diagnostics">The optional encrypted diagnostics writer. Null disables recording.</param>
     public AppMonitor(bool includeNvidiaProfiles, AppRules? rules = null, TimeSpan? interval = null,
         EncryptedDiagnostics? diagnostics = null)
-        : this(new WindowsProcessSource().Scan, rules, interval, diagnostics, new LocalSteamProvider(),
+        : this(includeNvidiaProfiles, includeMinecraftJava: false, rules, interval, diagnostics)
+    {
+    }
+
+    /// <summary>Creates a monitor with optional local platform and Minecraft Java evidence.</summary>
+    /// <param name="includeNvidiaProfiles">Whether to query predefined NVIDIA driver profiles.</param>
+    /// <param name="includeMinecraftJava">Whether to inspect Java launch targets locally for Minecraft client evidence.</param>
+    /// <param name="rules">The classification rules. Null uses the default rules and bundled catalog.</param>
+    /// <param name="interval">The delay between scans, from 100 milliseconds to one minute.</param>
+    /// <param name="diagnostics">The optional encrypted diagnostics writer. Null disables recording.</param>
+    public AppMonitor(bool includeNvidiaProfiles, bool includeMinecraftJava, AppRules? rules = null,
+        TimeSpan? interval = null, EncryptedDiagnostics? diagnostics = null)
+        : this(new WindowsProcessSource(includeMinecraftJava).Scan, rules, interval, diagnostics, new LocalSteamProvider(),
             new LocalEpicProvider(), includeNvidiaProfiles ? new LocalNvidiaProvider() : null)
     {
         if (!OperatingSystem.IsWindows())
@@ -284,16 +296,18 @@ public sealed class AppMonitor
         foreach (var image in images)
         {
             cancellationToken.ThrowIfCancellationRequested();
-            var identity = new ImageIdentity(image.Path ?? image.Executable, image.Path is not null);
+            var identity = image.IsMinecraftJava
+                ? new ImageIdentity(MinecraftJavaClient.DisplayName, IsPath: false, IsMinecraftJava: true)
+                : new ImageIdentity(image.Path ?? image.Executable, image.Path is not null);
             if (current.ContainsKey(identity))
             {
                 continue;
             }
 
-            var steam = steamCatalog?.Find(image.Path);
-            var epic = epicCatalog?.Find(image.Path);
+            var steam = image.IsMinecraftJava ? null : steamCatalog?.Find(image.Path);
+            var epic = image.IsMinecraftJava ? null : epicCatalog?.Find(image.Path);
             NvidiaProfileInfo? nvidia = null;
-            if (image.Path is { } path)
+            if (!image.IsMinecraftJava && image.Path is { } path)
             {
                 nvidiaProfiles?.TryGetValue(path, out nvidia);
             }
@@ -368,16 +382,18 @@ public sealed class AppMonitor
         }
     }
 
-    private readonly record struct ImageIdentity(string Value, bool IsPath);
+    private readonly record struct ImageIdentity(string Value, bool IsPath, bool IsMinecraftJava = false);
 
     private sealed class ImageIdentityComparer : IEqualityComparer<ImageIdentity>
     {
         internal static readonly ImageIdentityComparer Instance = new();
 
         public bool Equals(ImageIdentity a, ImageIdentity b) =>
-            a.IsPath == b.IsPath && StringComparer.OrdinalIgnoreCase.Equals(a.Value, b.Value);
+            a.IsPath == b.IsPath && a.IsMinecraftJava == b.IsMinecraftJava
+                && StringComparer.OrdinalIgnoreCase.Equals(a.Value, b.Value);
 
         public int GetHashCode(ImageIdentity value) =>
-            HashCode.Combine(value.IsPath, StringComparer.OrdinalIgnoreCase.GetHashCode(value.Value));
+            HashCode.Combine(value.IsPath, value.IsMinecraftJava,
+                StringComparer.OrdinalIgnoreCase.GetHashCode(value.Value));
     }
 }

@@ -14,6 +14,7 @@
     <None Include="../../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../../catalog/THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
     <EmbeddedResource Include="../../catalog/rules.json" LogicalName="WindowsAppClassifier.Catalog.rules.json" />
+    <EmbeddedResource Include="../../catalog/minecraft-java.json" LogicalName="WindowsAppClassifier.Catalog.minecraft-java.json" />
     <EmbeddedResource Include="../../catalog/manual-rules.json" LogicalName="WindowsAppClassifier.Catalog.manual-rules.json"
                       Condition="'$(WacCatalogMode)' == 'Offline'" />
     <Compile Remove="AppRules.GitHub.cs" Condition="'$(WacCatalogMode)' != 'Online'" />
