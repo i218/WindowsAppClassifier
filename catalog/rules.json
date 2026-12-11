@@ -210,6 +210,12 @@
     "companyName": "AdGuard"
   },
   {
+    "category": "Tool.Security",
+    "displayName": "AdGuard VPN Beta",
+    "productName": "AdGuardVPN",
+    "companyName": "Adguard Software Limited"
+  },
+  {
     "category": "Communication",
     "displayName": "AdiIRC",
     "productName": "AdiIRC",
@@ -436,12 +442,6 @@
     "displayName": "Android Studio Canary",
     "productName": "Android Studio Canary",
     "companyName": "Google LLC"
-  },
-  {
-    "category": "Tool.Launcher",
-    "displayName": "Ankama Launcher",
-    "productName": "Ankama Launcher",
-    "companyName": "Ankama"
   },
   {
     "category": "Tool.Utilities",
@@ -894,6 +894,12 @@
     "companyName": "AnakinSkywalker0"
   },
   {
+    "category": "Browser",
+    "displayName": "Blanc",
+    "productName": "Blanc",
+    "companyName": "Bananify Creative"
+  },
+  {
     "category": "Communication",
     "displayName": "Blink",
     "productName": "Blink",
@@ -994,6 +1000,12 @@
     "displayName": "Browser Bookmarks for PowerToys Command Palette",
     "productName": "Browser Bookmarks for PowerToys Command Palette",
     "companyName": "GOODJINC"
+  },
+  {
+    "category": "Browser",
+    "displayName": "Browser Gamma Fix",
+    "productName": "Browser Gamma Fix",
+    "companyName": "Jaroslav Safar"
   },
   {
     "category": "Browser",
@@ -3913,8 +3925,8 @@
   },
   {
     "category": "Tool.Coding",
-    "displayName": "Grok Build",
-    "productName": "Grok Build",
+    "displayName": "Grok Build CLI",
+    "productName": "Grok Build CLI",
     "companyName": "xAI Corp."
   },
   {
@@ -4010,7 +4022,7 @@
   {
     "category": "Tool.Networking",
     "displayName": "Happ - Proxy Utility",
-    "productName": "Happ - Proxy Utility 4.8.3(525)",
+    "productName": "Happ - Proxy Utility 4.8.11(525)",
     "companyName": "Happ"
   },
   {
@@ -6367,6 +6379,18 @@
   },
   {
     "category": "Browser",
+    "displayName": "Mozilla Firefox ESR (skr)",
+    "productName": "Mozilla Firefox 153.8.0esr x64 skr",
+    "companyName": "Mozilla"
+  },
+  {
+    "category": "Browser",
+    "displayName": "Mozilla Firefox ESR (skr)",
+    "productName": "Mozilla Firefox 153.8.0esr x86 skr",
+    "companyName": "Mozilla"
+  },
+  {
+    "category": "Browser",
     "displayName": "Mozilla Firefox ESR (ach)",
     "productName": "Mozilla Firefox ESR (ach)",
     "companyName": "Mozilla"
@@ -7483,6 +7507,12 @@
   },
   {
     "category": "Tool.Utilities",
+    "displayName": "NTIV",
+    "productName": "NTIV",
+    "companyName": "Fresh600"
+  },
+  {
+    "category": "Tool.Utilities",
     "displayName": "NTop",
     "productName": "NTop",
     "companyName": "gsass1"
@@ -8425,6 +8455,12 @@
   },
   {
     "category": "Tool.Coding",
+    "displayName": "PwrAgent",
+    "productName": "PwrAgent",
+    "companyName": "PwrDrvr LLC"
+  },
+  {
+    "category": "Tool.Coding",
     "displayName": "Pyrefly",
     "productName": "Pyrefly",
     "companyName": "Meta"
@@ -8468,7 +8504,7 @@
   {
     "category": "Browser",
     "displayName": "QBrowse",
-    "productName": "QBrowse 1.6.1",
+    "productName": "QBrowse 1.6.2",
     "companyName": "QuBI"
   },
   {
@@ -8956,12 +8992,6 @@
     "displayName": "RubyMine (EAP)",
     "productName": "RubyMine (EAP)",
     "companyName": "JetBrains s.r.o."
-  },
-  {
-    "category": "Media",
-    "displayName": "RuForge",
-    "productName": "RuForge",
-    "companyName": "attic"
   },
   {
     "category": "Media",
@@ -10138,6 +10168,12 @@
     "displayName": "Tenebra",
     "productName": "Tenebra",
     "companyName": "Divaaaan"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "termwall",
+    "productName": "termwall",
+    "companyName": "PantoYT"
   },
   {
     "category": "Game",
@@ -12115,7 +12151,7 @@
   {
     "category": "Tool.Networking",
     "displayName": "AmneziaVPN",
-    "executable": "AmneziaVPN_5.1.0.6_windows_x64.exe"
+    "executable": "AmneziaVPN_5.1.1.10_windows_x64.exe"
   },
   {
     "category": "Tool.Coding",
@@ -12688,6 +12724,11 @@
     "executable": "fusion.exe"
   },
   {
+    "category": "Browser",
+    "displayName": "Browser Gamma Fix",
+    "executable": "Gamma22Tray.exe"
+  },
+  {
     "category": "Tool.Utilities",
     "displayName": "gdu",
     "executable": "gdu.exe"
@@ -12754,13 +12795,13 @@
   },
   {
     "category": "Tool.Coding",
-    "displayName": "Grok Build",
-    "executable": "grok-1.0.92-windows-aarch64.exe"
+    "displayName": "Grok Build CLI",
+    "executable": "grok-1.0.97-windows-aarch64.exe"
   },
   {
     "category": "Tool.Coding",
-    "displayName": "Grok Build",
-    "executable": "grok-1.0.92-windows-x86_64.exe"
+    "displayName": "Grok Build CLI",
+    "executable": "grok-1.0.97-windows-x86_64.exe"
   },
   {
     "category": "Tool.Capture",
@@ -13396,6 +13437,11 @@
     "category": "Productivity",
     "displayName": "Notesnook",
     "executable": "notesnook_win_x64_portable.exe"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "NTIV",
+    "executable": "ntiv.exe"
   },
   {
     "category": "Tool.Utilities",
