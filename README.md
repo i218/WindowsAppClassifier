@@ -1,6 +1,7 @@
 # WindowsAppClassifier
 
 WindowsAppClassifier is an open-source SDK for Windows application classification and game detection in C# and .NET. It identifies desktop apps running concurrently in the current Windows session and assigns categories such as games, drawing tools, and coding tools.
+![Windows application snapshot showing Google Chrome as Browser, Discord as Communication, ShareX as Tool.Capture, and PowerToys as Tool.Utilities.](docs/windows-app-snapshot.png)
 
 ## What it provides
 
