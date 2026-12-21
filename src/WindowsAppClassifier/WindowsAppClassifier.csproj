@@ -1,16 +1,22 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <Description>C#/.NET SDK for real-time Windows running application detection and classification with live snapshots and change events.</Description>
+    <VersionPrefix>1.2.1</VersionPrefix>
     <PackageTags>windows;running-process;application-classification;app-detection;categorization;game-detection</PackageTags>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageId Condition="'$(WacCatalogMode)' == 'Offline'">WindowsAppClassifier</PackageId>
     <PackageId Condition="'$(WacCatalogMode)' == 'Online'">WindowsAppClassifier.Online</PackageId>
+    <Title Condition="'$(WacCatalogMode)' == 'Offline'">WindowsAppClassifier Offline</Title>
+    <Title Condition="'$(WacCatalogMode)' == 'Online'">WindowsAppClassifier Online</Title>
+    <Description Condition="'$(WacCatalogMode)' == 'Offline'">Offline C#/.NET SDK for Windows running process classification, application and game detection, live snapshots, and change events. Includes the reviewed executable catalog.</Description>
+    <Description Condition="'$(WacCatalogMode)' == 'Online'">C#/.NET SDK for Windows running process classification, application and game detection, live snapshots, and change events. Supports explicit loading of the reviewed executable catalog from GitHub.</Description>
+    <PackageProjectUrl>https://github.com/i218/WindowsAppClassifier</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/i218/WindowsAppClassifier</RepositoryUrl>
     <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
-    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReadmeFile>$(WacCatalogMode).md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../docs/nuget/$(PackageReadmeFile)" Pack="true" PackagePath="/" />
     <None Include="../../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../../catalog/THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
     <EmbeddedResource Include="../../catalog/rules.json" LogicalName="WindowsAppClassifier.Catalog.rules.json" />
