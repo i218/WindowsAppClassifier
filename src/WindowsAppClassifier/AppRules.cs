@@ -22,6 +22,8 @@ public static class AppCategories
     public const string Coding = "Tool.Coding";
     /// <summary>A capture or recording tool.</summary>
     public const string Capture = "Tool.Capture";
+    /// <summary>A remote desktop, remote assistance, or remote access application.</summary>
+    public const string RemoteAccess = "Tool.RemoteAccess";
     /// <summary>A desktop customization tool.</summary>
     public const string Customization = "Tool.Customization";
     /// <summary>A web browser.</summary>
@@ -269,6 +271,12 @@ public sealed partial class AppRules
         new(AppCategories.Communication, "Discord", ProductName: "Discord",
             CompanyName: "Discord Inc.", OriginalFilename: "Discord.exe"),
         new(AppCategories.Communication, "Discord", "Discord.exe"),
+        new(AppCategories.RemoteAccess, "Parsec", "parsecd.exe"),
+        new(AppCategories.RemoteAccess, "TeamViewer", "TeamViewer.exe"),
+        new(AppCategories.RemoteAccess, "TeamViewer QuickSupport", "TeamViewerQS.exe"),
+        new(AppCategories.RemoteAccess, "TeamViewer Service", "TeamViewer_Service.exe"),
+        new(AppCategories.RemoteAccess, "AnyDesk", "AnyDesk.exe"),
+        new(AppCategories.RemoteAccess, "Remote Desktop Connection", "mstsc.exe", CompanyName: "Microsoft Corporation"),
         new(AppCategories.Communication, "Microsoft Teams", "ms-teams.exe"),
         new(AppCategories.Media, "VLC", "vlc.exe"),
         new(AppCategories.Media, "Spotify", "Spotify.exe"),

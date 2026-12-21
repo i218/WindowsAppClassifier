@@ -11,6 +11,10 @@ public sealed class ClassificationTests
     [InlineData("chrome.exe", AppCategories.Browser)]
     [InlineData("steam.exe", AppCategories.Unknown)]
     [InlineData("javaw.exe", AppCategories.Unknown)]
+    [InlineData("pservice.exe", AppCategories.Unknown)]
+    [InlineData("helper.exe", AppCategories.Unknown)]
+    [InlineData("TeamViewer_Desktop.exe", AppCategories.Unknown)]
+    [InlineData("mstsc.exe", AppCategories.Unknown)]
     public void BuiltInCatalogUsesExactExecutableNames(string name, string category)
     {
         var rules = new AppRules(includeImportedCatalog: false);
@@ -68,6 +72,20 @@ public sealed class ClassificationTests
     {
         var rules = new AppRules(includeImportedCatalog: false);
         Assert.Equal(AppCategories.Unknown, rules.Classify(new(executable, null, default)).Category);
+    }
+
+    [Theory]
+    [InlineData("parsecd.exe", null, "Parsec")]
+    [InlineData("TeamViewer.exe", null, "TeamViewer")]
+    [InlineData("TeamViewerQS.exe", null, "TeamViewer QuickSupport")]
+    [InlineData("TeamViewer_Service.exe", null, "TeamViewer Service")]
+    [InlineData("AnyDesk.exe", null, "AnyDesk")]
+    [InlineData("mstsc.exe", "Microsoft Corporation", "Remote Desktop Connection")]
+    public void RemoteAccessRulesWorkWithOrWithoutAnImportedCatalog(string executable, string? company, string name)
+    {
+        var image = new ProcessImage(executable.ToUpperInvariant(), null, new(null, company, null));
+        Assert.Equal((name, AppCategories.RemoteAccess), new AppRules().Classify(image));
+        Assert.Equal((name, AppCategories.RemoteAccess), new AppRules(includeImportedCatalog: false).Classify(image));
     }
 
     [Fact]

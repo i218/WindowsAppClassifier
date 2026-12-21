@@ -7,7 +7,7 @@ WindowsAppClassifier is an open-source SDK for Windows application classificatio
 ## What it provides
 
 - **Running process monitoring.** Get a snapshot of running applications or subscribe to start, stop, and classification changes in real time.
-- **Application identification and categorization.** Match executable names (EXE), file metadata, and local platform evidence using bundled and customizable rules. Unmatched applications are reported as `Unknown`.
+- **Application identification and categorization.** Match executable names (EXE), file metadata, and local platform evidence using bundled and customizable rules. Built-in categories include remote access tools such as Parsec, TeamViewer, and AnyDesk. Unmatched applications are reported as `Unknown`.
 - **Game detection.** Identify known running games with the same rules and local evidence used for desktop apps.
 - **C# library and localhost HTTP API.** Reference the .NET 10 SDK directly or connect a local service through the optional authenticated API.
 
