@@ -53,6 +53,34 @@ internal sealed record ApiSettings(int Port, string Token)
         return new EncryptedDiagnostics(directory, publicKey);
     }
 
+    internal const string DefaultObsEndpoint = "ws://127.0.0.1:4455";
+
+    /// <summary>
+    /// The opt-in OBS reader: <c>WAC_OBS_ENABLED=1</c>, optional <c>WAC_OBS_ENDPOINT</c> (a literal loopback
+    /// ws URI, <see cref="DefaultObsEndpoint"/> by default), <c>WAC_OBS_PASSWORD</c> and <c>WAC_OBS_SOURCE</c>.
+    /// Returns null when OBS is not enabled. Creating the reader does not contact OBS.
+    /// </summary>
+    internal static ObsStatusReader? LoadObs(Func<string, string?> readEnvironment)
+    {
+        var enabled = readEnvironment("WAC_OBS_ENABLED");
+        if (enabled is null or "0")
+        {
+            return null;
+        }
+        if (enabled != "1")
+        {
+            throw new ArgumentException("WAC_OBS_ENABLED must be 0 or 1.");
+        }
+
+        var endpoint = readEnvironment("WAC_OBS_ENDPOINT");
+        if (!Uri.TryCreate(string.IsNullOrEmpty(endpoint) ? DefaultObsEndpoint : endpoint, UriKind.Absolute, out var uri))
+        {
+            throw new ArgumentException("WAC_OBS_ENDPOINT must be a ws URI with a literal loopback address.");
+        }
+        var password = readEnvironment("WAC_OBS_PASSWORD");
+        return new ObsStatusReader(uri, string.IsNullOrEmpty(password) ? null : password, readEnvironment("WAC_OBS_SOURCE"));
+    }
+
     public override string ToString() => $"Local API port {Port}";
 }
 
@@ -60,10 +88,11 @@ internal static class LocalApi
 {
     private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
     {
-        Converters = { new JsonStringEnumConverter<AppChangeKind>() }
+        Converters = { new JsonStringEnumConverter<AppChangeKind>(), new JsonStringEnumConverter<ActivityState>() }
     };
 
-    internal static WebApplication Create(ApiSettings settings, AppMonitor monitor)
+    /// <param name="obs">OBS status for <c>GET /v1/activity/obs</c>; null leaves the route unmapped (404).</param>
+    internal static WebApplication Create(ApiSettings settings, AppMonitor monitor, ObsActivityCache? obs = null)
     {
         var expectedToken = Encoding.ASCII.GetBytes(settings.Token);
         var builder = WebApplication.CreateEmptyBuilder(new WebApplicationOptions
@@ -145,6 +174,14 @@ internal static class LocalApi
                 context.Abort();
             }
         });
+
+        if (obs is not null)
+        {
+            // A CancellationToken parameter (bound to RequestAborted) keeps this off the RequestDelegate
+            // overload, which would drop the returned IResult.
+            app.MapGet("/v1/activity/obs", async (CancellationToken cancellationToken) =>
+                Results.Json(await obs.ReadAsync(cancellationToken), JsonOptions));
+        }
         return app;
     }
 
