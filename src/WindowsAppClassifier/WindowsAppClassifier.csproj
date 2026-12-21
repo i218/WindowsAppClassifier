@@ -12,6 +12,7 @@
     <Description Condition="'$(WacCatalogMode)' == 'Online'">C#/.NET SDK for Windows running process classification, application and game detection, live snapshots, and change events. Supports explicit loading of the reviewed executable catalog from GitHub.</Description>
     <PackageProjectUrl>https://github.com/i218/WindowsAppClassifier</PackageProjectUrl>
     <RepositoryUrl>https://github.com/i218/WindowsAppClassifier</RepositoryUrl>
+    <Copyright>Copyright (c) 2026, WindowsAppClassifier contributors — https://github.com/i218/WindowsAppClassifier</Copyright>
     <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
     <PackageReadmeFile>$(WacCatalogMode).md</PackageReadmeFile>
   </PropertyGroup>
