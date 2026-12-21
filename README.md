@@ -13,6 +13,8 @@ WindowsAppClassifier is an open-source SDK for Windows application classificatio
 
 The monitor collects no telemetry, usage metrics, or activity history. Optional encrypted diagnostics stay local and are off by default. The Offline edition bundles the executable catalog. The Online edition can fetch that catalog from GitHub on explicit request.
 
-[Getting Started](https://github.com/i218/WindowsAppClassifier/wiki/Getting-Started) · [C# SDK](https://github.com/i218/WindowsAppClassifier/wiki/CSharp-SDK) · [Local HTTP API](https://github.com/i218/WindowsAppClassifier/wiki/Local-HTTP-API) · [SDK and API downloads](https://github.com/i218/WindowsAppClassifier/releases)
+[Offline SDK on NuGet](https://www.nuget.org/packages/WindowsAppClassifier) · [Online SDK on NuGet](https://www.nuget.org/packages/WindowsAppClassifier.Online) · [HTTP API ZIPs on GitHub](https://github.com/i218/WindowsAppClassifier/releases)
+
+[Getting Started](https://github.com/i218/WindowsAppClassifier/wiki/Getting-Started) · [C# SDK](https://github.com/i218/WindowsAppClassifier/wiki/CSharp-SDK) · [Local HTTP API](https://github.com/i218/WindowsAppClassifier/wiki/Local-HTTP-API)
 
 [Documentation Wiki](https://github.com/i218/WindowsAppClassifier/wiki) · [Contributing](CONTRIBUTING.md) · [BSD 3-Clause](LICENSE) · [Third-party notices](catalog/THIRD-PARTY-NOTICES.txt)
