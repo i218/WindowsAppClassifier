@@ -13507,11 +13507,6 @@
   },
   {
     "category": "Tool.Coding",
-    "displayName": "Tabby",
-    "executable": "llama-server.exe"
-  },
-  {
-    "category": "Tool.Coding",
     "displayName": "lore",
     "executable": "lore.exe"
   },

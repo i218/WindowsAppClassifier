@@ -5,8 +5,9 @@ from pathlib import Path
 import tarfile
 import tempfile
 import unittest
+from unittest.mock import patch
 
-from import_catalog import Candidate, merge, portable_executables, scoop_candidates
+from import_catalog import Candidate, merge, portable_executables, scoop_candidates, winget_candidates
 
 
 class ImportCatalogTests(unittest.TestCase):
@@ -31,6 +32,24 @@ class ImportCatalogTests(unittest.TestCase):
         self.assertEqual(list(portable_executables({}, installer)), [])
         installer["InstallerType"] = "portable"
         self.assertEqual(list(portable_executables({}, installer)), ["sampletool.exe"])
+
+    def test_winget_keeps_tabby_identity_without_naming_its_shared_llama_server(self):
+        locale = {"PackageName": "Tabby", "Publisher": "TabbyML", "Tags": ["coding-assistant"]}
+        installer = {
+            "InstallerType": "zip",
+            "NestedInstallerType": "portable",
+            "NestedInstallerFiles": [
+                {"RelativeFilePath": "bin\\LLAMA-SERVER.EXE"},
+                {"RelativeFilePath": "bin\\tabby.exe"},
+            ],
+        }
+        stats = Counter()
+        with patch("import_catalog.winget_packages", return_value=[(locale, installer)]):
+            rules = merge(winget_candidates(None, stats, {}), stats)
+        self.assertCountEqual(rules, [
+            {"category": "Tool.Coding", "displayName": "Tabby", "executable": "tabby.exe"},
+            {"category": "Tool.Coding", "displayName": "Tabby", "productName": "Tabby", "companyName": "TabbyML"},
+        ])
 
     def test_conflicting_executable_identity_is_discarded(self):
         stats = Counter()

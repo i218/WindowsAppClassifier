@@ -50,6 +50,8 @@ GENERIC_EXECUTABLES = {
     "app", "application", "client", "console", "editor", "electron", "game",
     "java", "javaw", "launcher", "manager", "node", "python", "pythonw",
     "runtime", "service", "start", "update", "updater",
+    # Shipped by standalone llama.cpp and as a component of other applications.
+    "llama-server",
 }
 MAX_METADATA_SIZE = 1024 * 1024
 PRIVATE_METADATA = re.compile(

@@ -18,9 +18,9 @@
   },
   "counts": {
     "ambiguousIdentities": 475,
-    "executableRules": 511,
+    "executableRules": 510,
     "privateMetadataExcluded": 3,
-    "rules": 2587,
+    "rules": 2586,
     "scoop-extras:candidates": 171,
     "scoop-extras:manifests": 2482,
     "scoop-extras:used": 149,
@@ -28,9 +28,9 @@
     "scoop-main:manifests": 1742,
     "scoop-main:used": 31,
     "versionMetadataRules": 2076,
-    "winget:candidates": 3796,
+    "winget:candidates": 3795,
     "winget:localized": 16883,
     "winget:packages": 16883,
-    "winget:used": 2416
+    "winget:used": 2415
   }
 }

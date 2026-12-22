@@ -170,6 +170,27 @@ public sealed class ClassificationTests
     }
 
     [Theory]
+    [InlineData(null, null)]
+    [InlineData("llama.cpp", "ggml-org")]
+    [InlineData("Tabby", null)]
+    [InlineData(null, "TabbyML")]
+    public void SharedLlamaServerExecutableKeepsItsNameWithoutTabbyIdentity(string? product, string? company)
+    {
+        var image = new ProcessImage("llama-server.exe", null, new(product, company, null));
+        Assert.Equal(("llama-server.exe", AppCategories.Unknown), new AppRules().Classify(image));
+    }
+
+    [Theory]
+    [InlineData("TABBY.EXE", null, null)]
+    [InlineData("llama-server.exe", "Tabby", "TabbyML")]
+    public void BundledCatalogIdentifiesTabbyByExactExecutableOrProductAndPublisher(
+        string executable, string? product, string? company)
+    {
+        var image = new ProcessImage(executable, null, new(product, company, null));
+        Assert.Equal(("Tabby", AppCategories.Coding), new AppRules().Classify(image));
+    }
+
+    [Theory]
 #if !WAC_ONLINE_CATALOG
     [InlineData("PROJECTZOMBOID64.EXE", "Project Zomboid", AppCategories.Game)]
     [InlineData("aseprite.exe", "Aseprite", AppCategories.Drawing)]
