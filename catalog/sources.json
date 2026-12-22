@@ -2,35 +2,35 @@
   "sources": {
     "scoop-main": {
       "repository": "https://github.com/ScoopInstaller/Main",
-      "revision": "129dc12f6e151d84275c35c3cedd348653598d9f",
-      "sha256": "08310c784e0f56620f81feed04a883a47ac7c444aafd9104d06627412e3e7dd7"
+      "revision": "40394cf1af904a5546b38ce1bae281bef1333d23",
+      "sha256": "c4e2ea2370b7c3350b196c198f7019f8525ff3af2442f9901edb20bce02f8f73"
     },
     "scoop-extras": {
       "repository": "https://github.com/ScoopInstaller/Extras",
-      "revision": "c674957942c650ee8f3d05c34a7d2154e4e07505",
-      "sha256": "2353eaf82d77d6a375568bc2cbb1b2c382a9414a42f349c65de358836fdeceae"
+      "revision": "7ee469787304faf4a7f44bc70117ea4a71b73f37",
+      "sha256": "e0a740ff77f6718734d5f0585685377627262f930ad937090b96554b0eb09f68"
     },
     "winget": {
       "repository": "https://github.com/microsoft/winget-pkgs",
-      "revision": "da20fe3d45e0bc31ecaf41e90b24c602d1cec26f",
-      "sha256": "ab14221ef80d4a972ba8d15d07d3df6996f0a33ec3913e1d1226262bfb5b6634"
+      "revision": "a6e295ceffd7c887c22cf12e19f63939780cf4a0",
+      "sha256": "75b8581f656593ed328dab3d0ca38a50dc9907220489762fdaf888d294d6b236"
     }
   },
   "counts": {
-    "ambiguousIdentities": 475,
-    "executableRules": 510,
-    "privateMetadataExcluded": 3,
-    "rules": 2586,
-    "scoop-extras:candidates": 171,
-    "scoop-extras:manifests": 2482,
-    "scoop-extras:used": 149,
+    "ambiguousIdentities": 476,
+    "executableRules": 561,
+    "privateMetadataExcluded": 4,
+    "rules": 2746,
+    "scoop-extras:candidates": 172,
+    "scoop-extras:manifests": 2484,
+    "scoop-extras:used": 151,
     "scoop-main:candidates": 37,
-    "scoop-main:manifests": 1742,
+    "scoop-main:manifests": 1765,
     "scoop-main:used": 31,
-    "versionMetadataRules": 2076,
-    "winget:candidates": 3795,
-    "winget:localized": 16883,
-    "winget:packages": 16883,
-    "winget:used": 2415
+    "versionMetadataRules": 2185,
+    "winget:candidates": 3955,
+    "winget:localized": 17513,
+    "winget:packages": 17513,
+    "winget:used": 2573
   }
 }
