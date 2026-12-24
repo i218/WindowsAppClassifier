@@ -546,6 +546,12 @@
     "companyName": "jvondev"
   },
   {
+    "category": "Tool.Security",
+    "displayName": "apppass",
+    "productName": "apppass",
+    "companyName": "stescobedo92"
+  },
+  {
     "category": "Tool.Coding",
     "displayName": "Aqua (Public Preview)",
     "productName": "Aqua (Public Preview)",
@@ -844,6 +850,12 @@
     "displayName": "Barracuda SecureEdge Agent",
     "productName": "Barracuda SecureEdge Agent",
     "companyName": "Barracuda Networks, Inc."
+  },
+  {
+    "category": "Tool.Drawing",
+    "displayName": "BaseCreator",
+    "productName": "BaseCreator",
+    "companyName": "Michał Sarna"
   },
   {
     "category": "Browser",
@@ -1806,12 +1818,6 @@
     "companyName": "ControlFreak contributors"
   },
   {
-    "category": "Tool.Capture",
-    "displayName": "ControlFreak",
-    "productName": "ControlFreak version 0.1.0",
-    "companyName": "ControlFreak contributors"
-  },
-  {
     "category": "Communication",
     "displayName": "Convy",
     "productName": "Convy",
@@ -2080,6 +2086,12 @@
     "displayName": "Deckboy",
     "productName": "Deckboy",
     "companyName": "Utopian Academy"
+  },
+  {
+    "category": "Tool.Security",
+    "displayName": "Decrypt PDFs",
+    "productName": "Decrypt PDFs",
+    "companyName": "Rukesh Patel"
   },
   {
     "category": "Tool.Coding",
@@ -2389,6 +2401,12 @@
   },
   {
     "category": "Tool.Utilities",
+    "displayName": "Driveleaf",
+    "productName": "Driveleaf",
+    "companyName": "The Driveleaf Authors"
+  },
+  {
+    "category": "Tool.Utilities",
     "displayName": "DriveLens",
     "productName": "DriveLens",
     "companyName": "kulkamKakarot"
@@ -2474,7 +2492,7 @@
   {
     "category": "Tool.Coding",
     "displayName": "EasyMint",
-    "productName": "EasyMint 1.10.4",
+    "productName": "EasyMint 1.11.1",
     "companyName": "tianemon"
   },
   {
@@ -2808,6 +2826,12 @@
     "companyName": "FastStone Corporation"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "FDS",
+    "productName": "FDS",
+    "companyName": "Qraft Node Kyoto"
+  },
+  {
     "category": "Tool.Customization",
     "displayName": "FeatherWall",
     "productName": "FeatherWall",
@@ -2936,7 +2960,7 @@
   {
     "category": "Tool.Utilities",
     "displayName": "filex",
-    "productName": "filex 0.73.2",
+    "productName": "filex 0.74.1",
     "companyName": "BRF Tech"
   },
   {
@@ -4482,12 +4506,6 @@
     "companyName": "HopToDesk"
   },
   {
-    "category": "Tool.Coding",
-    "displayName": "Horadric",
-    "productName": "Horadric",
-    "companyName": "Morten Pradsgaard"
-  },
-  {
     "category": "Tool.Security",
     "displayName": "Hosts File Editor",
     "productName": "Hosts File Editor",
@@ -5910,6 +5928,12 @@
     "companyName": "Ripose"
   },
   {
+    "category": "Tool.Coding",
+    "displayName": "Mentenaz Forge Super",
+    "productName": "Mentenaz Forge Super",
+    "companyName": "Mentenaz"
+  },
+  {
     "category": "Tool.Capture",
     "displayName": "MenuOCR",
     "productName": "MenuOCR",
@@ -6154,6 +6178,12 @@
     "displayName": "MobiOffice",
     "productName": "MobiOffice",
     "companyName": "MobiSystems, Inc."
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "moca",
+    "productName": "moca",
+    "companyName": "adeotek"
   },
   {
     "category": "Browser",
@@ -7752,6 +7782,12 @@
     "companyName": "Krekel81"
   },
   {
+    "category": "Communication",
+    "displayName": "Netpals",
+    "productName": "Netpals",
+    "companyName": "Dave Euson"
+  },
+  {
     "category": "Tool.Networking",
     "displayName": "NetPulse",
     "productName": "NetPulse",
@@ -8400,6 +8436,30 @@
     "companyName": "Orivon"
   },
   {
+    "category": "Tool.Coding",
+    "displayName": "OrkaNote",
+    "productName": "OrkaNote",
+    "companyName": "_inc0gnit0"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "OrkaNote",
+    "productName": "OrkaNote 3.2.1",
+    "companyName": "_inc0gnit0"
+  },
+  {
+    "category": "Media",
+    "displayName": "OrkaPlayer",
+    "productName": "OrkaPlayer",
+    "companyName": "_inc0gnit0"
+  },
+  {
+    "category": "Media",
+    "displayName": "OrkaPlayer",
+    "productName": "OrkaPlayer 2.6.1",
+    "companyName": "_inc0gnit0"
+  },
+  {
     "category": "Productivity",
     "displayName": "Oryx",
     "productName": "Oryx",
@@ -8564,7 +8624,7 @@
   {
     "category": "Tool.Security",
     "displayName": "Password Safe",
-    "productName": "Password Safe 3.73.0 for Windows (64-bit)",
+    "productName": "Password Safe 3.74.0 for Windows (64-bit)",
     "companyName": "Rony Shapiro"
   },
   {
@@ -8586,6 +8646,12 @@
     "companyName": "PasteBridge"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "PastePhoto",
+    "productName": "PastePhoto",
+    "companyName": "igarbayo"
+  },
+  {
     "category": "Tool.Coding",
     "displayName": "paxc",
     "productName": "paxc",
@@ -8598,10 +8664,22 @@
     "companyName": "U_L_T_I_M_A_T_E"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "PC Optimizer Software - Speed Up",
+    "productName": "PC Optimizer Software - Speed Up",
+    "companyName": "SoftOrbits"
+  },
+  {
     "category": "Tool.Capture",
     "displayName": "PC Screen Capture",
     "productName": "PC Screen Capture",
     "companyName": "SoftSea"
+  },
+  {
+    "category": "Productivity",
+    "displayName": "PDF to CSV Converter",
+    "productName": "PDF to CSV Converter",
+    "companyName": "SoftOrbits"
   },
   {
     "category": "Tool.Coding",
@@ -9835,6 +9913,12 @@
   },
   {
     "category": "Tool.Capture",
+    "displayName": "ScreenChick",
+    "productName": "ScreenChick",
+    "companyName": "EvgLans"
+  },
+  {
+    "category": "Tool.Capture",
     "displayName": "ScreenHunter",
     "productName": "ScreenHunter",
     "companyName": "Wisdom Software Inc."
@@ -10398,6 +10482,12 @@
     "companyName": "Snow Apps"
   },
   {
+    "category": "Communication",
+    "displayName": "Socrates",
+    "productName": "Socrates",
+    "companyName": "Hermes Software"
+  },
+  {
     "category": "Productivity",
     "displayName": "SoftMaker FreeOffice 2024",
     "productName": "SoftMaker FreeOffice 2024",
@@ -10477,6 +10567,12 @@
   },
   {
     "category": "Tool.Utilities",
+    "displayName": "SpacePie",
+    "productName": "SpacePie",
+    "companyName": "sphrd"
+  },
+  {
+    "category": "Tool.Utilities",
     "displayName": "SpaceSharp",
     "productName": "SpaceSharp",
     "companyName": "ClearanceClarence"
@@ -10534,6 +10630,12 @@
     "displayName": "SQL Developer",
     "productName": "SQL Developer",
     "companyName": "Oracle Corporation"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "SquirrelDisk",
+    "productName": "SquirrelDisk",
+    "companyName": "squirreldisk"
   },
   {
     "category": "Browser",
@@ -10920,6 +11022,12 @@
     "companyName": "Task Manager+ contributors"
   },
   {
+    "category": "Tool.Customization",
+    "displayName": "Taskbar Pull",
+    "productName": "Taskbar Pull",
+    "companyName": "Yasser Chkam"
+  },
+  {
     "category": "Tool.Utilities",
     "displayName": "TaskSlinger",
     "productName": "TaskSlinger",
@@ -11092,6 +11200,12 @@
     "displayName": "Thorium (SSE4)",
     "productName": "Thorium (SSE4)",
     "companyName": "The Thorium Authors"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "TicketOCR Studio",
+    "productName": "TicketOCR Studio",
+    "companyName": "Sergio Triana Escobedo"
   },
   {
     "category": "Tool.Customization",
@@ -12188,7 +12302,7 @@
   {
     "category": "Tool.Utilities",
     "displayName": "WinDirStat (Beta)",
-    "productName": "WinDirStat 2.10.6.2591",
+    "productName": "WinDirStat 2.10.7.2567",
     "companyName": "WinDirStat Team"
   },
   {
@@ -12836,7 +12950,7 @@
   {
     "category": "Productivity",
     "displayName": "znote",
-    "productName": "znote 4.17.0",
+    "productName": "znote 4.18.0",
     "companyName": "alagrede"
   },
   {
@@ -13106,7 +13220,7 @@
   {
     "category": "Communication",
     "displayName": "DariChat",
-    "productName": "다리챗 3.8.0",
+    "productName": "다리챗 3.8.4",
     "companyName": "BeyondApp"
   },
   {
@@ -13193,6 +13307,11 @@
     "category": "Tool.Coding",
     "displayName": "apogee",
     "executable": "apogee.exe"
+  },
+  {
+    "category": "Tool.Security",
+    "displayName": "apppass",
+    "executable": "apppass.exe"
   },
   {
     "category": "Tool.Coding",
@@ -13690,6 +13809,16 @@
     "executable": "fdooit.exe"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "FDS",
+    "executable": "fds-0.8.1-aarch64-pc-windows-msvc.exe"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "FDS",
+    "executable": "fds-0.8.1-x86_64-pc-windows-msvc.exe"
+  },
+  {
     "category": "Tool.Customization",
     "displayName": "FeatherWall",
     "executable": "featherwall.exe"
@@ -13872,7 +14001,7 @@
   {
     "category": "Productivity",
     "displayName": "grind",
-    "executable": "grind-win32-0.8.1-x86_64.exe"
+    "executable": "grind-win32-0.9.0-x86_64.exe"
   },
   {
     "category": "Tool.Coding",
@@ -13943,16 +14072,6 @@
     "category": "Tool.Networking",
     "displayName": "Hodometer",
     "executable": "Hodometer.exe"
-  },
-  {
-    "category": "Tool.Coding",
-    "displayName": "Horadric",
-    "executable": "horadric.exe"
-  },
-  {
-    "category": "Tool.Coding",
-    "displayName": "Horadric",
-    "executable": "horadricw.exe"
   },
   {
     "category": "Tool.Utilities",
@@ -14365,6 +14484,11 @@
     "executable": "mmv.exe"
   },
   {
+    "category": "Tool.Coding",
+    "displayName": "moca",
+    "executable": "moca.exe"
+  },
+  {
     "category": "Tool.Utilities",
     "displayName": "moss",
     "executable": "moss.exe"
@@ -14642,12 +14766,12 @@
   {
     "category": "Tool.Coding",
     "displayName": "Optimus CLI",
-    "executable": "optimus-cli-v0.289.3-windows-arm64.exe"
+    "executable": "optimus-cli-v0.337.0-windows-arm64.exe"
   },
   {
     "category": "Tool.Coding",
     "displayName": "Optimus CLI",
-    "executable": "optimus-cli-v0.289.3-windows-x64.exe"
+    "executable": "optimus-cli-v0.337.0-windows-x64.exe"
   },
   {
     "category": "Tool.Utilities",
@@ -14923,11 +15047,6 @@
     "category": "Tool.Coding",
     "displayName": "qodercli",
     "executable": "qodercli.exe"
-  },
-  {
-    "category": "Communication",
-    "displayName": "QQ",
-    "executable": "QQ.exe"
   },
   {
     "category": "Communication",
@@ -15280,6 +15399,11 @@
     "executable": "Snipaste.exe"
   },
   {
+    "category": "Communication",
+    "displayName": "Socrates",
+    "executable": "socrates-desktop.exe"
+  },
+  {
     "category": "Productivity",
     "displayName": "LibreOffice\\LibreOffice",
     "executable": "soffice.exe"
@@ -15318,6 +15442,11 @@
     "category": "Tool.Utilities",
     "displayName": "SpaceMonger",
     "executable": "SpaceMonger-x86.exe"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "SpacePie",
+    "executable": "SpacePie.exe"
   },
   {
     "category": "Tool.Utilities",
@@ -15455,6 +15584,16 @@
     "executable": "thorium.exe"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "TicketOCR Studio",
+    "executable": "ticket_ocr_cli.exe"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "TicketOCR Studio",
+    "executable": "ticket_ocr_gui.exe"
+  },
+  {
     "category": "Productivity",
     "displayName": "Tinta",
     "executable": "tinta.exe"
@@ -15578,11 +15717,6 @@
     "category": "Browser",
     "displayName": "VideoCacheView",
     "executable": "VideoCacheView.exe"
-  },
-  {
-    "category": "Media",
-    "displayName": "VideoToAscii",
-    "executable": "VideoToAscii.exe"
   },
   {
     "category": "Media",
