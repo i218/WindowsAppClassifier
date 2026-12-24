@@ -37,12 +37,35 @@ jobs:
           PREVIEW_ONLY: ${{ inputs.preview == true || vars.CATALOG_PR_ENABLED != 'true' }}
           TZ: UTC
         run: |
+          merge_catalog_pr() {
+            local url="$1" details draft mergeable head attempt
+            # GitHub computes mergeability asynchronously.
+            for attempt in {1..12}; do
+              details="$(gh pr view "$url" --json isDraft,mergeable,headRefOid \
+                --jq '[.isDraft, .mergeable, .headRefOid] | @tsv')"
+              read -r draft mergeable head <<< "$details"
+              [[ "$draft" == false && "$mergeable" == UNKNOWN ]] || break
+              sleep 5
+            done
+            if [[ "$draft" == true ]]; then
+              printf 'Catalog update is a draft and was left open: %s\n' "$url"
+            elif [[ "$mergeable" == MERGEABLE ]]; then
+              gh pr merge "$url" --repo "$GITHUB_REPOSITORY" --merge --delete-branch --match-head-commit "$head"
+              printf 'Merged catalog update: %s\n' "$url"
+            else
+              printf '::warning::Catalog update was not merged (%s): %s\n' "$mergeable" "$url"
+            fi
+          }
+
           if [[ "$PREVIEW_ONLY" != true ]]; then
             pending="$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --state open \
               --limit 100 --json headRefName,isCrossRepository,url \
               --jq '.[] | select((.isCrossRepository | not) and (.headRefName | startswith("automation/catalog-update-"))) | .url')"
             if [[ -n "$pending" ]]; then
-              printf 'An existing catalog update is waiting for review:\n%s\n' "$pending"
+              printf 'Found an open catalog update:\n%s\n' "$pending"
+              while IFS= read -r url; do
+                merge_catalog_pr "$url"
+              done <<< "$pending"
               exit 0
             fi
           fi
@@ -115,7 +138,9 @@ jobs:
             echo
             jq -r '.rules | "Rules: \(.added) added, \(.removed) removed, \(.changed) changed."' "$result"
             echo
-            echo 'The catalog and source revisions are ready for human review.'
+            echo 'This pull request is merged automatically unless it conflicts with main. Convert it to a draft to hold it.'
           } > "$body"
-          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
-            --title 'Refresh Scoop and WinGet catalog' --body-file "$body"
+          url="$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+            --title 'Refresh Scoop and WinGet catalog' --body-file "$body")"
+          printf 'Opened catalog update: %s\n' "$url"
+          merge_catalog_pr "$url"
