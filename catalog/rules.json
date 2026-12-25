@@ -769,6 +769,12 @@
   },
   {
     "category": "Media",
+    "displayName": "AVE",
+    "productName": "AVE",
+    "companyName": "Avarwand Software"
+  },
+  {
+    "category": "Media",
     "displayName": "Avidemux",
     "productName": "Avidemux",
     "companyName": "Avidemux"
@@ -2131,9 +2137,9 @@
   },
   {
     "category": "Browser",
-    "displayName": "Deskreen",
-    "productName": "Deskreen",
-    "companyName": "Pavlo"
+    "displayName": "Deskreen CE",
+    "productName": "Deskreen CE",
+    "companyName": "deskreen.com"
   },
   {
     "category": "Tool.Coding",
@@ -8456,7 +8462,7 @@
   {
     "category": "Media",
     "displayName": "OrkaPlayer",
-    "productName": "OrkaPlayer 2.6.1",
+    "productName": "OrkaPlayer 2.6.2",
     "companyName": "_inc0gnit0"
   },
   {
@@ -13112,7 +13118,7 @@
   {
     "category": "Tool.Capture",
     "displayName": "PingYi",
-    "productName": "截屏释义 完全版 version 0.10.3",
+    "productName": "截屏释义 完全版 version 0.11.0",
     "companyName": "PingYi contributors"
   },
   {
