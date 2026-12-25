@@ -2,35 +2,35 @@
   "sources": {
     "scoop-main": {
       "repository": "https://github.com/ScoopInstaller/Main",
-      "revision": "b1b079b4ef34941f2cb35fbc7861f1a52a394378",
-      "sha256": "82b2bc979fa19d4e3081a9546657859e76357d438ae2de8f2c53a5b346a0a5a5"
+      "revision": "fd438606eaaa70ecef9550efce7254b9af655655",
+      "sha256": "e877d2751a3863ca994d9d7fba3102f3c7d7b5f30f4b3dce84331326da5bf267"
     },
     "scoop-extras": {
       "repository": "https://github.com/ScoopInstaller/Extras",
-      "revision": "1b9008334a90b05970e75e681864a5024be2589b",
-      "sha256": "d120972837ff68a4f521feedbd445f60e448d92ea2ec53ddb14e54b67618e94c"
+      "revision": "44fa9fae25bd15980a15847cd3a578407a240354",
+      "sha256": "c6983797664633386986b665574fdac4db40644dd2735ab4112a914dcff44b3b"
     },
     "winget": {
       "repository": "https://github.com/microsoft/winget-pkgs",
-      "revision": "50ecb01f10edce1e9c04dcad220eb2338bc53fe6",
-      "sha256": "c92ffe180cd5e427397f7aa422a3dc531be8b408ffb7a1b3779ef7a019a74851"
+      "revision": "ea448711cbafef7323dd65bee60cfb26a842db9f",
+      "sha256": "ef43d24ffabd49fa31513ebe48d158d356d3aa83d2e9d638fbaddcd3a99f5787"
     }
   },
   "counts": {
     "ambiguousIdentities": 476,
     "executableRules": 565,
     "privateMetadataExcluded": 4,
-    "rules": 2769,
+    "rules": 2770,
     "scoop-extras:candidates": 171,
     "scoop-extras:manifests": 2482,
     "scoop-extras:used": 150,
     "scoop-main:candidates": 37,
     "scoop-main:manifests": 1765,
     "scoop-main:used": 31,
-    "versionMetadataRules": 2204,
-    "winget:candidates": 3979,
-    "winget:localized": 17659,
-    "winget:packages": 17659,
-    "winget:used": 2597
+    "versionMetadataRules": 2205,
+    "winget:candidates": 3980,
+    "winget:localized": 17672,
+    "winget:packages": 17672,
+    "winget:used": 2598
   }
 }
