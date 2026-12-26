@@ -2354,7 +2354,7 @@
   {
     "category": "Media",
     "displayName": "Dopamine 3",
-    "productName": "Dopamine 3.0.13",
+    "productName": "Dopamine 3.0.14",
     "companyName": "Digimezzo"
   },
   {
@@ -2966,7 +2966,7 @@
   {
     "category": "Tool.Utilities",
     "displayName": "filex",
-    "productName": "filex 0.74.1",
+    "productName": "filex 0.74.3",
     "companyName": "BRF Tech"
   },
   {
@@ -8462,7 +8462,7 @@
   {
     "category": "Media",
     "displayName": "OrkaPlayer",
-    "productName": "OrkaPlayer 2.6.2",
+    "productName": "OrkaPlayer 2.6.3",
     "companyName": "_inc0gnit0"
   },
   {
@@ -9230,7 +9230,7 @@
   {
     "category": "Browser",
     "displayName": "QBrowse",
-    "productName": "QBrowse 1.6.4",
+    "productName": "QBrowse 1.6.5",
     "companyName": "QuBI"
   },
   {
@@ -13160,7 +13160,7 @@
   {
     "category": "Tool.Coding",
     "displayName": "海龟编辑器 2.0",
-    "productName": "海龟编辑器2 2.7.6",
+    "productName": "海龟编辑器2 2.7.12",
     "companyName": "codemao"
   },
   {
@@ -13817,12 +13817,12 @@
   {
     "category": "Tool.Utilities",
     "displayName": "FDS",
-    "executable": "fds-0.8.1-aarch64-pc-windows-msvc.exe"
+    "executable": "fds-0.8.2-aarch64-pc-windows-msvc.exe"
   },
   {
     "category": "Tool.Utilities",
     "displayName": "FDS",
-    "executable": "fds-0.8.1-x86_64-pc-windows-msvc.exe"
+    "executable": "fds-0.8.2-x86_64-pc-windows-msvc.exe"
   },
   {
     "category": "Tool.Customization",
@@ -14007,7 +14007,7 @@
   {
     "category": "Productivity",
     "displayName": "grind",
-    "executable": "grind-win32-0.9.0-x86_64.exe"
+    "executable": "grind-win32-0.10.0-x86_64.exe"
   },
   {
     "category": "Tool.Coding",
@@ -14898,11 +14898,6 @@
     "category": "Tool.Capture",
     "displayName": "Petapeta",
     "executable": "Petapeta.exe"
-  },
-  {
-    "category": "Browser",
-    "displayName": "phantomjs",
-    "executable": "phantomjs.exe"
   },
   {
     "category": "Tool.Networking",
