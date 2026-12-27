@@ -668,7 +668,7 @@
   {
     "category": "Media",
     "displayName": "Astra",
-    "productName": "Astra 0.7.0-beta",
+    "productName": "Astra 0.8.0-beta",
     "companyName": "Boof2015"
   },
   {
@@ -2966,7 +2966,7 @@
   {
     "category": "Tool.Utilities",
     "displayName": "filex",
-    "productName": "filex 0.74.3",
+    "productName": "filex 0.75.0",
     "companyName": "BRF Tech"
   },
   {
@@ -5648,7 +5648,7 @@
   {
     "category": "Media",
     "displayName": "Lunoir",
-    "productName": "Lunoir 0.9.5",
+    "productName": "Lunoir 0.9.6",
     "companyName": "Yao666"
   },
   {
@@ -9210,6 +9210,12 @@
     "companyName": "SoftwareOK"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "Q-Dir",
+    "productName": "Q-Dir",
+    "companyName": "SoftwareOK.com Nenad Hrg"
+  },
+  {
     "category": "Tool.Capture",
     "displayName": "qBlank",
     "productName": "qBlank",
@@ -9230,7 +9236,7 @@
   {
     "category": "Browser",
     "displayName": "QBrowse",
-    "productName": "QBrowse 1.6.5",
+    "productName": "QBrowse 1.6.6",
     "companyName": "QuBI"
   },
   {
@@ -13118,7 +13124,7 @@
   {
     "category": "Tool.Capture",
     "displayName": "PingYi",
-    "productName": "截屏释义 完全版 version 0.11.0",
+    "productName": "截屏释义 完全版 version 0.11.2",
     "companyName": "PingYi contributors"
   },
   {
@@ -13226,7 +13232,7 @@
   {
     "category": "Communication",
     "displayName": "DariChat",
-    "productName": "다리챗 3.8.4",
+    "productName": "다리챗 3.8.5",
     "companyName": "BeyondApp"
   },
   {
