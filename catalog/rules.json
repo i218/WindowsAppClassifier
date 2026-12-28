@@ -1452,6 +1452,12 @@
     "companyName": "Rafostar"
   },
   {
+    "category": "Media",
+    "displayName": "Clapper",
+    "productName": "Clapper 0.10.0",
+    "companyName": "Rafostar"
+  },
+  {
     "category": "Tool.Networking",
     "displayName": "Clash Verge",
     "productName": "Clash Verge",
@@ -2612,7 +2618,7 @@
   {
     "category": "Tool.Utilities",
     "displayName": "electerm",
-    "productName": "electerm 6.8.6",
+    "productName": "electerm 7.0.6",
     "companyName": "ZHAO Xudong"
   },
   {
@@ -3706,6 +3712,12 @@
     "displayName": "fman",
     "productName": "fman",
     "companyName": "Michael Herrmann"
+  },
+  {
+    "category": "Communication",
+    "displayName": "fMess",
+    "productName": "fMess",
+    "companyName": "Toan Ho"
   },
   {
     "category": "Tool.Utilities",
@@ -8100,6 +8112,12 @@
     "companyName": "Randy Hollines"
   },
   {
+    "category": "Tool.Coding",
+    "displayName": "Objeck",
+    "productName": "Objeck 2026.12.0",
+    "companyName": "Randy Hollines"
+  },
+  {
     "category": "Tool.Networking",
     "displayName": "Oblivion Desktop",
     "productName": "Oblivion Desktop",
@@ -8450,7 +8468,7 @@
   {
     "category": "Tool.Coding",
     "displayName": "OrkaNote",
-    "productName": "OrkaNote 3.2.1",
+    "productName": "OrkaNote 3.2.2",
     "companyName": "_inc0gnit0"
   },
   {
@@ -8462,7 +8480,7 @@
   {
     "category": "Media",
     "displayName": "OrkaPlayer",
-    "productName": "OrkaPlayer 2.6.3",
+    "productName": "OrkaPlayer 2.6.4",
     "companyName": "_inc0gnit0"
   },
   {
@@ -9236,7 +9254,7 @@
   {
     "category": "Browser",
     "displayName": "QBrowse",
-    "productName": "QBrowse 1.6.6",
+    "productName": "QBrowse 1.6.7",
     "companyName": "QuBI"
   },
   {
@@ -11604,6 +11622,12 @@
     "companyName": "Sergey Svistunov"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "Uptooda",
+    "productName": "Uptooda 1.4.9",
+    "companyName": "Sergey Svistunov"
+  },
+  {
     "category": "Media",
     "displayName": "USBGroove",
     "productName": "USBGroove",
@@ -13120,12 +13144,6 @@
     "displayName": "必剪",
     "productName": "必剪",
     "companyName": "上海哔哩哔哩动画有限公司"
-  },
-  {
-    "category": "Tool.Capture",
-    "displayName": "PingYi",
-    "productName": "截屏释义 完全版 version 0.11.2",
-    "companyName": "PingYi contributors"
   },
   {
     "category": "Tool.Coding",
