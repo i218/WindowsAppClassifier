@@ -60,6 +60,18 @@
     "companyName": "365 Techies Ltd"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "4D Forest",
+    "productName": "4D Forest",
+    "companyName": "4D Forest"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "4Dir",
+    "productName": "4Dir",
+    "companyName": "gkstmdahr"
+  },
+  {
     "category": "Tool.Customization",
     "displayName": "4KWALL",
     "productName": "4KWALL",
@@ -277,6 +289,12 @@
   },
   {
     "category": "Tool.Coding",
+    "displayName": "agent-db-doctor",
+    "productName": "agent-db-doctor",
+    "companyName": "richie-rich90454"
+  },
+  {
+    "category": "Tool.Coding",
     "displayName": "agentx",
     "productName": "agentx",
     "companyName": "agentserver"
@@ -328,6 +346,12 @@
     "displayName": "Airtame",
     "productName": "Airtame",
     "companyName": "Airtame"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "Aktar",
+    "productName": "Aktar",
+    "companyName": "Mert Topuz"
   },
   {
     "category": "Media",
@@ -423,7 +447,7 @@
     "category": "Tool.Coding",
     "displayName": "Amp CLI",
     "productName": "Amp CLI",
-    "companyName": "Sourcegraph, Inc."
+    "companyName": "Amp"
   },
   {
     "category": "Tool.Utilities",
@@ -882,6 +906,12 @@
     "companyName": "BinaryMark"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "Baytale",
+    "productName": "Baytale",
+    "companyName": "Baytale Studio"
+  },
+  {
     "category": "Tool.Coding",
     "displayName": "Beads",
     "productName": "Beads",
@@ -966,10 +996,22 @@
     "companyName": "Bitdefender"
   },
   {
+    "category": "Communication",
+    "displayName": "BitDM",
+    "productName": "BitDM",
+    "companyName": "BitDM"
+  },
+  {
     "category": "Tool.Networking",
     "displayName": "Bitscoper CyberKit",
     "productName": "Bitscoper CyberKit",
     "companyName": "bitscoper"
+  },
+  {
+    "category": "Media",
+    "displayName": "BitSpring",
+    "productName": "BitSpring",
+    "companyName": "BitSpring"
   },
   {
     "category": "Tool.Security",
@@ -1260,6 +1302,12 @@
     "companyName": "Pifto Works"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "CapyWatcher",
+    "productName": "CapyWatcher",
+    "companyName": "CapyWatcher"
+  },
+  {
     "category": "Productivity",
     "displayName": "Caret",
     "productName": "Caret",
@@ -1324,6 +1372,12 @@
     "displayName": "Cent Browser",
     "productName": "Cent Browser",
     "companyName": "Cent Studio"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "Cercano",
+    "productName": "Cercano",
+    "companyName": "cercano-ai"
   },
   {
     "category": "Productivity",
@@ -1794,6 +1848,12 @@
     "companyName": "Bruno Araujo"
   },
   {
+    "category": "Browser",
+    "displayName": "Compass",
+    "productName": "Compass",
+    "companyName": "The Compass Authors"
+  },
+  {
     "category": "Tool.Utilities",
     "displayName": "Conchshell",
     "productName": "Conchshell",
@@ -2142,10 +2202,28 @@
     "companyName": "dotcurt"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "DeskMagic",
+    "productName": "DeskMagic",
+    "companyName": "VertoLabs"
+  },
+  {
     "category": "Browser",
     "displayName": "Deskreen CE",
     "productName": "Deskreen CE",
     "companyName": "deskreen.com"
+  },
+  {
+    "category": "Tool.Drawing",
+    "displayName": "Desktop Dimension",
+    "productName": "Desktop Dimension",
+    "companyName": "F2cepalm"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "Desktop Remote",
+    "productName": "Desktop Remote",
+    "companyName": "NTWIND LLC"
   },
   {
     "category": "Tool.Coding",
@@ -2164,6 +2242,12 @@
     "displayName": "DevLogBus",
     "productName": "DevLogBus",
     "companyName": "Dan Sherwin"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "Devolutions Jiffshot",
+    "productName": "Devolutions Jiffshot",
+    "companyName": "Devolutions Inc."
   },
   {
     "category": "Tool.Security",
@@ -2272,6 +2356,12 @@
     "displayName": "Discord PTB (arm64)",
     "productName": "Discord PTB (arm64)",
     "companyName": "Discord Inc."
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "Disk Analyzer",
+    "productName": "Disk Analyzer",
+    "companyName": "Bhanuprasad Thandra"
   },
   {
     "category": "Tool.Utilities",
@@ -2972,7 +3062,7 @@
   {
     "category": "Tool.Utilities",
     "displayName": "filex",
-    "productName": "filex 0.75.0",
+    "productName": "filex 0.75.3",
     "companyName": "BRF Tech"
   },
   {
@@ -3936,6 +4026,12 @@
     "companyName": "Geph"
   },
   {
+    "category": "Tool.Networking",
+    "displayName": "Geslar Vezar",
+    "productName": "Geslar Vezar",
+    "companyName": "Geslar d.o.o."
+  },
+  {
     "category": "Tool.Coding",
     "displayName": "ggcode",
     "productName": "ggcode",
@@ -4380,6 +4476,12 @@
     "companyName": "Happ"
   },
   {
+    "category": "Tool.Networking",
+    "displayName": "Happ Split",
+    "productName": "Happ Split",
+    "companyName": "werx1212"
+  },
+  {
     "category": "Media",
     "displayName": "Harbor",
     "productName": "Harbor",
@@ -4414,6 +4516,12 @@
     "displayName": "Haruna",
     "productName": "Haruna",
     "companyName": "KDE e.V."
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "Hatchling",
+    "productName": "Hatchling",
+    "companyName": "Hatchling (fork de HatchZip)"
   },
   {
     "category": "Tool.Coding",
@@ -4504,6 +4612,12 @@
     "displayName": "HideMyShare",
     "productName": "HideMyShare 1.0.2",
     "companyName": "HideMyShare"
+  },
+  {
+    "category": "Tool.Security",
+    "displayName": "Highkeep",
+    "productName": "Highkeep",
+    "companyName": "Highkeep Labs"
   },
   {
     "category": "Tool.Networking",
@@ -4840,6 +4954,12 @@
     "displayName": "iTop Screen Recorder",
     "productName": "iTop Screen Recorder",
     "companyName": "iTop Inc."
+  },
+  {
+    "category": "Tool.Networking",
+    "displayName": "ITSIO Secure VPN",
+    "productName": "ITSIO Secure VPN",
+    "companyName": "ITSIO GmbH"
   },
   {
     "category": "Tool.Networking",
@@ -5190,6 +5310,12 @@
     "companyName": "Steve the Killer"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "KillerShot",
+    "productName": "KillerShot",
+    "companyName": "Steve the Killer"
+  },
+  {
     "category": "Tool.Coding",
     "displayName": "Kimchi",
     "productName": "Kimchi",
@@ -5200,6 +5326,12 @@
     "displayName": "Kimi Code",
     "productName": "Kimi Code",
     "companyName": "Moonshot AI"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "KiraDock",
+    "productName": "KiraDock",
+    "companyName": "haga-sys.jp"
   },
   {
     "category": "Browser",
@@ -5308,6 +5440,12 @@
     "displayName": "LanSend",
     "productName": "LanSend",
     "companyName": "LizardSystems"
+  },
+  {
+    "category": "Communication",
+    "displayName": "LanSender",
+    "productName": "LanSender",
+    "companyName": "Qingdao Weerocks Data Info. Tech. LLC."
   },
   {
     "category": "Tool.Coding",
@@ -5544,6 +5682,12 @@
     "companyName": "MoltenPixelStudio"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "LinkLore",
+    "productName": "LinkLore",
+    "companyName": "LinkLore Software"
+  },
+  {
     "category": "Browser",
     "displayName": "Links WWW Browser",
     "productName": "Links WWW Browser",
@@ -5680,6 +5824,12 @@
     "displayName": "Macro Deck",
     "productName": "Macro Deck",
     "companyName": "Manuel Mayer"
+  },
+  {
+    "category": "Tool.Networking",
+    "displayName": "Madconfig",
+    "productName": "Madconfig",
+    "companyName": "MADTOOLS"
   },
   {
     "category": "Communication",
@@ -6118,6 +6268,12 @@
     "displayName": "MiniZinc IDE",
     "productName": "MiniZinc IDE",
     "companyName": "Data61 and Monash University"
+  },
+  {
+    "category": "Media",
+    "displayName": "Mira",
+    "productName": "Mira",
+    "companyName": "sasou-web"
   },
   {
     "category": "Communication",
@@ -7555,6 +7711,18 @@
   },
   {
     "category": "Media",
+    "displayName": "mpv",
+    "productName": "mpv",
+    "companyName": "mpv"
+  },
+  {
+    "category": "Media",
+    "displayName": "mpv",
+    "productName": "mpv (ARM64)",
+    "companyName": "mpv"
+  },
+  {
+    "category": "Media",
     "displayName": "MPV (Official CI build, MSVC)",
     "productName": "MPV (Official CI build, MSVC)",
     "companyName": "MPV"
@@ -7564,6 +7732,12 @@
     "displayName": "mpv (shinchiro build)",
     "productName": "mpv (shinchiro build)",
     "companyName": "shinchiro"
+  },
+  {
+    "category": "Media",
+    "displayName": "mpv",
+    "productName": "mpv (x64)",
+    "companyName": "mpv"
   },
   {
     "category": "Media",
@@ -7740,6 +7914,12 @@
     "companyName": "NATS Authors"
   },
   {
+    "category": "Browser",
+    "displayName": "Naytto",
+    "productName": "Naytto",
+    "companyName": "Relyt Works LLC"
+  },
+  {
     "category": "Tool.Capture",
     "displayName": "NDI Tools",
     "productName": "NDI Tools",
@@ -7782,6 +7962,12 @@
     "companyName": "NirSoft"
   },
   {
+    "category": "Productivity",
+    "displayName": "Netherstone",
+    "productName": "Netherstone",
+    "companyName": "Netherstone"
+  },
+  {
     "category": "Tool.Networking",
     "displayName": "Netmaker",
     "productName": "Netmaker",
@@ -7804,6 +7990,12 @@
     "displayName": "Netpals",
     "productName": "Netpals",
     "companyName": "Dave Euson"
+  },
+  {
+    "category": "Communication",
+    "displayName": "Netpals",
+    "productName": "Netpals 0.4.4",
+    "companyName": "DaveEuson"
   },
   {
     "category": "Tool.Networking",
@@ -8002,6 +8194,12 @@
     "displayName": "NormCap",
     "productName": "NormCap",
     "companyName": "dynobo"
+  },
+  {
+    "category": "Tool.Networking",
+    "displayName": "Nostr VPN",
+    "productName": "Nostr VPN",
+    "companyName": "mmalmi"
   },
   {
     "category": "Productivity",
@@ -8224,6 +8422,12 @@
     "displayName": "OneCommander",
     "productName": "OneCommander",
     "companyName": "Milos Paripovic"
+  },
+  {
+    "category": "Productivity",
+    "displayName": "OneMira Desktop",
+    "productName": "OneMira Desktop",
+    "companyName": "OneMira"
   },
   {
     "category": "Tool.Coding",
@@ -9450,6 +9654,18 @@
     "companyName": "IObit"
   },
   {
+    "category": "Tool.Capture",
+    "displayName": "Rapidemo",
+    "productName": "Rapidemo",
+    "companyName": "Tim Konieczny"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "Rapidemo",
+    "productName": "Rapidemo",
+    "companyName": "timkonie"
+  },
+  {
     "category": "Tool.Utilities",
     "displayName": "rapido-fs",
     "productName": "rapido-fs",
@@ -9840,6 +10056,12 @@
     "companyName": "JetBrains s.r.o."
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "S3 Explorer",
+    "productName": "S3 Explorer",
+    "companyName": "AccessDevops"
+  },
+  {
     "category": "Browser",
     "displayName": "Safari",
     "productName": "Safari",
@@ -9946,6 +10168,12 @@
     "displayName": "ScreenChick",
     "productName": "ScreenChick",
     "companyName": "EvgLans"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "ScreenGauge",
+    "productName": "ScreenGauge",
+    "companyName": "WPC Solutions"
   },
   {
     "category": "Tool.Capture",
@@ -10844,7 +11072,7 @@
   {
     "category": "Tool.Networking",
     "displayName": "Subnetlens",
-    "productName": "Subnetlens 1.2.3",
+    "productName": "Subnetlens 1.2.5",
     "companyName": "HELIOSOFT LTD"
   },
   {
@@ -10930,6 +11158,18 @@
     "displayName": "SylphyHornPlus",
     "productName": "SylphyHornPlus",
     "companyName": "hwtnb"
+  },
+  {
+    "category": "Tool.Networking",
+    "displayName": "Symmatrics",
+    "productName": "Symmatrics",
+    "companyName": "Symmatrics"
+  },
+  {
+    "category": "Tool.Networking",
+    "displayName": "Symmatrics",
+    "productName": "Symmatrics",
+    "companyName": "Symmatrics, Inc."
   },
   {
     "category": "Tool.Networking",
@@ -11059,6 +11299,12 @@
   },
   {
     "category": "Tool.Utilities",
+    "displayName": "Tasks",
+    "productName": "Tasks",
+    "companyName": "Everfixed"
+  },
+  {
+    "category": "Tool.Utilities",
     "displayName": "TaskSlinger",
     "productName": "TaskSlinger",
     "companyName": "TaskSlinger"
@@ -11119,6 +11365,18 @@
   },
   {
     "category": "Media",
+    "displayName": "TelescopeView",
+    "productName": "TelescopeView",
+    "companyName": "bani4kaskashka"
+  },
+  {
+    "category": "Media",
+    "displayName": "TelescopeView",
+    "productName": "TelescopeView",
+    "companyName": "TelescopeView"
+  },
+  {
+    "category": "Media",
     "displayName": "Tenacity",
     "productName": "Tenacity",
     "companyName": "Tenacity Team"
@@ -11140,6 +11398,12 @@
     "displayName": "Tenebra",
     "productName": "Tenebra",
     "companyName": "Divaaaan"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "termscp",
+    "productName": "termscp",
+    "companyName": "veeso"
   },
   {
     "category": "Tool.Utilities",
@@ -11230,6 +11494,18 @@
     "displayName": "Thorium (SSE4)",
     "productName": "Thorium (SSE4)",
     "companyName": "The Thorium Authors"
+  },
+  {
+    "category": "Productivity",
+    "displayName": "Thoth",
+    "productName": "Thoth",
+    "companyName": "Creaml4tt3"
+  },
+  {
+    "category": "Productivity",
+    "displayName": "Thoth",
+    "productName": "Thoth",
+    "companyName": "github"
   },
   {
     "category": "Tool.Capture",
@@ -11514,6 +11790,12 @@
     "companyName": "Twinkstar Limited"
   },
   {
+    "category": "Tool.Utilities",
+    "displayName": "TwinPanel",
+    "productName": "TwinPanel",
+    "companyName": "chrypox"
+  },
+  {
     "category": "Productivity",
     "displayName": "Typbase",
     "productName": "Typbase",
@@ -11584,6 +11866,12 @@
     "displayName": "ungoogled-chromium",
     "productName": "ungoogled-chromium",
     "companyName": "ungoogled-chromium Authors"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "Unhoard",
+    "productName": "Unhoard",
+    "companyName": "Ridoy Farhad"
   },
   {
     "category": "Tool.Networking",
@@ -11769,7 +12057,7 @@
     "category": "Media",
     "displayName": "Vidiot",
     "productName": "Vidiot",
-    "companyName": "Eric Raijmakers"
+    "companyName": "Eric Raĳmakers"
   },
   {
     "category": "Tool.Capture",
@@ -11914,6 +12202,12 @@
     "displayName": "VLC media player (Nightly)",
     "productName": "VLC media player (Nightly)",
     "companyName": "VideoLAN"
+  },
+  {
+    "category": "Productivity",
+    "displayName": "VMark",
+    "productName": "VMark",
+    "companyName": "xiaolai"
   },
   {
     "category": "Tool.Coding",
@@ -12274,6 +12568,12 @@
     "displayName": "WeChat",
     "productName": "WeChat",
     "companyName": "腾讯科技(深圳)有限公司"
+  },
+  {
+    "category": "Tool.Capture",
+    "displayName": "WellSnap",
+    "productName": "WellSnap",
+    "companyName": "WellDone"
   },
   {
     "category": "Browser",
@@ -13255,6 +13555,11 @@
   },
   {
     "category": "Tool.Utilities",
+    "displayName": "4Dir",
+    "executable": "4Dir.exe"
+  },
+  {
+    "category": "Tool.Utilities",
     "displayName": "7-Zip\\7-Zip File Manager",
     "executable": "7zFM.exe"
   },
@@ -13277,6 +13582,16 @@
     "category": "Tool.Networking",
     "displayName": "Advanced IP Scanner",
     "executable": "advanced_ip_scanner.exe"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "agent-db-doctor",
+    "executable": "agent-db-doctor-gui.exe"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "agent-db-doctor",
+    "executable": "agent-db-doctor.exe"
   },
   {
     "category": "Communication",
@@ -13487,6 +13802,16 @@
     "category": "Browser",
     "displayName": "Catalyst",
     "executable": "Catalyst.exe"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "Cercano",
+    "executable": "cercano-cli.exe"
+  },
+  {
+    "category": "Tool.Coding",
+    "displayName": "Cercano",
+    "executable": "cercano.exe"
   },
   {
     "category": "Tool.Utilities",
@@ -14031,22 +14356,27 @@
   {
     "category": "Productivity",
     "displayName": "grind",
-    "executable": "grind-win32-0.10.0-x86_64.exe"
+    "executable": "grind-win32-0.11.1-x86_64.exe"
   },
   {
     "category": "Tool.Coding",
     "displayName": "Grok Build CLI",
-    "executable": "grok-1.0.116-windows-aarch64.exe"
+    "executable": "grok-1.0.122-windows-aarch64.exe"
   },
   {
     "category": "Tool.Coding",
     "displayName": "Grok Build CLI",
-    "executable": "grok-1.0.116-windows-x86_64.exe"
+    "executable": "grok-1.0.122-windows-x86_64.exe"
   },
   {
     "category": "Tool.Capture",
     "displayName": "Gyazo MCP Server",
     "executable": "gyazo-mcp-server.exe"
+  },
+  {
+    "category": "Tool.Networking",
+    "displayName": "Happ Split",
+    "executable": "HappSplit-Full.exe"
   },
   {
     "category": "Tool.Coding",
@@ -14157,6 +14487,11 @@
     "category": "Communication",
     "displayName": "I2PChat",
     "executable": "I2PChat.exe"
+  },
+  {
+    "category": "Tool.Drawing",
+    "displayName": "Desktop Dimension",
+    "executable": "InfiniteSpace.exe"
   },
   {
     "category": "Productivity",
@@ -14287,6 +14622,16 @@
     "category": "Tool.Capture",
     "displayName": "ksnip",
     "executable": "ksnip.exe"
+  },
+  {
+    "category": "Communication",
+    "displayName": "LanSender",
+    "executable": "lansender-win-arm64.exe"
+  },
+  {
+    "category": "Communication",
+    "displayName": "LanSender",
+    "executable": "lansender-win.exe"
   },
   {
     "category": "Tool.Networking",
@@ -14802,6 +15147,11 @@
     "category": "Tool.Coding",
     "displayName": "Optimus CLI",
     "executable": "optimus-cli-v0.337.0-windows-x64.exe"
+  },
+  {
+    "category": "Tool.Security",
+    "displayName": "Bitwarden",
+    "executable": "oss-Bitwarden-Portable-2026.11.0.exe"
   },
   {
     "category": "Tool.Utilities",
@@ -15582,6 +15932,11 @@
     "category": "Tool.Utilities",
     "displayName": "Tablacus Explorer",
     "executable": "TE64.exe"
+  },
+  {
+    "category": "Tool.Utilities",
+    "displayName": "termscp",
+    "executable": "termscp.exe"
   },
   {
     "category": "Tool.Capture",
